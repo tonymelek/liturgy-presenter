@@ -1,0 +1,187 @@
+{
+  "id": "absolution-taishori",
+  "number": "02",
+  "title": {
+    "en": "Absolution of the Servants & Tai Shori",
+    "ar": "تحليل الخدام وطاي شوري"
+  },
+  "subtitle": {
+    "en": "Nisavev Tero, Absolution of the Servants, and The Censer of Gold (Tai Shori)"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Deacon / Congregation",
+        "ar": "الشماس / الشعب"
+      },
+      "title": {
+        "en": "Saved. Amen.",
+        "ar": "خلصت حقاً",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Saved. Amen. And with your spirit.",
+        "cop": "Ⲥⲱⲑⲓⲥ ⲁ̀ⲙⲏⲛ ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
+        "ar": "خلصت حقا ولروحك.",
+        "ph": "Sothis Amin, ke to epnevmati so."
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Nisavev Tero (All you wise men of Israel)",
+        "ar": "يا كل حكماء إسرائيل (ني سافيف تيرو)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "All you wise men of Israel, the makers of golden thread, make a robe of Aaron, befitting the honor of the priesthood of:",
+        "cop": "Ⲛⲓⲥⲁⲃⲉⲫ ⲧⲏⲣⲟⲩ ⲛ̀ⲧⲉ ⲡⲓⲒⲥⲣⲁⲏⲗ> ⲛⲏⲉ̀ⲧⲉⲣϩⲱⲃ ⲉ̀ⲛⲓⲕⲁⲡ ⲛ̀ⲛⲟⲩⲃ> ⲙⲁⲑⲁⲙⲓⲟ ⲛ̀ⲟⲩϣ̀ⲑⲏⲛ ⲛ̀ⲧⲉ Ⲁⲁⲣⲱⲛ> ⲕⲁⲧⲁ ⲡ̀ⲧⲁⲓⲟ ⲛ̀ϯⲙⲉⲧⲟⲩⲏⲃ.",
+        "ar": "يا كل حكماء اسرائيل صناع خيوط الذهب، اصنعوا ثوبا هارونيا لائقا بكرامة كهنوت:",
+        "ph": "Ni Sa-viv Tero, ente pisra-eel, ni-et-er-hob eni-kap enob, ma-thami-io eno-eshteen en-aaroon ka-ta ebtaio ente-met-oweeb.\nنى سافيف تيرو انتيه بى إسرائيل نى إيت إيرهوب إيه نى كاب إن نوب ماثاميو إن أو إشتين إن أ آرون: كاطا إبطايو انتى ميت أويب.",
+        "ph_en": "Ni Sa-viv Tero, ente pisra-eel, ni-et-er-hob eni-kap enob, ma-thami-io eno-eshteen en-aaroon ka-ta ebtaio ente-met-oweeb.",
+        "ph_ar": "نى سافيف تيرو انتيه بى إسرائيل نى إيت إيرهوب إيه نى كاب إن نوب ماثاميو إن أو إشتين إن أ آرون: كاطا إبطايو انتى ميت أويب."
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest",
+        "ar": "الكاهن"
+      },
+      "title": {
+        "en": "The Absolution of the Servants",
+        "ar": "تحليل الخدام",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "May Your servants, ministers of this day, the hegomen(s), the priest(s), the deacon(s), the clergy, and all the people, and my weakness, be absolved from the mouth of the All-Holy Trinity, the Father and the Son and the Holy Spirit; and from the mouth of the one, only, Holy, catholic and Apostolic Church; and from the mouths of the twelve apostles; and from the mouth of the Beholder-of-God, the Evangelist Mark, the holy apostle and martyr; the patriarch Saint Severus; our teacher Dioscorus, Saint Athanasius the Apostolic; Saint Peter the holy martyr and high priest; Saint John Chrysostom; Saint Cyril; Saint Basil; and Saint Gregory; and from the mouths of the three hundred and eighteen assembled at Nicea; the one hundred and fifty at Constantinople, and the two hundred at Ephesus; and from the mouth of our honored father, the high priest, Pope Abba Tawadros [and our father the bishop Abba Suriel], and from my own mouth being the least.\nFor blessed and full of glory is Your Holy Name, O Father and Son and Holy Spirit, now and at all times and unto the age of all ages. Amen.",
+        "cop": "Ⲛⲉⲕⲉ̀ⲃⲓⲁⲓⲕ ⲛ̀ⲣⲉϥϣⲉⲙϣⲓ ⲛ̀ⲧⲉ ⲡⲁⲓⲉ̀ϩⲟⲟⲩ ⲫⲁⲓ> ⲡⲓϩⲏⲅⲟⲩⲙⲉⲛⲟⲥ> ⲛⲉⲙ ⲡⲓⲡ̀ⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ> ⲛⲉⲙ ⲡⲓⲇⲓⲁ̀ⲕⲱⲛ> ⲛⲉⲙ ⲡⲓⲕ̀ⲗⲏⲣⲟⲥ> ⲛⲉⲙ ⲡⲓⲗⲁⲟⲥ ⲧⲏⲣϥ> ⲛⲉⲙ ⲧⲁⲙⲉⲧϫⲱⲃ> Ⲉⲩⲉ̀ϣⲱⲡⲓ ⲉⲩⲟⲓ ⲛ̀ⲣⲉⲙϩⲉ> ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱⲥ ⲛ̀ϯⲡⲁⲛⲁ̀ⲅⲓⲁ̀ Ⲧⲣⲓⲁⲥ> Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉ̀ⲑⲟⲩⲁⲃ. Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱⲥ ⲛ̀ϯⲟⲩⲓ̀ ⲙ̀ⲙⲁⲩⲁⲧⲥ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲕⲁⲑⲟⲗⲓⲕⲏ ⲛ̀ⲁⲡⲟⲥⲧⲟⲗⲓⲕⲏ ⲛ̀ⲉⲕⲕ̀ⲗⲏⲥⲓⲁ̀. Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱⲟⲩ ⲙ̀ⲡⲓⲓ̅ⲃ̅ (ⲙⲏⲧ ⲥ̀ⲛⲁⲩ) ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ. Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱϥ ⲙ̀ⲡⲓⲑⲉⲱⲣⲓⲙⲟⲥ ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ ⲟⲩⲟϩ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ> ⲛⲉⲙ ⲡⲓⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ ⲉⲑⲟⲩⲁⲃ Ⲥⲉⲩⲏⲣⲟⲥ> ⲛⲉⲙ ⲡⲉⲛⲥⲁϧ Ⲇⲓⲟⲥⲕⲟⲣⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲁⲑⲁⲛⲁⲥⲓⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲓⲕⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲡⲉⲧⲣⲟⲥ ⲓⲉⲣⲟⲙⲁⲣⲧⲩⲣⲟⲥ ⲡⲓⲁⲣⲭⲓⲉⲣⲉⲩⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲭ̀ⲣⲩⲥⲟⲥⲧⲟⲙⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲕⲩⲣⲓⲗⲗⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲃⲁⲥⲓⲗⲓⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲅⲣⲏⲅⲟⲣⲓⲟⲥ. Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱⲟⲩ ⲙ̀ⲡⲓⲧ̅ⲓ̅ⲏ̅ (ϣⲟⲙⲧ ϣⲉ ⲙⲉⲧ ϣ̀ⲙⲏⲛ) ⲉ̀ⲧⲁⲩⲑⲱⲟⲩϯ ϧⲉⲛ Ⲛⲓⲕⲉⲁ̀> ⲛⲉⲙ ⲡⲓⲣ̅ⲛ̅ (ϣⲉ ⲧⲉⲃⲓ) ⲛ̀ⲧⲉ Ⲕⲱⲛⲥⲧⲁⲛⲧⲓⲛⲟⲩⲡⲟⲗⲓⲥ> ⲛⲉⲙ ⲡⲓⲥ̅ (ϣⲉ ⲥ̀ⲛⲁⲩ) ⲛ̀ⲧⲉ Ⲉⲫⲉⲥⲟⲥ. Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱϥ ⲙ̀ⲡⲉⲛⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲓⲧ ⲛ̀ⲁⲣⲭⲓⲉ̀ⲣⲉⲩⲥ ⲡⲁⲡⲁ ⲁⲃⲃⲁ Ⲑⲉⲟⲇⲱⲣⲟⲥ [Ⲛⲉⲙ ⲡⲉⲛⲓⲱⲧ ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲥⲟⲩⲣⲓⲏⲗ]. Ⲛⲉⲙ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲣⲱⲥ ⲛ̀ⲧⲁⲙⲉⲧⲉ̀ⲗⲁⲭⲓⲥⲧⲟⲥ.\nϪⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲟⲩⲟϩ ϥ̀ⲙⲉϩ ⲛ̀ⲱ̀ⲟⲩ ⲛ̀ϫⲉ ⲡⲉⲕⲣⲁⲛ ⲉⲑⲟⲩⲁⲃ> Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ. Ϯⲛⲟⲩ ⲛⲉⲙ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ ⲛ̀ⲧⲉ ⲛⲓⲉ̀ⲛⲉϩ ⲧⲏⲣⲟⲩ> ⲁ̀ⲙⲏⲛ.",
+        "ar": "عبيدك خدام هذا اليوم القمامصة والقسوس والشمامسة والاكليروس وكل الشعب وضعفي يكونون محاللين من فم الثالوث القدوس الآب والابن والروح القدس ومن فم الكنيسة الواحدة الوحيدة المقدسة الجامعة الرسولية ومن أفواه الاثني عشر رسولا ومن فم ناظر الاله الإنجيلى مرقس الرسول الطاهر والشهيد والبطريرك القديس ساويرس ومعلمنا ديوسقورس والقديس أثناسيوس الرسولي والقديس بطرس خاتم الشهداء رئيس الكهنة والقديس يوحنا ذهبي الفم والقديس كيرلس والقديس باسيليوس والقديس اغريغوريوس ومن أفواه الثلاثمائة والثمانية عشر المجتمعين بنيقية والمئة والخمسين بالقسطنطينية والمائتين بأفسس ومن فم أبينا المكرم رئيس الكهنة البابا أنبا تواضروس [وأبينا الأسقف أنبا سوريال]. ومن فم حقارتي.\nلانه مبارك ومملوء مجدا اسمك القدوس أيها الآب والابن والروح القدس الآن وكل أوان وإلي دهر الدهور كلها آمين.",
+        "ph": "Empeniot ettaiot enarshi erefs papa avva Twadros nem peniot en-episkopos avva Suriel, nimenraty ente pekhrestos.\nإم بنيوت إتطايوت إن أرشى إيه رفس بابا آفا تواضروس نيم بين يوت إن يبيسكوبوس آفا سورييل نى مين را تي انتيه بى اخرستوس.",
+        "ph_en": "Empeniot ettaiot enarshi erefs papa avva Twadros nem peniot en-episkopos avva Suriel, nimenraty ente pekhrestos.",
+        "ph_ar": "إم بنيوت إتطايوت إن أرشى إيه رفس بابا آفا تواضروس نيم بين يوت إن يبيسكوبوس آفا سورييل نى مين را تي انتيه بى اخرستوس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "The Absolution of the Servants (1/6)",
+            "ar": "تحليل الخدام (١/٦)"
+          },
+          "text": {
+            "en": "May Your servants, ministers of this day, the hegomen(s), the priest(s), the deacon(s), the clergy, and all the people, and my weakness, be absolved from the mouth of the All-Holy Trinity, the Father and the Son and the Holy Spirit;",
+            "cop": "Ⲛⲉⲕⲉ̀ⲃⲓⲁⲓⲕ ⲛ̀ⲣⲉϥϣⲉⲙϣⲓ ⲛ̀ⲧⲉ ⲡⲁⲓⲉ̀ϩⲟⲟⲩ ⲫⲁⲓ> ⲡⲓϩⲏⲅⲟⲩⲙⲉⲛⲟⲥ> ⲛⲉⲙ ⲡⲓⲡ̀ⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ> ⲛⲉⲙ ⲡⲓⲇⲓⲁ̀ⲕⲱⲛ> ⲛⲉⲙ ⲡⲓⲕ̀ⲗⲏⲣⲟⲥ> ⲛⲉⲙ ⲡⲓⲗⲁⲟⲥ ⲧⲏⲣϥ> ⲛⲉⲙ ⲧⲁⲙⲉⲧϫⲱⲃ> Ⲉⲩⲉ̀ϣⲱⲡⲓ ⲉⲩⲟⲓ ⲛ̀ⲣⲉⲙϩⲉ> ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱⲥ ⲛ̀ϯⲡⲁⲛⲁ̀ⲅⲓⲁ̀ Ⲧⲣⲓⲁⲥ> Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉ̀ⲑⲟⲩⲁⲃ.",
+            "ar": "عبيدك خدام هذا اليوم القمامصة والقسوس والشمامسة والاكليروس وكل الشعب وضعفي يكونون محاللين من فم الثالوث القدوس الآب والابن والروح القدس"
+          }
+        },
+        {
+          "title": {
+            "en": "The Absolution of the Servants (2/6)",
+            "ar": "تحليل الخدام (٢/٦)"
+          },
+          "text": {
+            "en": "and from the mouth of the one, only, Holy, catholic and Apostolic Church; and from the mouths of the twelve apostles; and from the mouth of the Beholder-of-God, the Evangelist Mark, the holy apostle and martyr;",
+            "cop": "Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱⲥ ⲛ̀ϯⲟⲩⲓ̀ ⲙ̀ⲙⲁⲩⲁⲧⲥ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲕⲁⲑⲟⲗⲓⲕⲏ ⲛ̀ⲁⲡⲟⲥⲧⲟⲗⲓⲕⲏ ⲛ̀ⲉⲕⲕ̀ⲗⲏⲥⲓⲁ̀. Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱⲟⲩ ⲙ̀ⲡⲓⲓ̅ⲃ̅ (ⲙⲏⲧ ⲥ̀ⲛⲁⲩ) ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ. Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱϥ ⲙ̀ⲡⲓⲑⲉⲱⲣⲓⲙⲟⲥ ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ ⲟⲩⲟϩ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ>",
+            "ar": "ومن فم الكنيسة الواحدة الوحيدة المقدسة الجامعة الرسولية ومن أفواه الاثني عشر رسولا ومن فم ناظر الاله الإنجيلى مرقس الرسول الطاهر والشهيد"
+          }
+        },
+        {
+          "title": {
+            "en": "The Absolution of the Servants (3/6)",
+            "ar": "تحليل الخدام (٣/٦)"
+          },
+          "text": {
+            "en": "the patriarch Saint Severus; our teacher Dioscorus, Saint Athanasius the Apostolic; Saint Peter the holy martyr and high priest; Saint John Chrysostom; Saint Cyril; Saint Basil; and Saint Gregory;",
+            "cop": "ⲛⲉⲙ ⲡⲓⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ ⲉⲑⲟⲩⲁⲃ Ⲥⲉⲩⲏⲣⲟⲥ> ⲛⲉⲙ ⲡⲉⲛⲥⲁϧ Ⲇⲓⲟⲥⲕⲟⲣⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲁⲑⲁⲛⲁⲥⲓⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲓⲕⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲡⲉⲧⲣⲟⲥ ⲓⲉⲣⲟⲙⲁⲣⲧⲩⲣⲟⲥ ⲡⲓⲁⲣⲭⲓⲉⲣⲉⲩⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲭ̀ⲣⲩⲥⲟⲥⲧⲟⲙⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲕⲩⲣⲓⲗⲗⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲃⲁⲥⲓⲗⲓⲟⲥ> ⲛⲉⲙ ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲅⲣⲏⲅⲟⲣⲓⲟⲥ.",
+            "ar": "والبطريرك القديس ساويرس ومعلمنا ديوسقورس والقديس أثناسيوس الرسولي والقديس بطرس خاتم الشهداء رئيس الكهنة والقديس يوحنا ذهبي الفم والقديس كيرلس والقديس باسيليوس والقديس اغريغوريوس"
+          }
+        },
+        {
+          "title": {
+            "en": "The Absolution of the Servants (4/6)",
+            "ar": "تحليل الخدام (٤/٦)"
+          },
+          "text": {
+            "en": "and from the mouths of the three hundred and eighteen assembled at Nicea; the one hundred and fifty at Constantinople, and the two hundred at Ephesus;",
+            "cop": "Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱⲟⲩ ⲙ̀ⲡⲓⲧ̅ⲓ̅ⲏ̅ (ϣⲟⲙⲧ ϣⲉ ⲙⲉⲧ ϣ̀ⲙⲏⲛ) ⲉ̀ⲧⲁⲩⲑⲱⲟⲩϯ ϧⲉⲛ Ⲛⲓⲕⲉⲁ̀> ⲛⲉⲙ ⲡⲓⲣ̅ⲛ̅ (ϣⲉ ⲧⲉⲃⲓ) ⲛ̀ⲧⲉ Ⲕⲱⲛⲥⲧⲁⲛⲧⲓⲛⲟⲩⲡⲟⲗⲓⲥ> ⲛⲉⲙ ⲡⲓⲥ̅ (ϣⲉ ⲥ̀ⲛⲁⲩ) ⲛ̀ⲧⲉ Ⲉⲫⲉⲥⲟⲥ.",
+            "ar": "ومن أفواه الثلاثمائة والثمانية عشر المجتمعين بنيقية والمئة والخمسين بالقسطنطينية والمائتين بأفسس"
+          }
+        },
+        {
+          "title": {
+            "en": "The Absolution of the Servants (5/6)",
+            "ar": "تحليل الخدام (٥/٦)"
+          },
+          "text": {
+            "en": "and from the mouth of our honored father, the high priest, Pope Abba Tawadros [and our father the bishop Abba Suriel], and from my own mouth being the least.",
+            "cop": "Ⲛⲉⲙ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲣⲱϥ ⲙ̀ⲡⲉⲛⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲓⲧ ⲛ̀ⲁⲣⲭⲓⲉ̀ⲣⲉⲩⲥ ⲡⲁⲡⲁ ⲁⲃⲃⲁ Ⲑⲉⲟⲇⲱⲣⲟⲥ [Ⲛⲉⲙ ⲡⲉⲛⲓⲱⲧ ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲥⲟⲩⲣⲓⲏⲗ]. Ⲛⲉⲙ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲣⲱⲥ ⲛ̀ⲧⲁⲙⲉⲧⲉ̀ⲗⲁⲭⲓⲥⲧⲟⲥ.",
+            "ar": "ومن فم أبينا المكرم رئيس الكهنة البابا أنبا تواضروس [وأبينا الأسقف أنبا سوريال]. ومن فم حقارتي.",
+            "ph": "Empeniot ettaiot enarshi erefs papa avva Twadros nem peniot en-episkopos avva Suriel, nimenraty ente pekhrestos.\nإم بنيوت إتطايوت إن أرشى إيه رفس بابا آفا تواضروس نيم بين يوت إن يبيسكوبوس آفا سورييل نى مين را تي انتيه بى اخرستوس.",
+            "ph_en": "Empeniot ettaiot enarshi erefs papa avva Twadros nem peniot en-episkopos avva Suriel, nimenraty ente pekhrestos.",
+            "ph_ar": "إم بنيوت إتطايوت إن أرشى إيه رفس بابا آفا تواضروس نيم بين يوت إن يبيسكوبوس آفا سورييل نى مين را تي انتيه بى اخرستوس."
+          }
+        },
+        {
+          "title": {
+            "en": "The Absolution of the Servants (6/6)",
+            "ar": "تحليل الخدام (٦/٦)"
+          },
+          "text": {
+            "en": "For blessed and full of glory is Your Holy Name, O Father and Son and Holy Spirit, now and at all times and unto the age of all ages. Amen.",
+            "cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲟⲩⲟϩ ϥ̀ⲙⲉϩ ⲛ̀ⲱ̀ⲟⲩ ⲛ̀ϫⲉ ⲡⲉⲕⲣⲁⲛ ⲉⲑⲟⲩⲁⲃ> Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ. Ϯⲛⲟⲩ ⲛⲉⲙ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ ⲛ̀ⲧⲉ ⲛⲓⲉ̀ⲛⲉϩ ⲧⲏⲣⲟⲩ> ⲁ̀ⲙⲏⲛ.",
+            "ar": "لانه مبارك ومملوء مجدا اسمك القدوس أيها الآب والابن والروح القدس الآن وكل أوان وإلي دهر الدهور كلها آمين."
+          }
+        }
+      ]
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Deacon / Congregation",
+        "ar": "الشماس / الشعب"
+      },
+      "title": {
+        "en": "Saved. Amen.",
+        "ar": "خلصت حقاً",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Saved. Amen. And with your spirit.",
+        "cop": "Ⲥⲱⲑⲓⲥ ⲁ̀ⲙⲏⲛ ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
+        "ar": "خلصت حقا ولروحك.",
+        "ph": "Sothis Amin, ke to epnevmati so. (تيس أمين كيه طو إبنفما تى سو)",
+        "ph_en": "Sothis Amin, ke to epnevmati so. ( )",
+        "ph_ar": "تيس أمين كيه طو إبنفما تى سو"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Tai Shori — The Censer of Gold",
+        "ar": "طاي شوري — المجمرة الذهب",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "This censer of pure gold, bearing the aroma, is in the hands of Aaron the priest, offering up incense on the altar.",
+        "cop": "Ⲧⲁⲓ ϣⲟⲩⲣⲏ ⲛ̀ⲛⲟⲩⲃ ⲛ̀ⲕⲁⲑⲁⲣⲟⲥ ⲉⲧϥⲁⲓ ϧⲁ ⲡⲓ ⲁ̀ⲣⲱⲙⲁⲧⲁ ⲉⲧ ϧⲉⲛ ⲛⲉⲛϫⲓϫ ⲛ̀Ⲁⲁⲣⲱⲛ ⲡⲓⲟⲩⲏⲃ ⲉϥⲧⲁⲗⲉ ⲟⲩⲥⲑⲟⲓⲛⲟⲩϥⲓ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ϫⲉⲛ ⲡⲓⲙⲁ ⲛ̀ⲉⲣϣⲱⲟⲩϣⲓ.",
+        "ar": "هذه المجمرة الذهب النقى ، الحاملة العنبر التى فى يد هارون الكاهن يرفع بخوراً على المذبح.",
+        "ph": "Tai Shori en noob en Katharos: etfa ikha pi Aromata: et khen nen jij en Aaron pi owib: ef tali oo esthoinoofi epshoi ejen pi ma en ershooshi.\nطاي شـورى ان نـوب إنكاثا روس إيت فاي خابى آروماطا اتخين نين جـيج ان آآرون بـى أويب افطالى أو إسطـوى نوفـى إى إبـشوى ايجين بيما إن إرشؤوشى",
+        "ph_en": "Tai Shori en noob en Katharos: etfa ikha pi Aromata: et khen nen jij en Aaron pi owib: ef tali oo esthoinoofi epshoi ejen pi ma en ershooshi.",
+        "ph_ar": "طاي شـورى ان نـوب إنكاثا روس إيت فاي خابى آروماطا اتخين نين جـيج ان آآرون بـى أويب افطالى أو إسطـوى نوفـى إى إبـشوى ايجين بيما إن إرشؤوشى"
+      }
+    }
+  ]
+}

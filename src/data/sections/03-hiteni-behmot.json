@@ -1,0 +1,316 @@
+{
+  "id": "hiteni-behmot",
+  "number": "03",
+  "title": {
+    "en": "Hiteni (Intercessions) & Behmot Ghar",
+    "ar": "الهيتنيات وبي إهموت غار"
+  },
+  "subtitle": {
+    "en": "Intercessions of St. Mary, Archangel Michael, Apostles, Martyrs, Saints & Behmot Ghar"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Virgin Mary, Mother of God",
+        "ar": "بشفاعات والدة الإله القديسة مريم",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the intercessions of the Mother of God Saint Mary, O Lord grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑ̅ⲩ̅ Ⲙⲁⲣⲓⲁ̀> Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بشفاعات والدة الإله القديسة مريم. يا رب أنعم علينا بمغفرة خطايانا.",
+        "ph": "Hiten ni-epresvia ente ti-theotokos ethowab Maria: Ep-chois ari-ehmot nan em-piko e-vol ente nen novi.\nهـيتين نـى إبـرسفيــا : إنـتيه تى ثـيـؤطـوكوس إثـؤواب ماريـــــا إبـشـويس: آرى إهموت نان امبـيكو ايفـول إنتيه نـيـن نـوفى",
+        "ph_en": "Hiten ni-epresvia ente ti-theotokos ethowab Maria: Ep-chois ari-ehmot nan em-piko e-vol ente nen novi.",
+        "ph_ar": "هـيتين نـى إبـرسفيــا : إنـتيه تى ثـيـؤطـوكوس إثـؤواب ماريـــــا إبـشـويس: آرى إهموت نان امبـيكو ايفـول إنتيه نـيـن نـوفى"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Archangel Michael & Seven Archangels",
+        "ar": "بشفاعات رئيس الملائكة ميخائيل والطغمات السمائية",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the intercessions of Michael the chief of the heavenly ones, O Lord, grant us the forgiveness of our sins.\nThrough the intercessions of the seven archangels, and the heavenly orders, O Lord grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲉⲑ̅ⲩ̅ Ⲙⲓⲭⲁⲏⲗ ⲡ̀ⲁⲣⲭⲱⲛ ⲛ̀ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ̀> Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.\nϨⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ⲡⲓϣⲁϣϥ ⲛ̀ⲁ̀ⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ> Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بشفاعات ميخائيل رئيس السمائيين يارب انعم لنا بمغفرة خطايانا.\nبشفاعات رؤساء الملائكة السبعة والطغمات السمائية يا رب أنعم علينا بمغفرة خطايانا.",
+        "ph": "Hiten ni-epresvia ente pi-arshi angelos ethowab Mikhaeel ep-arkhon en-na ni fi owi. Epchois...\nHiten ni-epresveia ente pi-shashf en-arshi angelos nem ni-taghma en-epooranion. Epchois...\nهيتين ني إبريسفيا إنتيه بي ارشي انجيلوس اثوواب : ميخائيل إب آرخون إن نا نيفيوؤى ابتشويس\nهيتين نى إبرسفيا إنتيه بى شاشـف إن أرشى آنجيلوس نيم نى طغما إن إبورانيـون إبـشـويس: آرى إهموت نان امبـيكو ايفـول إنتيه نـيـن نـوفى",
+        "ph_en": "Hiten ni-epresvia ente pi-arshi angelos ethowab Mikhaeel ep-arkhon en-na ni fi owi. Epchois...",
+        "ph_ar": "Hiten ni-epresveia ente pi-shashf en-arshi angelos nem ni-taghma en-epooranion. Epchois... هيتين ني إبريسفيا إنتيه بي ارشي انجيلوس اثوواب : ميخائيل إب آرخون إن نا نيفيوؤى ابتشويس هيتين نى إبرسفيا إنتيه بى شاشـف إن أرشى آنجيلوس نيم نى طغما إن إبورانيـون إبـشـويس: آرى إهموت نان امبـيكو ايفـول إنتيه نـيـن نـوفى"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — The Apostles & Saint Mark",
+        "ar": "بصلوات الآباء الرسل ومارمرقس الرسول",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the prayers of my lords and fathers the apostles, and the rest of the disciples, O Lord, grant us the forgiveness of our sins.\nThrough the prayers of the Beholder of God, the Evangelist Mark the Apostle, O Lord, grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲁϭ̅ⲥ̅ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲛⲉⲙ ⲡ̀ⲥⲉⲡⲓ ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲑⲏⲧⲏⲥ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.\nϨⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲓⲑⲉⲱⲣⲓⲙⲟⲥ ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بصلوات سادتي الآباء الرسل وبقية التلاميذ يارب انعم لنا بمغفرة خطايانا.\nبصلوات ناظر الاله الإنجيلى مرقس الرسول يارب انعم لنا بمغفرة خطايانا.",
+        "ph": "Hiten ni evshi ente na cho-ice en yoti en Apos-tolos: nem ep sepi ente ni mathi-tees: epchois...\nHiten ni evshi ente pi-theo-rimos enev-angelistis Markos pi-apostolos: epchois...\nهيتين نى إفشى إنتى ناشويس إنيوتى إن أبوسطولوس نيم إبسيبى إنتى نى ماثيتيس: ابتشويس...\nهيتين نى إفشى إنتى بى ثيؤريموس إن إيف أنجيليستيس: ماركوس بى أبوسطولوس: ابتشويس...",
+        "ph_en": "Hiten ni evshi ente na cho-ice en yoti en Apos-tolos: nem ep sepi ente ni mathi-tees: epchois...",
+        "ph_ar": "Hiten ni evshi ente pi-theo-rimos enev-angelistis Markos pi-apostolos: epchois... هيتين نى إفشى إنتى ناشويس إنيوتى إن أبوسطولوس نيم إبسيبى إنتى نى ماثيتيس: ابتشويس... هيتين نى إفشى إنتى بى ثيؤريموس إن إيف أنجيليستيس: ماركوس بى أبوسطولوس: ابتشويس..."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Hiteni — The Apostles & Saint Mark (1/2)",
+            "ar": "بصلوات الآباء الرسل ومارمرقس الرسول (١/٢)"
+          },
+          "text": {
+            "en": "Through the prayers of my lords and fathers the apostles, and the rest of the disciples, O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲁϭ̅ⲥ̅ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲛⲉⲙ ⲡ̀ⲥⲉⲡⲓ ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲑⲏⲧⲏⲥ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات سادتي الآباء الرسل وبقية التلاميذ يارب انعم لنا بمغفرة خطايانا.",
+            "ph": "Hiten ni evshi ente na cho-ice en yoti en Apos-tolos: nem ep sepi ente ni mathi-tees: epchois...\nهيتين نى إفشى إنتى ناشويس إنيوتى إن أبوسطولوس نيم إبسيبى إنتى نى ماثيتيس: ابتشويس...",
+            "ph_en": "Hiten ni evshi ente na cho-ice en yoti en Apos-tolos: nem ep sepi ente ni mathi-tees: epchois...",
+            "ph_ar": "هيتين نى إفشى إنتى ناشويس إنيوتى إن أبوسطولوس نيم إبسيبى إنتى نى ماثيتيس: ابتشويس..."
+          }
+        },
+        {
+          "title": {
+            "en": "Hiteni — The Apostles & Saint Mark (2/2)",
+            "ar": "بصلوات الآباء الرسل ومارمرقس الرسول (٢/٢)"
+          },
+          "text": {
+            "en": "Through the prayers of the Beholder of God, the Evangelist Mark the Apostle, O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲓⲑⲉⲱⲣⲓⲙⲟⲥ ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲥⲧⲏⲥ Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات ناظر الاله الإنجيلى مرقس الرسول يارب انعم لنا بمغفرة خطايانا.",
+            "ph": "Hiten ni evshi ente pi-theo-rimos enev-angelistis Markos pi-apostolos: epchois...\nهيتين نى إفشى إنتى بى ثيؤريموس إن إيف أنجيليستيس: ماركوس بى أبوسطولوس: ابتشويس...",
+            "ph_en": "Hiten ni evshi ente pi-theo-rimos enev-angelistis Markos pi-apostolos: epchois...",
+            "ph_ar": "هيتين نى إفشى إنتى بى ثيؤريموس إن إيف أنجيليستيس: ماركوس بى أبوسطولوس: ابتشويس..."
+          }
+        }
+      ]
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Saint Stephen & The Martyrs",
+        "ar": "بصلوات الشهيد اسطفانوس والمجاهدين الشهداء",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the prayers of the blessed archdeacon Stephen the first martyr, O Lord, grant us the forgiveness of our sins.\nThrough the prayers of the struggle-bearers and martyrs, my lord the prince George, Theodore the Stratelates, Philopater Mercurius and Abba Mena of Bayad, O Lord, grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲓⲁⲣⲭⲏⲇⲓⲁ̀ⲕⲱⲛ ⲉⲧⲥ̀ⲙⲁⲣⲱⲟⲩⲧ Ⲥⲧⲉⲫⲁⲛⲟⲥ ⲡⲓϣⲟⲣⲡ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.\nϨⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲓⲁⲑⲗⲟⲫⲟⲣⲟⲥ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ Ⲡⲁϭ̅ⲥ̅ ⲡ̀ⲟⲩⲣⲟ Ⲅⲉⲱⲣⲅⲓⲟⲥ Ⲑⲉⲟ̀ⲇⲱⲣⲟⲥ ⲡⲓⲤⲧⲣⲁⲧⲓⲗⲁⲧⲏⲥ Ⲫⲓⲗⲟⲡⲁⲧⲏⲣ Ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲥ ⲛⲉⲙ ⲁⲃⲃⲁ Ⲙⲏⲛⲁ ⲛ̀ⲧⲉ ⲛⲓⲫⲁⲓⲁⲧ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بصلوات رئيس الشمامسة المبارك اسطفانوس أول الشهداء. يا رب انعم لنا بمغفرة خطايانا.\nبصلوات المجاهدين الشهداء: سيدي الملك جيؤرجيوس تادرس الإسفهسلار فيلوباتير مرقوريوس وابا مينا البياضى يارب انعم لنا بمغفرة خطايانا.",
+        "ph": "Hiten ni-evshee en-te pi-arshi-zi-akon etes-maro-out, estefanos pi shorp em-martiros. Epchois...\nHiten ni-evshee en-te ni-athlophoros em-martiros pa-choice eporo Gawargious Theodoros pi-cetratelatis, Filopateer Merkoreyos, Ava Mina ente ni-fayat. Epchois...\nهيتين نى إفشى انتـيه بى ارشى ذياكون اتئزمارؤوت إستـفانـوس بى شـورب إم مارتيـروس. ابتشويس...\nهـيتين نى إفـشى إنتيه نى أثلوفوروس إم مارتيروس باشـويس إبؤرو جيؤرجيوس، ثيؤدوروس بى ستراتلتيس، فيلوباتير ميركوريوس، آفا مينا إنتيه نى فايات. ابتشويس...",
+        "ph_en": "Hiten ni-evshee en-te pi-arshi-zi-akon etes-maro-out, estefanos pi shorp em-martiros. Epchois...",
+        "ph_ar": "Hiten ni-evshee en-te ni-athlophoros em-martiros pa-choice eporo Gawargious Theodoros pi-cetratelatis, Filopateer Merkoreyos, Ava Mina ente ni-fayat. Epchois... هيتين نى إفشى انتـيه بى ارشى ذياكون اتئزمارؤوت إستـفانـوس بى شـورب إم مارتيـروس. ابتشويس... هـيتين نى إفـشى إنتيه نى أثلوفوروس إم مارتيروس باشـويس إبؤرو جيؤرجيوس، ثيؤدوروس بى ستراتلتيس، فيلوباتير ميركوريوس، آفا مينا إنتيه نى فايات. ابتشويس..."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Hiteni — Saint Stephen & The Martyrs (1/2)",
+            "ar": "بصلوات الشهيد اسطفانوس والمجاهدين الشهداء (١/٢)"
+          },
+          "text": {
+            "en": "Through the prayers of the blessed archdeacon Stephen the first martyr, O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲓⲁⲣⲭⲏⲇⲓⲁ̀ⲕⲱⲛ ⲉⲧⲥ̀ⲙⲁⲣⲱⲟⲩⲧ Ⲥⲧⲉⲫⲁⲛⲟⲥ ⲡⲓϣⲟⲣⲡ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات رئيس الشمامسة المبارك اسطفانوس أول الشهداء. يا رب انعم لنا بمغفرة خطايانا.",
+            "ph": "Hiten ni-evshee en-te pi-arshi-zi-akon etes-maro-out, estefanos pi shorp em-martiros. Epchois...\nهيتين نى إفشى انتـيه بى ارشى ذياكون اتئزمارؤوت إستـفانـوس بى شـورب إم مارتيـروس. ابتشويس...",
+            "ph_en": "Hiten ni-evshee en-te pi-arshi-zi-akon etes-maro-out, estefanos pi shorp em-martiros. Epchois...",
+            "ph_ar": "هيتين نى إفشى انتـيه بى ارشى ذياكون اتئزمارؤوت إستـفانـوس بى شـورب إم مارتيـروس. ابتشويس..."
+          }
+        },
+        {
+          "title": {
+            "en": "Hiteni — Saint Stephen & The Martyrs (2/2)",
+            "ar": "بصلوات الشهيد اسطفانوس والمجاهدين الشهداء (٢/٢)"
+          },
+          "text": {
+            "en": "Through the prayers of the struggle-bearers and martyrs, my lord the prince George, Theodore the Stratelates, Philopater Mercurius and Abba Mena of Bayad, O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲓⲁⲑⲗⲟⲫⲟⲣⲟⲥ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ Ⲡⲁϭ̅ⲥ̅ ⲡ̀ⲟⲩⲣⲟ Ⲅⲉⲱⲣⲅⲓⲟⲥ Ⲑⲉⲟ̀ⲇⲱⲣⲟⲥ ⲡⲓⲤⲧⲣⲁⲧⲓⲗⲁⲧⲏⲥ Ⲫⲓⲗⲟⲡⲁⲧⲏⲣ Ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲥ ⲛⲉⲙ ⲁⲃⲃⲁ Ⲙⲏⲛⲁ ⲛ̀ⲧⲉ ⲛⲓⲫⲁⲓⲁⲧ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات المجاهدين الشهداء: سيدي الملك جيؤرجيوس تادرس الإسفهسلار فيلوباتير مرقوريوس وابا مينا البياضى يارب انعم لنا بمغفرة خطايانا.",
+            "ph": "Hiten ni-evshee en-te ni-athlophoros em-martiros pa-choice eporo Gawargious Theodoros pi-cetratelatis, Filopateer Merkoreyos, Ava Mina ente ni-fayat. Epchois...\nهـيتين نى إفـشى إنتيه نى أثلوفوروس إم مارتيروس باشـويس إبؤرو جيؤرجيوس، ثيؤدوروس بى ستراتلتيس، فيلوباتير ميركوريوس، آفا مينا إنتيه نى فايات. ابتشويس...",
+            "ph_en": "Hiten ni-evshee en-te ni-athlophoros em-martiros pa-choice eporo Gawargious Theodoros pi-cetratelatis, Filopateer Merkoreyos, Ava Mina ente ni-fayat. Epchois...",
+            "ph_ar": "هـيتين نى إفـشى إنتيه نى أثلوفوروس إم مارتيروس باشـويس إبؤرو جيؤرجيوس، ثيؤدوروس بى ستراتلتيس، فيلوباتير ميركوريوس، آفا مينا إنتيه نى فايات. ابتشويس..."
+          }
+        }
+      ]
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Patriarchs, Martyrs of Egypt, St. Anthony & St. Verena",
+        "ar": "بصلوات البطاركة والشهداء وأنبا أنطونيوس والقديسة فيرينا",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the prayers of our holy fathers the patriarchs, Abba Athanasius the Apostolic, Abba Cyril the pillar of faith, Dioscorus the lamp of Orthodoxy, and Abba Cyril the Sixth, O Lord, grant us the forgiveness of our sins.\nThrough the prayers of the martyrs Saint Kyriakos and Abanoub, Pistavros, the martyrs of Akhmim and Fayoum, and Abba Mouris of Thebes, O Lord, grant us the forgiveness of our sins.\nThrough the prayers of our righteous father Abba Anthony the head of all monks, O Lord, grant us the forgiveness of our sins.\nThrough the prayers of the bride of Christ Saint Verena, O Lord, grant us the forgiveness of our sins.",
+        "ar": "بصلوات آبائنا القديسين البطاركة أنبا أثناسيوس الرسولي وأنبا كيرلس عمود الدين وديسقورس مصباح الأرثوذكسية وأنبا كيرلس السادس، يارب انعم لنا بمغفرة خطايانا.\nبصلوات الشهداء القديس أبانوب وبيستافروس وشهداء أخميم والفيوم وأنبا موريس بطيبة، يارب انعم لنا بمغفرة خطايانا.\nبصلوات أبينا القديس البار أنبا أنطونيوس كوكب البرية وأب جميع الرهبان، يارب انعم لنا بمغفرة خطايانا.\nبصلوات عروس المسيح القديسة فيرينا، يارب انعم لنا بمغفرة خطايانا.",
+        "ph": "He teni efshi ente nenyoty ethouap em patre iar shis ava athanathios pe apos tolikos nem ava kirelos bestelos ente pi nahty nem diskoros ebkhebs enti orthodoksia ava kirelos be ma so ou Epshois...\nHe teni efshi ente ni athlovoros emartiros, pi agios keiry abanoub nem pe estavrous ne ethoub ente ephiom, nem ni ethouap ente ekhmim, ava mouris ente tiba: Ebshois...\nHe teni efshi ente penyout ethouap en zike ous ava Antonious pe arshy gos ente ni met monakhous Ebshois...\nHe teni efshi ente ti shilit ente pekhrestos, ti agia emy verina Ebshois...\nهي تيني إفشي إنتي نينيؤتي إثؤواب إم باتري يار شيس أفا أثاناثيوس بي أبوس توليكوس نيم أفا كيريلوس بيستيلوس إنتي بي ناهتي نيم ديسكورس إبخبس إنتي أورثوذوكسيا أفا كيريلوس بي ما سو أو إبشويس\nهي تين ني افشي انتي ني اثلوفوروس امارتيروس بي اجيوس كيري ابانوب نيم بيستافروس ني اثواب انتي اخميم نيم ني اثواب انتي افيوم افا موريس انتي طيبا ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي\nهي تين ني افشي انتي بنيوت اثواب انذيكيوس افا انطونيوس بي ارشي غوس انتي ني موناخوس ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي\nهي تين ني افشي انتي تي شيليت انتي بخريستوس تي اجيا امي فيرينا ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي",
+        "ph_en": "He teni efshi ente nenyoty ethouap em patre iar shis ava athanathios pe apos tolikos nem ava kirelos bestelos ente pi nahty nem diskoros ebkhebs enti orthodoksia ava kirelos be ma so ou Epshois...",
+        "ph_ar": "He teni efshi ente ni athlovoros emartiros, pi agios keiry abanoub nem pe estavrous ne ethoub ente ephiom, nem ni ethouap ente ekhmim, ava mouris ente tiba: Ebshois... He teni efshi ente penyout ethouap en zike ous ava Antonious pe arshy gos ente ni met monakhous Ebshois... He teni efshi ente ti shilit ente pekhrestos, ti agia emy verina Ebshois... هي تيني إفشي إنتي نينيؤتي إثؤواب إم باتري يار شيس أفا أثاناثيوس بي أبوس توليكوس نيم أفا كيريلوس بيستيلوس إنتي بي ناهتي نيم ديسكورس إبخبس إنتي أورثوذوكسيا أفا كيريلوس بي ما سو أو إبشويس هي تين ني افشي انتي ني اثلوفوروس امارتيروس بي اجيوس كيري ابانوب نيم بيستافروس ني اثواب انتي اخميم نيم ني اثواب انتي افيوم افا موريس انتي طيبا ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي هي تين ني افشي انتي بنيوت اثواب انذيكيوس افا انطونيوس بي ارشي غوس انتي ني موناخوس ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي هي تين ني افشي انتي تي شيليت انتي بخريستوس تي اجيا امي فيرينا ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Hiteni — Patriarchs, Martyrs of Egypt, St. Anthony & St. Verena (1/4)",
+            "ar": "بصلوات البطاركة والشهداء وأنبا أنطونيوس والقديسة فيرينا (١/٤)"
+          },
+          "text": {
+            "en": "Through the prayers of our holy fathers the patriarchs, Abba Athanasius the Apostolic, Abba Cyril the pillar of faith, Dioscorus the lamp of Orthodoxy, and Abba Cyril the Sixth, O Lord, grant us the forgiveness of our sins.",
+            "ar": "بصلوات آبائنا القديسين البطاركة أنبا أثناسيوس الرسولي وأنبا كيرلس عمود الدين وديسقورس مصباح الأرثوذكسية وأنبا كيرلس السادس، يارب انعم لنا بمغفرة خطايانا.",
+            "ph": "He teni efshi ente nenyoty ethouap em patre iar shis ava athanathios pe apos tolikos nem ava kirelos bestelos ente pi nahty nem diskoros ebkhebs enti orthodoksia ava kirelos be ma so ou Epshois...\nهي تيني إفشي إنتي نينيؤتي إثؤواب إم باتري يار شيس أفا أثاناثيوس بي أبوس توليكوس نيم أفا كيريلوس بيستيلوس إنتي بي ناهتي نيم ديسكورس إبخبس إنتي أورثوذوكسيا أفا كيريلوس بي ما سو أو إبشويس",
+            "ph_en": "He teni efshi ente nenyoty ethouap em patre iar shis ava athanathios pe apos tolikos nem ava kirelos bestelos ente pi nahty nem diskoros ebkhebs enti orthodoksia ava kirelos be ma so ou Epshois...",
+            "ph_ar": "هي تيني إفشي إنتي نينيؤتي إثؤواب إم باتري يار شيس أفا أثاناثيوس بي أبوس توليكوس نيم أفا كيريلوس بيستيلوس إنتي بي ناهتي نيم ديسكورس إبخبس إنتي أورثوذوكسيا أفا كيريلوس بي ما سو أو إبشويس"
+          }
+        },
+        {
+          "title": {
+            "en": "Hiteni — Patriarchs, Martyrs of Egypt, St. Anthony & St. Verena (2/4)",
+            "ar": "بصلوات البطاركة والشهداء وأنبا أنطونيوس والقديسة فيرينا (٢/٤)"
+          },
+          "text": {
+            "en": "Through the prayers of the martyrs Saint Kyriakos and Abanoub, Pistavros, the martyrs of Akhmim and Fayoum, and Abba Mouris of Thebes, O Lord, grant us the forgiveness of our sins.",
+            "ar": "بصلوات الشهداء القديس أبانوب وبيستافروس وشهداء أخميم والفيوم وأنبا موريس بطيبة، يارب انعم لنا بمغفرة خطايانا.",
+            "ph": "He teni efshi ente ni athlovoros emartiros, pi agios keiry abanoub nem pe estavrous ne ethoub ente ephiom, nem ni ethouap ente ekhmim, ava mouris ente tiba: Ebshois...\nهي تين ني افشي انتي ني اثلوفوروس امارتيروس بي اجيوس كيري ابانوب نيم بيستافروس ني اثواب انتي اخميم نيم ني اثواب انتي افيوم افا موريس انتي طيبا ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي",
+            "ph_en": "He teni efshi ente ni athlovoros emartiros, pi agios keiry abanoub nem pe estavrous ne ethoub ente ephiom, nem ni ethouap ente ekhmim, ava mouris ente tiba: Ebshois...",
+            "ph_ar": "هي تين ني افشي انتي ني اثلوفوروس امارتيروس بي اجيوس كيري ابانوب نيم بيستافروس ني اثواب انتي اخميم نيم ني اثواب انتي افيوم افا موريس انتي طيبا ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي"
+          }
+        },
+        {
+          "title": {
+            "en": "Hiteni — Patriarchs, Martyrs of Egypt, St. Anthony & St. Verena (3/4)",
+            "ar": "بصلوات البطاركة والشهداء وأنبا أنطونيوس والقديسة فيرينا (٣/٤)"
+          },
+          "text": {
+            "en": "Through the prayers of our righteous father Abba Anthony the head of all monks, O Lord, grant us the forgiveness of our sins.",
+            "ar": "بصلوات أبينا القديس البار أنبا أنطونيوس كوكب البرية وأب جميع الرهبان، يارب انعم لنا بمغفرة خطايانا.",
+            "ph": "He teni efshi ente penyout ethouap en zike ous ava Antonious pe arshy gos ente ni met monakhous Ebshois...\nهي تين ني افشي انتي بنيوت اثواب انذيكيوس افا انطونيوس بي ارشي غوس انتي ني موناخوس ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي",
+            "ph_en": "He teni efshi ente penyout ethouap en zike ous ava Antonious pe arshy gos ente ni met monakhous Ebshois...",
+            "ph_ar": "هي تين ني افشي انتي بنيوت اثواب انذيكيوس افا انطونيوس بي ارشي غوس انتي ني موناخوس ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي"
+          }
+        },
+        {
+          "title": {
+            "en": "Hiteni — Patriarchs, Martyrs of Egypt, St. Anthony & St. Verena (4/4)",
+            "ar": "بصلوات البطاركة والشهداء وأنبا أنطونيوس والقديسة فيرينا (٤/٤)"
+          },
+          "text": {
+            "en": "Through the prayers of the bride of Christ Saint Verena, O Lord, grant us the forgiveness of our sins.",
+            "ar": "بصلوات عروس المسيح القديسة فيرينا، يارب انعم لنا بمغفرة خطايانا.",
+            "ph": "He teni efshi ente ti shilit ente pekhrestos, ti agia emy verina Ebshois...\nهي تين ني افشي انتي تي شيليت انتي بخريستوس تي اجيا امي فيرينا ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي",
+            "ph_en": "He teni efshi ente ti shilit ente pekhrestos, ti agia emy verina Ebshois...",
+            "ph_ar": "هي تين ني افشي انتي تي شيليت انتي بخريستوس تي اجيا امي فيرينا ابشويس اري اهموت نان امبي كو ايفول انتي ننوفي"
+          }
+        }
+      ]
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Saints of the Day, Pope Tawadros & Conclusion",
+        "ar": "بصلوات قديسي هذا اليوم والبابا تواضروس ونسجد لك",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the prayers of the saints of this day, each one according to his name, O Lord, grant us the forgiveness of our sins.\nThrough their prayers, keep the life of our honored father, the high priest Papa Abba Tawadros, O Lord, grant us the forgiveness of our sins.\nWe worship You O Christ, together with Your Good Father and the Holy Spirit, for You have risen [come] and saved us. Have mercy on us.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲉ ⲡⲁⲓⲉ̀ϩⲟⲟⲩ ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.\nϨⲓⲧⲉⲛ ⲛⲟⲩⲉⲩⲭⲏ ⲁ̀ⲣⲉϩ ⲉ̀ⲡ̀ⲱⲛϧ ⲙ̀ⲡⲉⲛⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ⲛ̀ⲁⲣⲭⲏⲉ̀ⲣⲉⲩⲥ Ⲡⲁⲡⲁ ⲁⲃⲃⲁ Ⲑⲉⲟⲇⲱⲣⲟⲥ Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.\nⲦⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ ⲠⲓⲬⲣⲓⲥⲧⲟⲥ> ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ> ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉ̀ⲑⲟⲩⲁⲃ> ϫⲉ ⲁⲕⲧⲱⲛⲕ [ⲁⲕⲓ̀] ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ. Ⲛⲁⲓ ⲛⲁⲛ.",
+        "ar": "بصلوات قديسي هذا اليوم كل واحد وواحد باسمه يارب انعم لنا بمغفرة خطايانا.\nبصلواتهم احفظ حياة أبينا المكرم رئيس الكهنة البابا أنبا تواضروس يارب انعم لنا بمغفرة خطايانا.\nنسجد لك ايها المسيح مع ابيك الصالح والروح القدس لانك قمت [أتيت] وخلصتنا إرحمنا.",
+        "ph": "Hiten ni evshi ente ni ethowab ente pai eho-oo pi owai pi owai kata pef raan: Epshois...\nHiten-no-evshee ar-eh ep-onkh impeniout ettai-ot en-archee-erevs papa ava Tawadros...\nTen oo-osht emmok opi ekhris-tos: nem pek-yot en agha-thos: nem pi-pnevma ethwoab: je ak tonk ak-soti emmon nai nan.\nهيتين نى إفشى إنتى نى اثؤواب إنتي باى إهوؤ بى اواى بى اواى كاتا بيف ران: ابشويس..\nهيتين نوإفشى: آريه إبؤنخ ام بين يوت ايت طايوت إن آرشى اي ريفس بابا أفا تواضروس\nتين أوأوشت إمموك أو بى أخرستوس: نيم بيك يوت ان أغاثوس: نيم بى ابنيفما اثؤواب: جي آك تونك آكسوتي إممون ناي نان.",
+        "ph_en": "Hiten ni evshi ente ni ethowab ente pai eho-oo pi owai pi owai kata pef raan: Epshois...",
+        "ph_ar": "Hiten-no-evshee ar-eh ep-onkh impeniout ettai-ot en-archee-erevs papa ava Tawadros... Ten oo-osht emmok opi ekhris-tos: nem pek-yot en agha-thos: nem pi-pnevma ethwoab: je ak tonk ak-soti emmon nai nan. هيتين نى إفشى إنتى نى اثؤواب إنتي باى إهوؤ بى اواى بى اواى كاتا بيف ران: ابشويس.. هيتين نوإفشى: آريه إبؤنخ ام بين يوت ايت طايوت إن آرشى اي ريفس بابا أفا تواضروس تين أوأوشت إمموك أو بى أخرستوس: نيم بيك يوت ان أغاثوس: نيم بى ابنيفما اثؤواب: جي آك تونك آكسوتي إممون ناي نان."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Hiteni — Saints of the Day, Pope Tawadros & Conclusion (1/3)",
+            "ar": "بصلوات قديسي هذا اليوم والبابا تواضروس ونسجد لك (١/٣)"
+          },
+          "text": {
+            "en": "Through the prayers of the saints of this day, each one according to his name, O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲉ ⲡⲁⲓⲉ̀ϩⲟⲟⲩ ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ> Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات قديسي هذا اليوم كل واحد وواحد باسمه يارب انعم لنا بمغفرة خطايانا.",
+            "ph": "Hiten ni evshi ente ni ethowab ente pai eho-oo pi owai pi owai kata pef raan: Epshois...\nهيتين نى إفشى إنتى نى اثؤواب إنتي باى إهوؤ بى اواى بى اواى كاتا بيف ران: ابشويس..",
+            "ph_en": "Hiten ni evshi ente ni ethowab ente pai eho-oo pi owai pi owai kata pef raan: Epshois...",
+            "ph_ar": "هيتين نى إفشى إنتى نى اثؤواب إنتي باى إهوؤ بى اواى بى اواى كاتا بيف ران: ابشويس.."
+          }
+        },
+        {
+          "title": {
+            "en": "Hiteni — Saints of the Day, Pope Tawadros & Conclusion (2/3)",
+            "ar": "بصلوات قديسي هذا اليوم والبابا تواضروس ونسجد لك (٢/٣)"
+          },
+          "text": {
+            "en": "Through their prayers, keep the life of our honored father, the high priest Papa Abba Tawadros, O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲟⲩⲉⲩⲭⲏ ⲁ̀ⲣⲉϩ ⲉ̀ⲡ̀ⲱⲛϧ ⲙ̀ⲡⲉⲛⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ⲛ̀ⲁⲣⲭⲏⲉ̀ⲣⲉⲩⲥ Ⲡⲁⲡⲁ ⲁⲃⲃⲁ Ⲑⲉⲟⲇⲱⲣⲟⲥ Ⲡϭⲟⲓⲥ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلواتهم احفظ حياة أبينا المكرم رئيس الكهنة البابا أنبا تواضروس يارب انعم لنا بمغفرة خطايانا.",
+            "ph": "Hiten-no-evshee ar-eh ep-onkh impeniout ettai-ot en-archee-erevs papa ava Tawadros...\nهيتين نوإفشى: آريه إبؤنخ ام بين يوت ايت طايوت إن آرشى اي ريفس بابا أفا تواضروس",
+            "ph_en": "Hiten-no-evshee ar-eh ep-onkh impeniout ettai-ot en-archee-erevs papa ava Tawadros...",
+            "ph_ar": "هيتين نوإفشى: آريه إبؤنخ ام بين يوت ايت طايوت إن آرشى اي ريفس بابا أفا تواضروس"
+          }
+        },
+        {
+          "title": {
+            "en": "Hiteni — Saints of the Day, Pope Tawadros & Conclusion (3/3)",
+            "ar": "بصلوات قديسي هذا اليوم والبابا تواضروس ونسجد لك (٣/٣)"
+          },
+          "text": {
+            "en": "We worship You O Christ, together with Your Good Father and the Holy Spirit, for You have risen [come] and saved us. Have mercy on us.",
+            "cop": "Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ ⲠⲓⲬⲣⲓⲥⲧⲟⲥ> ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ> ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉ̀ⲑⲟⲩⲁⲃ> ϫⲉ ⲁⲕⲧⲱⲛⲕ [ⲁⲕⲓ̀] ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ. Ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar": "نسجد لك ايها المسيح مع ابيك الصالح والروح القدس لانك قمت [أتيت] وخلصتنا إرحمنا.",
+            "ph": "Ten oo-osht emmok opi ekhris-tos: nem pek-yot en agha-thos: nem pi-pnevma ethwoab: je ak tonk ak-soti emmon nai nan.\nتين أوأوشت إمموك أو بى أخرستوس: نيم بيك يوت ان أغاثوس: نيم بى ابنيفما اثؤواب: جي آك تونك آكسوتي إممون ناي نان.",
+            "ph_en": "Ten oo-osht emmok opi ekhris-tos: nem pek-yot en agha-thos: nem pi-pnevma ethwoab: je ak tonk ak-soti emmon nai nan.",
+            "ph_ar": "تين أوأوشت إمموك أو بى أخرستوس: نيم بيك يوت ان أغاثوس: نيم بى ابنيفما اثؤواب: جي آك تونك آكسوتي إممون ناي نان."
+          }
+        }
+      ]
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest",
+        "ar": "الكاهن"
+      },
+      "title": {
+        "en": "Behmot Ghar (The Grace of our Lord)",
+        "ar": "بي إهموت غار (نعمة ربنا يسوع المسيح)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "The Grace of our Lord Jesus Christ be with your saintly spirit, my lord, the Honored father, the high priest, Pope Abba Tawadros [and our father the bishop Abba Suriel].",
+        "cop": "Ⲡⲓϩ̀ⲙⲟⲧ ⲅⲁⲣ ⲙ̀Ⲡⲉⲛϭ̅ⲥ̅ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲉϥⲉ̀ϣⲱⲡⲓ ⲛⲉⲙ ⲡⲉⲕⲁ̀ⲅⲓⲟⲛ ⲡ̀ⲛⲉⲩⲙⲁ ⲡⲁϭ̅ⲥ̅ ⲛ̀ⲓⲱⲧ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ⲛ̀ⲁⲣⲭⲏⲉ̀ⲣⲉⲩⲥ Ⲡⲁⲡⲁ ⲁⲃⲃⲁ Ⲑⲉⲟⲇⲱⲣⲟⲥ [Ⲛⲉⲙ ⲡⲉⲛⲓⲱⲧ ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲥⲟⲩⲣⲓⲏⲗ].",
+        "ar": "نعمة ربنا يسوع المسيح تكون مع روحك الطاهرة ياسيدى المكرم رئيس الكهنة البابا أنبا تواضروس [وأبينا الأسقف الأنبا سوريال].",
+        "ph": "Pi-ehmot ghar em Pen-chois Isos Pekhres-tos, ef-eshopi nem pek-agyon epnevma pashois en yot ettaiot en-arshi erefs Papa Avva Tawadros [Nem peniot en episkopos Avva Suriel].\nبى إهموت غار أمبين شويس ايسوس بي أخرستوس إف شوبى نيم بيك أجيون إن إبيفما باشويس أن يوت أيتايوت أن ارشى إرفس بابا أفا تواضروس",
+        "ph_en": "Pi-ehmot ghar em Pen-chois Isos Pekhres-tos, ef-eshopi nem pek-agyon epnevma pashois en yot ettaiot en-arshi erefs Papa Avva Tawadros [Nem peniot en episkopos Avva Suriel].",
+        "ph_ar": "بى إهموت غار أمبين شويس ايسوس بي أخرستوس إف شوبى نيم بيك أجيون إن إبيفما باشويس أن يوت أيتايوت أن ارشى إرفس بابا أفا تواضروس"
+      }
+    }
+  ]
+}

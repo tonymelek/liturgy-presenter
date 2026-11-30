@@ -1,0 +1,330 @@
+{
+  "id": "readings-gospel",
+  "number": "04",
+  "title": {
+    "en": "Liturgy Readings, Praxis Response, Trisagion & Gospel",
+    "ar": "قراءات القداس ومرد الإبركسيس والثلاث تقديسات والإنجيل"
+  },
+  "subtitle": {
+    "en": "Pauline, Catholic, Praxis, Apou-ekhroo, Agioc o Qeoc, Prayer for Gospel & Psalm Response"
+  },
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "Liturgy Readings Order: 1. The Pauline Epistle (البولس) → 2. The Catholic Epistle (الكاثوليكون) → 3. The Acts / Praxis (الإبركسيس) → 4. Praxis Response (مرد الإبركسيس) → 5. Trisagion (الثلاث تقديسات) → 6. Prayer for the Gospel (أوشية الإنجيل) → 7. Psalm & Gospel (المزمور والإنجيل).",
+        "ar": "ترتيب قراءات القداس: ١. البولس ← ٢. الكاثوليكون ← ٣. الإبركسيس ← ٤. مرد الإبركسيس ← ٥. الثلاث تقديسات ← ٦. أوشية الإنجيل ← ٧. مزمور وإنجيل القداس."
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Praxis Response — Annual & Apostles",
+        "ar": "مرد الإبركسيس (السنوي والآباء الرسل)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Their voices went forth, onto the face of the whole earth.\nHail to you, O Mary, the fair dove, who has borne unto us God the Logos.\nBlessed are You in truth, with Your Good Father and the Holy Spirit, for You have risen [come] and saved us. Have mercy upon us.",
+        "cop": "Ⲁⲡⲟⲩⲑ̀ⲣⲱⲟⲩ ϣⲉⲛⲁϥ ⲉ̀ⲃⲟⲗ ϩⲓϫⲉⲛ ⲡ̀ϩⲟ ⲙ̀ⲡ̀ⲕⲁϩⲓ ⲧⲏⲣϥ.\nⲬⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ̀> ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ> ⲑⲏ ⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ ⲙ̀Ⲫϯ Ⲡⲓⲗⲟⲅⲟⲥ.\nⲔⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ> ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ> ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ> ϫⲉ ⲁⲕⲧⲱⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+        "ar": "خرجت أصواتهم، إلى وجه الأرض كلها.\nالسلام لك يا مريم الحمامة الحسنة التي ولدت لنا الله الكلمة.\nمبارك أنت بالحقيقة مع أبيك الصالح والروح القدس لانك قمت وخلصتنا. ارحمنا.",
+        "ph": "Apo ikhro-o shenaf evol higen ipho em ipkahi tirf.\nShere ne Maria, ti-chrompi ethnesos, thi etasmisi nan em Efnoti Pilogos.\nEkesma-ro-oat Alethos: nem pek-iot en-agha-thos: nem pi-epnevma ethowab: je aktonk ak-soty emmon nai nan.\nآبو إخرو أو شيناف إيفول هيجين إبهو إم إبكاهي تيرف\nإك إزمارووت آليثوس : نيم بيك يوت إن أغاثوس: نيم بى إبنيفما اثؤاب جى آك تونك اكسوتى إممون ناى نان.",
+        "ph_en": "Apo ikhro-o shenaf evol higen ipho em ipkahi tirf.",
+        "ph_ar": "Shere ne Maria, ti-chrompi ethnesos, thi etasmisi nan em Efnoti Pilogos. Ekesma-ro-oat Alethos: nem pek-iot en-agha-thos: nem pi-epnevma ethowab: je aktonk ak-soty emmon nai nan. آبو إخرو أو شيناف إيفول هيجين إبهو إم إبكاهي تيرف إك إزمارووت آليثوس : نيم بيك يوت إن أغاثوس: نيم بى إبنيفما اثؤاب جى آك تونك اكسوتى إممون ناى نان."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Praxis Response — Annual & Apostles (1/3)",
+            "ar": "مرد الإبركسيس (السنوي والآباء الرسل) (١/٣)"
+          },
+          "text": {
+            "en": "Their voices went forth, onto the face of the whole earth.",
+            "cop": "Ⲁⲡⲟⲩⲑ̀ⲣⲱⲟⲩ ϣⲉⲛⲁϥ ⲉ̀ⲃⲟⲗ ϩⲓϫⲉⲛ ⲡ̀ϩⲟ ⲙ̀ⲡ̀ⲕⲁϩⲓ ⲧⲏⲣϥ.",
+            "ar": "خرجت أصواتهم، إلى وجه الأرض كلها.",
+            "ph": "Apo ikhro-o shenaf evol higen ipho em ipkahi tirf.\nآبو إخرو أو شيناف إيفول هيجين إبهو إم إبكاهي تيرف",
+            "ph_en": "Apo ikhro-o shenaf evol higen ipho em ipkahi tirf.",
+            "ph_ar": "آبو إخرو أو شيناف إيفول هيجين إبهو إم إبكاهي تيرف"
+          }
+        },
+        {
+          "title": {
+            "en": "Praxis Response — Annual & Apostles (2/3)",
+            "ar": "مرد الإبركسيس (السنوي والآباء الرسل) (٢/٣)"
+          },
+          "text": {
+            "en": "Hail to you, O Mary, the fair dove, who has borne unto us God the Logos.",
+            "cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ̀> ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ> ⲑⲏ ⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ ⲙ̀Ⲫϯ Ⲡⲓⲗⲟⲅⲟⲥ.",
+            "ar": "السلام لك يا مريم الحمامة الحسنة التي ولدت لنا الله الكلمة.",
+            "ph": "Shere ne Maria, ti-chrompi ethnesos, thi etasmisi nan em Efnoti Pilogos.",
+            "ph_en": "Shere ne Maria, ti-chrompi ethnesos, thi etasmisi nan em Efnoti Pilogos."
+          }
+        },
+        {
+          "title": {
+            "en": "Praxis Response — Annual & Apostles (3/3)",
+            "ar": "مرد الإبركسيس (السنوي والآباء الرسل) (٣/٣)"
+          },
+          "text": {
+            "en": "Blessed are You in truth, with Your Good Father and the Holy Spirit, for You have risen [come] and saved us. Have mercy upon us.",
+            "cop": "Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ> ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ> ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ> ϫⲉ ⲁⲕⲧⲱⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar": "مبارك أنت بالحقيقة مع أبيك الصالح والروح القدس لانك قمت وخلصتنا. ارحمنا.",
+            "ph": "Ekesma-ro-oat Alethos: nem pek-iot en-agha-thos: nem pi-epnevma ethowab: je aktonk ak-soty emmon nai nan.\nإك إزمارووت آليثوس : نيم بيك يوت إن أغاثوس: نيم بى إبنيفما اثؤاب جى آك تونك اكسوتى إممون ناى نان.",
+            "ph_en": "Ekesma-ro-oat Alethos: nem pek-iot en-agha-thos: nem pi-epnevma ethowab: je aktonk ak-soty emmon nai nan.",
+            "ph_ar": "إك إزمارووت آليثوس : نيم بيك يوت إن أغاثوس: نيم بى إبنيفما اثؤاب جى آك تونك اكسوتى إممون ناى نان."
+          }
+        }
+      ]
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Apostles' Feast Hymn — Kyrios Iesous",
+        "ar": "لحن عيد الرسل — كيريوس إيسوس",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Our Lord Jesus Christ, has chosen His Apostles.",
+        "cop": "Ⲕⲩⲣⲓⲟⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ> ⲁϥⲥⲱⲧⲡ ⲛ̀ⲛⲉϥⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ.",
+        "ar": "الرب يسوع المسيح، إختار رُسله.",
+        "ph": "Kyrios Iesous Pekhristos, afsotp en-nef apostolos.\nكيريوس إيسوس بيخريستوس، افسوتب إننيف آبوسطولوس:",
+        "ph_en": "Kyrios Iesous Pekhristos, afsotp en-nef apostolos.",
+        "ph_ar": "كيريوس إيسوس بيخريستوس، افسوتب إننيف آبوسطولوس:"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "The Trisagion (Agioc o Qeoc)",
+        "ar": "الثلاث تقديسات (آجيوس أو ثيئوس)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Holy God, Holy Mighty, Holy Immortal, born of a virgin, have mercy upon us.\nHoly God, Holy Mighty, Holy Immortal, crucified for us, have mercy upon us.\nHoly God, Holy Mighty, Holy Immortal, risen from the dead and ascended into the heavens, have mercy upon us.\nGlory be to the Father and to the Son and to the Holy Spirit, now and ever and unto the ages of the ages. Amen. O Holy Trinity, have mercy upon us.",
+        "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ> ⲟ̀ ⲉⲕ ⲡⲁⲣⲑⲉⲛⲟⲩ ⲅⲉⲛⲛⲉⲑⲏⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.\nⲀⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ> ⲟ̀ ⲥ̀ⲧⲁⲩⲣⲱⲑⲓⲥ ⲇⲓ ⲏ̀ⲙⲁⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.\nⲀⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ> ⲟ̀ ⲁ̀ⲛⲁⲥⲧⲁⲥ ⲉⲕ ⲧⲱⲛ ⲛⲉⲕⲣⲱⲛ ⲕⲉ ⲁ̀ⲛⲉⲗⲑⲱⲛ ⲓⲥ ⲧⲟⲩⲥ ⲟⲩⲣⲁⲛⲟⲩⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.\nⲆⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲁⲓ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ> ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ> ⲁ̀ⲙⲏⲛ> Ⲁⲅⲓⲁ̀ Ⲧⲣⲓⲁⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+        "ar": "قدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من ولد من العذراء، ارحمنا.\nقدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من صلب عنا، ارحمنا.\nقدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من قام من الأموات وصعد الى السموات، ارحمنا.\nالمجد للآب والابن والروح القدس الآن وكل أوان وإلى دهر الداهرين آمين. أيها الثالوث القدوس، ارحمنا.",
+        "ph": "Agios o Theos, agios ischyros, agios athanatos...\nZoxa Patri Ke Ayo Ke Agio Epnivmati Ke nin ke a-i ke estosi onas ton e-onon amen: Agia Etrias Elaison Imas.\nذكصابتري كى إيو كى آجيو بنفماتى : كانين كى آ إ : كى إستوس إيون أستون إي أونون آمين : آجيا إترياس إليسون إيماس",
+        "ph_en": "Agios o Theos, agios ischyros, agios athanatos...",
+        "ph_ar": "Zoxa Patri Ke Ayo Ke Agio Epnivmati Ke nin ke a-i ke estosi onas ton e-onon amen: Agia Etrias Elaison Imas. ذكصابتري كى إيو كى آجيو بنفماتى : كانين كى آ إ : كى إستوس إيون أستون إي أونون آمين : آجيا إترياس إليسون إيماس"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "The Trisagion (Agioc o Qeoc) (1/4)",
+            "ar": "الثلاث تقديسات (آجيوس أو ثيئوس) (١/٤)"
+          },
+          "text": {
+            "en": "Holy God, Holy Mighty, Holy Immortal, born of a virgin, have mercy upon us.",
+            "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ> ⲟ̀ ⲉⲕ ⲡⲁⲣⲑⲉⲛⲟⲩ ⲅⲉⲛⲛⲉⲑⲏⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+            "ar": "قدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من ولد من العذراء، ارحمنا.",
+            "ph": "Agios o Theos, agios ischyros, agios athanatos...",
+            "ph_en": "Agios o Theos, agios ischyros, agios athanatos..."
+          }
+        },
+        {
+          "title": {
+            "en": "The Trisagion (Agioc o Qeoc) (2/4)",
+            "ar": "الثلاث تقديسات (آجيوس أو ثيئوس) (٢/٤)"
+          },
+          "text": {
+            "en": "Holy God, Holy Mighty, Holy Immortal, crucified for us, have mercy upon us.",
+            "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ> ⲟ̀ ⲥ̀ⲧⲁⲩⲣⲱⲑⲓⲥ ⲇⲓ ⲏ̀ⲙⲁⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+            "ar": "قدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من صلب عنا، ارحمنا."
+          }
+        },
+        {
+          "title": {
+            "en": "The Trisagion (Agioc o Qeoc) (3/4)",
+            "ar": "الثلاث تقديسات (آجيوس أو ثيئوس) (٣/٤)"
+          },
+          "text": {
+            "en": "Holy God, Holy Mighty, Holy Immortal, risen from the dead and ascended into the heavens, have mercy upon us.",
+            "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ> ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ> ⲟ̀ ⲁ̀ⲛⲁⲥⲧⲁⲥ ⲉⲕ ⲧⲱⲛ ⲛⲉⲕⲣⲱⲛ ⲕⲉ ⲁ̀ⲛⲉⲗⲑⲱⲛ ⲓⲥ ⲧⲟⲩⲥ ⲟⲩⲣⲁⲛⲟⲩⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+            "ar": "قدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من قام من الأموات وصعد الى السموات، ارحمنا."
+          }
+        },
+        {
+          "title": {
+            "en": "The Trisagion (Agioc o Qeoc) (4/4)",
+            "ar": "الثلاث تقديسات (آجيوس أو ثيئوس) (٤/٤)"
+          },
+          "text": {
+            "en": "Glory be to the Father and to the Son and to the Holy Spirit, now and ever and unto the ages of the ages. Amen. O Holy Trinity, have mercy upon us.",
+            "cop": "Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲁⲓ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ> ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ> ⲁ̀ⲙⲏⲛ> Ⲁⲅⲓⲁ̀ Ⲧⲣⲓⲁⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+            "ar": "المجد للآب والابن والروح القدس الآن وكل أوان وإلى دهر الداهرين آمين. أيها الثالوث القدوس، ارحمنا.",
+            "ph": "Zoxa Patri Ke Ayo Ke Agio Epnivmati Ke nin ke a-i ke estosi onas ton e-onon amen: Agia Etrias Elaison Imas.\nذكصابتري كى إيو كى آجيو بنفماتى : كانين كى آ إ : كى إستوس إيون أستون إي أونون آمين : آجيا إترياس إليسون إيماس",
+            "ph_en": "Zoxa Patri Ke Ayo Ke Agio Epnivmati Ke nin ke a-i ke estosi onas ton e-onon amen: Agia Etrias Elaison Imas.",
+            "ph_ar": "ذكصابتري كى إيو كى آجيو بنفماتى : كانين كى آ إ : كى إستوس إيون أستون إي أونون آمين : آجيا إترياس إليسون إيماس"
+          }
+        }
+      ]
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest / Deacon / Congregation",
+        "ar": "الكاهن / الشماس / الشعب"
+      },
+      "title": {
+        "en": "The Prayer for the Gospel to the Son",
+        "ar": "أوشية الإنجيل للإبن",
+        "cop": ""
+      },
+      "text": {
+        "en": "Priest: Let us pray.\nDeacon: Stand up for prayer.\nPriest: Peace be with all.\nCongregation: And with your spirit.\n\nPriest: O Master, Lord Jesus Christ our God, Who said to His saintly, honored disciples and holy apostles, “Many prophets and righteous men have desired to see the things which you see, and have not seen them, and to hear the things which you hear and have not heard them. But as for you, blessed are your eyes for they see, and your ears for they hear.” May we be worthy to hear and to act according to Your Holy Gospels through the prayers of Your saints.\n\nDeacon: Pray for the Holy Gospel.\nCongregation: Lord have mercy.\n\nPriest: Remember also, O our Master, all those who have bidden us to remember them in our supplications and prayers which we offer up unto You, O Lord our God. Those who have already fallen asleep, repose them. Those who are sick, heal them. For You are the life of us all, the salvation of us all, the hope of us all, the healing of us all, and the resurrection of us all.",
+        "cop": "P: Ϣⲗⲏⲗ.\nD: Ⲉⲡⲓⲡ̀ⲣⲟⲥⲉⲩⲭⲏ ⲥ̀ⲧⲁⲑⲏⲧⲉ.\nP: Ⲓⲣⲏⲛⲏ ⲡⲁⲥⲓ.\nC: Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.\n\nP: Ⲫⲛⲏⲃ Ⲡϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ> ⲫⲏⲉⲧⲁϥϫⲟⲥ ⲛ̀ⲛⲉϥⲁ̀ⲅⲓⲟⲥ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ⲙ̀ⲙⲁⲑⲏⲧⲏⲥ ⲟⲩⲟϩ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ. Ϫⲉ ϩⲁⲛⲙⲏϣ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲛⲉⲙ ϩⲁⲛⲑ̀ⲙⲏⲓ ⲁⲩⲉⲣⲉ̀ⲡⲓⲑⲩⲙⲓⲛ ⲉ̀ⲛⲁⲩ ⲉ̀ⲛⲏⲉ̀ⲧⲉⲧⲉⲛⲛⲁⲩ ⲉ̀ⲣⲱⲟⲩ ⲟⲩⲟϩ ⲙ̀ⲡⲟⲩⲛⲁⲩ> ⲟⲩⲟϩ ⲉ̀ⲥⲱⲧⲉⲙ ⲉ̀ⲛⲏⲉ̀ⲧⲉⲧⲉⲛⲥⲱⲧⲉⲙ ⲉ̀ⲣⲱⲟⲩ ⲟⲩⲟϩ ⲙ̀ⲡⲟⲩⲥⲱⲧⲉⲙ. Ⲛⲑⲱⲧⲉⲛ ⲇⲉ ⲱ̀ⲟⲩⲛⲓⲁⲧⲟⲩ ⲛ̀ⲛⲉⲧⲉⲛⲃⲁⲗ ϫⲉ ⲥⲉⲛⲁⲩ> ⲛⲉⲙ ⲛⲉⲧⲉⲛⲙⲁϣϫ ϫⲉ ⲥⲉⲥⲱⲧⲉⲙ. Ⲙⲁⲣⲉⲛⲉⲣⲡ̀ⲉⲙⲡ̀ϣⲁ ⲛ̀ⲥⲱⲧⲉⲙ ⲟⲩⲟϩ ⲉ̀ⲓ̀ⲣⲓ ⲛ̀ⲛⲉⲕⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉⲑⲟⲩⲁⲃ ϧⲉⲛ ⲛⲓⲧⲱⲃϩ ⲛ̀ⲧⲉ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲁⲕ.\n\nD: Ⲡⲣⲟⲥⲉⲩⲝⲁⲥⲑⲉ ⲩ̀ⲡⲉⲣ ⲧⲟⲩ ⲁ̀ⲅⲓⲟⲩ ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲩ.\nC: Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ.\n\nP: Ⲁⲣⲓⲫ̀ⲙⲉⲩⲓ̀ ⲇⲉ ⲟⲛ ⲡⲉⲛⲛⲏⲃ ⲛ̀ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ ⲉ̀ⲧⲁⲩϩⲟⲛϩⲉⲛ ⲛⲁⲛ ⲉ̀ⲉⲣⲡⲟⲩⲙⲉⲩⲓ̀ ϧⲉⲛ ⲛⲉⲛϯϩⲟ ⲛⲉⲙ ⲛⲉⲛⲧⲱⲃϩ ⲉ̀ⲧⲉⲛⲓ̀ⲣⲓ ⲙ̀ⲙⲱⲟⲩ ⲉ̀ⲡ̀ϣⲱⲓ ϩⲁⲣⲟⲕ Ⲡϭ̅ⲥ̅ Ⲡⲉⲛⲛⲟⲩϯ. Ⲛⲏⲉ̀ⲧⲁⲩⲉⲣϣⲟⲣⲡ ⲛ̀ⲉⲛⲕⲟⲧ ⲙⲁⲙ̀ⲧⲟⲛ ⲛⲱⲟⲩ> ⲛⲏⲉⲧϣⲱⲛⲓ ⲙⲁⲧⲁⲗϭⲱⲟⲩ. Ϫⲉ ⲛ̀ⲑⲟⲕ ⲅⲁⲣ ⲡⲉ ⲡⲉⲛⲱⲛϧ ⲧⲏⲣⲟⲩ> ⲛⲉⲙ ⲡⲉⲛⲟⲩϫⲁⲓ ⲧⲏⲣⲟⲩ> ⲛⲉⲙ ⲧⲉⲛϩⲉⲗⲡⲓⲥ ⲧⲏⲣⲟⲩ> ⲛⲉⲙ ⲡⲉⲛⲧⲁⲗϭⲟ ⲧⲏⲣⲟⲩ> ⲛⲉⲙ ⲧⲉⲛⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲥ ⲧⲏⲣⲉⲛ.",
+        "ar": "الكاهن: صلُّوا.\nالشماس: للصلاةِ قفوا.\nالكاهن: السلامُ للكلِّ.\nالشعب: ولروحِكَ [أيضاً].\n\nالكاهن: أيها السيدُ الربُّ يسوعُ المسيحُ إلَهُنا، الذى قال لتلاميذِهِ القديسين المكرمين ورسلِهِ الأطهارِ: ”إن أنبياءً وأبراراً كثيرين اشْتَهَوْا أن يَرَوْا ما أنتم تَرَوْن ولم يَرَوْا وأن يسمعوا ما أنتم تسمعون ولم يسمعوا. أما أنتم فطُوبى لأعيُنِكم لأنها تُبصِرُ٬ ولأذانِكم لأنها تَسْمَع.“ فلنستحق أن نسمَعَ ونعمَلَ بأناجيلِك المقدسة بطلباتِ قديسيك.\n\nالشماس: صلُّوا من أجلِ الإنجيلِ المقدس.\nالشعب: ياربُّ ارحَم.\n\nالكاهن: أذكر أيضاً يا سيدَنا كلَّ الذين أوصونا أن نذكرَهُم في تضرعاتِنا وطلباتِنا التي نُصعِدها إليك أيها الربُّ إلَهُنا. الذين سبقوا فرقدوا، نيحهم. المرضى اشفهم. لأنك أنتَ حياتُنا كلِّنا، وخلاصُنا كلِّنا، ورجاؤُنا كُلِّنا، وشفاؤُنا كلِّنا، وقيامتُنا كلِّنا."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "The Prayer for the Gospel to the Son (1/5)",
+            "ar": "أوشية الإنجيل للإبن (١/٥)"
+          },
+          "text": {
+            "en": "Priest: Let us pray.\nDeacon: Stand up for prayer.\nPriest: Peace be with all.\nCongregation: And with your spirit.",
+            "cop": "P: Ϣⲗⲏⲗ.\nD: Ⲉⲡⲓⲡ̀ⲣⲟⲥⲉⲩⲭⲏ ⲥ̀ⲧⲁⲑⲏⲧⲉ.\nP: Ⲓⲣⲏⲛⲏ ⲡⲁⲥⲓ.\nC: Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
+            "ar": "الكاهن: صلُّوا.\nالشماس: للصلاةِ قفوا.\nالكاهن: السلامُ للكلِّ.\nالشعب: ولروحِكَ [أيضاً]."
+          }
+        },
+        {
+          "title": {
+            "en": "The Prayer for the Gospel to the Son (2/5)",
+            "ar": "أوشية الإنجيل للإبن (٢/٥)"
+          },
+          "text": {
+            "en": "Priest: O Master, Lord Jesus Christ our God, Who said to His saintly, honored disciples and holy apostles, “Many prophets and righteous men have desired to see the things which you see, and have not seen them, and to hear the things which you hear and have not heard them.",
+            "cop": "P: Ⲫⲛⲏⲃ Ⲡϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ> ⲫⲏⲉⲧⲁϥϫⲟⲥ ⲛ̀ⲛⲉϥⲁ̀ⲅⲓⲟⲥ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ⲙ̀ⲙⲁⲑⲏⲧⲏⲥ ⲟⲩⲟϩ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ. Ϫⲉ ϩⲁⲛⲙⲏϣ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲛⲉⲙ ϩⲁⲛⲑ̀ⲙⲏⲓ ⲁⲩⲉⲣⲉ̀ⲡⲓⲑⲩⲙⲓⲛ ⲉ̀ⲛⲁⲩ ⲉ̀ⲛⲏⲉ̀ⲧⲉⲧⲉⲛⲛⲁⲩ ⲉ̀ⲣⲱⲟⲩ ⲟⲩⲟϩ ⲙ̀ⲡⲟⲩⲛⲁⲩ> ⲟⲩⲟϩ ⲉ̀ⲥⲱⲧⲉⲙ ⲉ̀ⲛⲏⲉ̀ⲧⲉⲧⲉⲛⲥⲱⲧⲉⲙ ⲉ̀ⲣⲱⲟⲩ ⲟⲩⲟϩ ⲙ̀ⲡⲟⲩⲥⲱⲧⲉⲙ.",
+            "ar": "الكاهن: أيها السيدُ الربُّ يسوعُ المسيحُ إلَهُنا، الذى قال لتلاميذِهِ القديسين المكرمين ورسلِهِ الأطهارِ: ”إن أنبياءً وأبراراً كثيرين اشْتَهَوْا أن يَرَوْا ما أنتم تَرَوْن ولم يَرَوْا وأن يسمعوا ما أنتم تسمعون ولم يسمعوا."
+          }
+        },
+        {
+          "title": {
+            "en": "The Prayer for the Gospel to the Son (3/5)",
+            "ar": "أوشية الإنجيل للإبن (٣/٥)"
+          },
+          "text": {
+            "en": "But as for you, blessed are your eyes for they see, and your ears for they hear.” May we be worthy to hear and to act according to Your Holy Gospels through the prayers of Your saints.\n\nDeacon: Pray for the Holy Gospel.\nCongregation: Lord have mercy.",
+            "cop": "Ⲛⲑⲱⲧⲉⲛ ⲇⲉ ⲱ̀ⲟⲩⲛⲓⲁⲧⲟⲩ ⲛ̀ⲛⲉⲧⲉⲛⲃⲁⲗ ϫⲉ ⲥⲉⲛⲁⲩ> ⲛⲉⲙ ⲛⲉⲧⲉⲛⲙⲁϣϫ ϫⲉ ⲥⲉⲥⲱⲧⲉⲙ. Ⲙⲁⲣⲉⲛⲉⲣⲡ̀ⲉⲙⲡ̀ϣⲁ ⲛ̀ⲥⲱⲧⲉⲙ ⲟⲩⲟϩ ⲉ̀ⲓ̀ⲣⲓ ⲛ̀ⲛⲉⲕⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉⲑⲟⲩⲁⲃ ϧⲉⲛ ⲛⲓⲧⲱⲃϩ ⲛ̀ⲧⲉ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲁⲕ.\n\nD: Ⲡⲣⲟⲥⲉⲩⲝⲁⲥⲑⲉ ⲩ̀ⲡⲉⲣ ⲧⲟⲩ ⲁ̀ⲅⲓⲟⲩ ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲩ.\nC: Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ.",
+            "ar": "أما أنتم فطُوبى لأعيُنِكم لأنها تُبصِرُ٬ ولأذانِكم لأنها تَسْمَع.“ فلنستحق أن نسمَعَ ونعمَلَ بأناجيلِك المقدسة بطلباتِ قديسيك.\n\nالشماس: صلُّوا من أجلِ الإنجيلِ المقدس.\nالشعب: ياربُّ ارحَم."
+          }
+        },
+        {
+          "title": {
+            "en": "The Prayer for the Gospel to the Son (4/5)",
+            "ar": "أوشية الإنجيل للإبن (٤/٥)"
+          },
+          "text": {
+            "en": "Priest: Remember also, O our Master, all those who have bidden us to remember them in our supplications and prayers which we offer up unto You, O Lord our God. Those who have already fallen asleep, repose them. Those who are sick, heal them.",
+            "cop": "P: Ⲁⲣⲓⲫ̀ⲙⲉⲩⲓ̀ ⲇⲉ ⲟⲛ ⲡⲉⲛⲛⲏⲃ ⲛ̀ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ ⲉ̀ⲧⲁⲩϩⲟⲛϩⲉⲛ ⲛⲁⲛ ⲉ̀ⲉⲣⲡⲟⲩⲙⲉⲩⲓ̀ ϧⲉⲛ ⲛⲉⲛϯϩⲟ ⲛⲉⲙ ⲛⲉⲛⲧⲱⲃϩ ⲉ̀ⲧⲉⲛⲓ̀ⲣⲓ ⲙ̀ⲙⲱⲟⲩ ⲉ̀ⲡ̀ϣⲱⲓ ϩⲁⲣⲟⲕ Ⲡϭ̅ⲥ̅ Ⲡⲉⲛⲛⲟⲩϯ. Ⲛⲏⲉ̀ⲧⲁⲩⲉⲣϣⲟⲣⲡ ⲛ̀ⲉⲛⲕⲟⲧ ⲙⲁⲙ̀ⲧⲟⲛ ⲛⲱⲟⲩ> ⲛⲏⲉⲧϣⲱⲛⲓ ⲙⲁⲧⲁⲗϭⲱⲟⲩ.",
+            "ar": "الكاهن: أذكر أيضاً يا سيدَنا كلَّ الذين أوصونا أن نذكرَهُم في تضرعاتِنا وطلباتِنا التي نُصعِدها إليك أيها الربُّ إلَهُنا. الذين سبقوا فرقدوا، نيحهم. المرضى اشفهم."
+          }
+        },
+        {
+          "title": {
+            "en": "The Prayer for the Gospel to the Son (5/5)",
+            "ar": "أوشية الإنجيل للإبن (٥/٥)"
+          },
+          "text": {
+            "en": "For You are the life of us all, the salvation of us all, the hope of us all, the healing of us all, and the resurrection of us all.",
+            "cop": "Ϫⲉ ⲛ̀ⲑⲟⲕ ⲅⲁⲣ ⲡⲉ ⲡⲉⲛⲱⲛϧ ⲧⲏⲣⲟⲩ> ⲛⲉⲙ ⲡⲉⲛⲟⲩϫⲁⲓ ⲧⲏⲣⲟⲩ> ⲛⲉⲙ ⲧⲉⲛϩⲉⲗⲡⲓⲥ ⲧⲏⲣⲟⲩ> ⲛⲉⲙ ⲡⲉⲛⲧⲁⲗϭⲟ ⲧⲏⲣⲟⲩ> ⲛⲉⲙ ⲧⲉⲛⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲥ ⲧⲏⲣⲉⲛ.",
+            "ar": "لأنك أنتَ حياتُنا كلِّنا، وخلاصُنا كلِّنا، ورجاؤُنا كُلِّنا، وشفاؤُنا كلِّنا، وقيامتُنا كلِّنا."
+          }
+        }
+      ]
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Psalm Response (Annual)",
+        "ar": "مرد مزمور الإنجيل (السنوي)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Blessed are they in truth, the saints of this day, each one according to his name, the beloved of Christ.\nIntercede on our behalf, O lady of us all, the Mother of God, Mary, the Mother of our Savior, that He may forgive us our sins.\nPray to the Lord on our behalf, O our righteous holy father, Abba Abraam the Bishop, that He may forgive us our sins.\nFor Blessed is the Father and the Son, and the Holy Spirit, the perfect Trinity, we worship and glorify Him.",
+        "cop": "Ⲱⲟⲩⲛⲓⲁⲧⲟⲩ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ> ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲉ ⲡⲁⲓⲉ̀ϩⲟⲟⲩ> ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ> ⲛⲓⲙⲉⲛⲣⲁϯ ⲛ̀ⲧⲉ Ⲡϭ̅ⲥ̅.\nⲀⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ> ⲱ̀ ⲧⲉⲛϭ̅ⲥ̅ ⲛ̀ⲛⲏⲃ ⲧⲏⲣⲉⲛ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ> Ⲙⲁⲣⲓⲁ̀ ϯ̀ⲙⲁⲩ ⲙ̀ⲡⲉⲛⲥⲱⲧⲏⲣ> ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.\nⲦⲱⲃϩ ⲙ̀Ⲡϭ̅ⲥ̅ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ> ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲇⲓⲕⲉⲟⲥ> ⲁⲃⲃⲁ Ⲁⲃⲣⲁⲁⲙ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ> ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.\nϪⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ> ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ> ϯⲧⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ> ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+        "ar": "طوباهم بالحقيقة قديسو هذا اليوم، كل واحد بإسمه احباء المسيح.\nإشفعى فينا يا سيدتنا كلنا السيدة والدة الإله مريم ام مخلصنا ليغفر لنا خطايانا.\nأطلب من الرب عنا ياأبانا القديس الأنبا أبرآم الأسقف ليغفر لنا خطايانا.\nلأنه مبارك الآب والإبن والروح القدس الثالوث الكامل نسجد له ونمجده.",
+        "ph": "Oneyato khen o-methmi ni-ethowab ente pai e-ho-oo pi-owai pi-owai kata pefran ni-menraty ente pekhrestos.\nAri-epresvevin e-ehri ejon, O Tenshois enib-teeren ti Theotokos Maria ethmav empensoteer entef ka nen novi nan evol.\nTobh em-epshois e-ehri ejon Peniot ethowab enzekeoos Avva Abraam pi-episkopos entef ka nen novi nan evol.\nJe ef-esmaro-oot enje Efyot nem Epshiri nem Pi-Epnevma ethowab, ti Etrias etjeek evol, ten-oosht emmos ten-ti-o-oo nas.\nأونياتو خين أو ميثمى: نى اثؤواب انتيه باى ايه هوؤ: بى اواى بى اواى كاطا بفران: نى مين راتى انتيه بى اخرستوس\nآرى ابريس فيفين ايه إهرى إيجون اوتين شويس إنيب تيرين تثيه أوتوكوس ماريا اثماف ام بين سوتير انتيف كانين نوفى نان إيفول\nطوبه ام ابشويس ايه اهرى ايجون بنيوت أثوؤاب ان ذيكائوس أفا آبرام بى ابيسكوبوس انتيف كانين نوفى نان ايفول.\nجي أف إزماروؤت انجى افيوت نيم ابشيرى نيم بى ابنفما إثؤواب تى اترياس اتجيك ايفول تين أوأوشت أموس تين تى أوأو ناس",
+        "ph_en": "Oneyato khen o-methmi ni-ethowab ente pai e-ho-oo pi-owai pi-owai kata pefran ni-menraty ente pekhrestos.",
+        "ph_ar": "Ari-epresvevin e-ehri ejon, O Tenshois enib-teeren ti Theotokos Maria ethmav empensoteer entef ka nen novi nan evol. Tobh em-epshois e-ehri ejon Peniot ethowab enzekeoos Avva Abraam pi-episkopos entef ka nen novi nan evol. Je ef-esmaro-oot enje Efyot nem Epshiri nem Pi-Epnevma ethowab, ti Etrias etjeek evol, ten-oosht emmos ten-ti-o-oo nas. أونياتو خين أو ميثمى: نى اثؤواب انتيه باى ايه هوؤ: بى اواى بى اواى كاطا بفران: نى مين راتى انتيه بى اخرستوس آرى ابريس فيفين ايه إهرى إيجون اوتين شويس إنيب تيرين تثيه أوتوكوس ماريا اثماف ام بين سوتير انتيف كانين نوفى نان إيفول طوبه ام ابشويس ايه اهرى ايجون بنيوت أثوؤاب ان ذيكائوس أفا آبرام بى ابيسكوبوس انتيف كانين نوفى نان ايفول. جي أف إزماروؤت انجى افيوت نيم ابشيرى نيم بى ابنفما إثؤواب تى اترياس اتجيك ايفول تين أوأوشت أموس تين تى أوأو ناس"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Psalm Response (Annual) (1/4)",
+            "ar": "مرد مزمور الإنجيل (السنوي) (١/٤)"
+          },
+          "text": {
+            "en": "Blessed are they in truth, the saints of this day, each one according to his name, the beloved of Christ.",
+            "cop": "Ⲱⲟⲩⲛⲓⲁⲧⲟⲩ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ> ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲉ ⲡⲁⲓⲉ̀ϩⲟⲟⲩ> ⲡⲓⲟⲩⲁⲓ ⲡⲓⲟⲩⲁⲓ ⲕⲁⲧⲁ ⲡⲉϥⲣⲁⲛ> ⲛⲓⲙⲉⲛⲣⲁϯ ⲛ̀ⲧⲉ Ⲡϭ̅ⲥ̅.",
+            "ar": "طوباهم بالحقيقة قديسو هذا اليوم، كل واحد بإسمه احباء المسيح.",
+            "ph": "Oneyato khen o-methmi ni-ethowab ente pai e-ho-oo pi-owai pi-owai kata pefran ni-menraty ente pekhrestos.\nأونياتو خين أو ميثمى: نى اثؤواب انتيه باى ايه هوؤ: بى اواى بى اواى كاطا بفران: نى مين راتى انتيه بى اخرستوس",
+            "ph_en": "Oneyato khen o-methmi ni-ethowab ente pai e-ho-oo pi-owai pi-owai kata pefran ni-menraty ente pekhrestos.",
+            "ph_ar": "أونياتو خين أو ميثمى: نى اثؤواب انتيه باى ايه هوؤ: بى اواى بى اواى كاطا بفران: نى مين راتى انتيه بى اخرستوس"
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Psalm Response (Annual) (2/4)",
+            "ar": "مرد مزمور الإنجيل (السنوي) (٢/٤)"
+          },
+          "text": {
+            "en": "Intercede on our behalf, O lady of us all, the Mother of God, Mary, the Mother of our Savior, that He may forgive us our sins.",
+            "cop": "Ⲁⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ> ⲱ̀ ⲧⲉⲛϭ̅ⲥ̅ ⲛ̀ⲛⲏⲃ ⲧⲏⲣⲉⲛ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ> Ⲙⲁⲣⲓⲁ̀ ϯ̀ⲙⲁⲩ ⲙ̀ⲡⲉⲛⲥⲱⲧⲏⲣ> ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "ar": "إشفعى فينا يا سيدتنا كلنا السيدة والدة الإله مريم ام مخلصنا ليغفر لنا خطايانا.",
+            "ph": "Ari-epresvevin e-ehri ejon, O Tenshois enib-teeren ti Theotokos Maria ethmav empensoteer entef ka nen novi nan evol.\nآرى ابريس فيفين ايه إهرى إيجون اوتين شويس إنيب تيرين تثيه أوتوكوس ماريا اثماف ام بين سوتير انتيف كانين نوفى نان إيفول",
+            "ph_en": "Ari-epresvevin e-ehri ejon, O Tenshois enib-teeren ti Theotokos Maria ethmav empensoteer entef ka nen novi nan evol.",
+            "ph_ar": "آرى ابريس فيفين ايه إهرى إيجون اوتين شويس إنيب تيرين تثيه أوتوكوس ماريا اثماف ام بين سوتير انتيف كانين نوفى نان إيفول"
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Psalm Response (Annual) (3/4)",
+            "ar": "مرد مزمور الإنجيل (السنوي) (٣/٤)"
+          },
+          "text": {
+            "en": "Pray to the Lord on our behalf, O our righteous holy father, Abba Abraam the Bishop, that He may forgive us our sins.",
+            "cop": "Ⲧⲱⲃϩ ⲙ̀Ⲡϭ̅ⲥ̅ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ> ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲇⲓⲕⲉⲟⲥ> ⲁⲃⲃⲁ Ⲁⲃⲣⲁⲁⲙ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ> ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "ar": "أطلب من الرب عنا ياأبانا القديس الأنبا أبرآم الأسقف ليغفر لنا خطايانا.",
+            "ph": "Tobh em-epshois e-ehri ejon Peniot ethowab enzekeoos Avva Abraam pi-episkopos entef ka nen novi nan evol.\nطوبه ام ابشويس ايه اهرى ايجون بنيوت أثوؤاب ان ذيكائوس أفا آبرام بى ابيسكوبوس انتيف كانين نوفى نان ايفول.",
+            "ph_en": "Tobh em-epshois e-ehri ejon Peniot ethowab enzekeoos Avva Abraam pi-episkopos entef ka nen novi nan evol.",
+            "ph_ar": "طوبه ام ابشويس ايه اهرى ايجون بنيوت أثوؤاب ان ذيكائوس أفا آبرام بى ابيسكوبوس انتيف كانين نوفى نان ايفول."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Psalm Response (Annual) (4/4)",
+            "ar": "مرد مزمور الإنجيل (السنوي) (٤/٤)"
+          },
+          "text": {
+            "en": "For Blessed is the Father and the Son, and the Holy Spirit, the perfect Trinity, we worship and glorify Him.",
+            "cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡ̀ϣⲏⲣⲓ> ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ> ϯⲧⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ> ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+            "ar": "لأنه مبارك الآب والإبن والروح القدس الثالوث الكامل نسجد له ونمجده.",
+            "ph": "Je ef-esmaro-oot enje Efyot nem Epshiri nem Pi-Epnevma ethowab, ti Etrias etjeek evol, ten-oosht emmos ten-ti-o-oo nas.\nجي أف إزماروؤت انجى افيوت نيم ابشيرى نيم بى ابنفما إثؤواب تى اترياس اتجيك ايفول تين أوأوشت أموس تين تى أوأو ناس",
+            "ph_en": "Je ef-esmaro-oot enje Efyot nem Epshiri nem Pi-Epnevma ethowab, ti Etrias etjeek evol, ten-oosht emmos ten-ti-o-oo nas.",
+            "ph_ar": "جي أف إزماروؤت انجى افيوت نيم ابشيرى نيم بى ابنفما إثؤواب تى اترياس اتجيك ايفول تين أوأوشت أموس تين تى أوأو ناس"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Arabic Reader';
+  src: url('/fonts/arabic-reader.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Coptic Local';
+  src: url('/fonts/coptic.woff') format('woff');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Coptic Alt';
+  /* Replace with your alternative Coptic font URL */
+  src: url('/fonts/coptic-alt.woff') format('woff');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Cinzel', serif;
+  --font-arabic: 'Arabic Reader', 'Amiri', serif;
+  --font-coptic: 'Coptic Local', 'Noto Sans Coptic', serif;
+  --font-coptic-alt: 'Coptic Alt', 'Noto Sans Coptic', serif;
+
+  --color-liturgy-gold: #FACC15;
+  --color-liturgy-amber: #D97706;
+  --color-liturgy-crimson: #991B1B;
+  --color-liturgy-parchment: #FAF6EE;
+  --color-liturgy-parchmentCard: #FFFDF9;
+  --color-liturgy-obsidian: #0A0A0C;
+  --color-liturgy-card: #141418;
+  --color-liturgy-borderDark: #27272F;
+  --color-liturgy-borderLight: #E5DEC9;
+}
+
+@layer base {
+  * {
+    @apply border-liturgy-borderLight dark:border-liturgy-borderDark;
+  }
+
+  body {
+    @apply bg-liturgy-parchment text-stone-900 dark:bg-liturgy-obsidian dark:text-stone-100 antialiased selection:bg-amber-500/30 selection:text-amber-200;
+    font-family: var(--font-sans);
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer components {
+  .arabic-text {
+    font-family: var(--font-arabic);
+    line-height: 1.85;
+  }
+
+  .coptic-text {
+    font-family: var(--font-coptic);
+    letter-spacing: 0.01em;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(217, 119, 6, 0.4);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(217, 119, 6, 0.7);
+  }
+
+  /* Mark highlighting */
+  mark {
+    @apply bg-amber-400 text-stone-950 px-1 rounded font-semibold;
+  }
+
+  /* Focus styles */
+  button:focus-visible,
+  input:focus-visible {
+    @apply outline-none ring-2 ring-amber-500 ring-offset-2 ring-offset-liturgy-parchment dark:ring-offset-liturgy-obsidian;
+  }
+}
+
+@layer utilities {
+  .font-sans { font-family: var(--font-sans); }
+  .font-display { font-family: var(--font-display); }
+  .font-arabic { font-family: var(--font-arabic); }
+  .font-coptic { font-family: var(--font-coptic); }
+  .font-coptic-alt { font-family: var(--font-coptic-alt); }
+}
