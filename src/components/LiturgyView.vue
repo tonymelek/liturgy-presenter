@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue';
+import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue';
 import { useLiturgyStore } from '@/stores/liturgy';
 import { useKeyboardNav } from '@/composables/useKeyboardNav';
 import { useSearch } from '@/composables/useSearch';
@@ -105,15 +105,139 @@ function prevSlide() {
     currentSlide.value = totalSlides.value - 1;
   }
 }
+
+/* ------------------------------------------------------------------ *
+ * Auto-fit: grow the slide text to fill the viewport.
+ * Measures the rendered slide and binary-searches the largest
+ * `--slide-fs` that does not overflow, scaled by the size preference.
+ * ------------------------------------------------------------------ */
+const viewportEl = ref<HTMLElement | null>(null);
+const slideRef = ref<InstanceType<typeof Slide> | null>(null);
+
+// Fraction of the maximum fitted size for A-, A, A+, TV.
+const FIT_RATIO = [0.82, 0.94, 0.99, 1];
+// Leave a hair of headroom so rounding never produces a scrollbar.
+const FIT_SAFETY = 0.985;
+const FIT_MIN_PX = 10;
+const FIT_MAX_PX = 50;
+
+let fitFrame = 0;
+let resizeObserver: ResizeObserver | null = null;
+
+function slideElement(): HTMLElement | null {
+  const instance = slideRef.value as unknown as { $el?: HTMLElement } | null;
+  return instance?.$el ?? null;
+}
+
+function contentOverflows(el: HTMLElement, available: number): boolean {
+  if (el.scrollHeight > available + 1) return true;
+  if (el.getBoundingClientRect().height > available + 1) return true;
+  for (const scroller of Array.from(el.querySelectorAll<HTMLElement>('.overflow-y-auto'))) {
+    if (scroller.scrollHeight > scroller.clientHeight + 1) return true;
+  }
+  return false;
+}
+
+function applyFit() {
+  fitFrame = 0;
+  const viewport = viewportEl.value;
+  const el = slideElement();
+  if (!viewport || !el) return;
+
+  const available = viewport.clientHeight;
+  if (available < 40) return;
+
+  // Measure once at the smallest size; if it still overflows, give up gracefully.
+  el.style.setProperty('--slide-fs', `${FIT_MIN_PX}px`);
+  if (contentOverflows(el, available)) {
+    viewport.style.setProperty('--slide-fs', `${FIT_MIN_PX}px`);
+    return;
+  }
+
+  let lo = FIT_MIN_PX;
+  let hi = FIT_MAX_PX;
+  let best = FIT_MIN_PX;
+  for (let i = 0; i < 8; i++) {
+    const mid = (lo + hi) / 2;
+    el.style.setProperty('--slide-fs', `${mid}px`);
+    if (contentOverflows(el, available)) {
+      hi = mid;
+    } else {
+      best = mid;
+      lo = mid;
+    }
+  }
+
+  const ratio = FIT_RATIO[store.fontScale] ?? 1;
+  const size = Math.max(FIT_MIN_PX, Math.min(FIT_MAX_PX, best * FIT_SAFETY * ratio));
+  el.style.setProperty('--slide-fs', `${size}px`);
+  viewport.style.setProperty('--slide-fs', `${size }px`);
+}
+
+function scheduleFit() {
+  if (fitFrame) return;
+  fitFrame = requestAnimationFrame(() => {
+    fitFrame = 0;
+    applyFit();
+  });
+}
+
+function fitNow() {
+  if (fitFrame) {
+    cancelAnimationFrame(fitFrame);
+    fitFrame = 0;
+  }
+  applyFit();
+}
+
+watch(
+  () => currentSlide.value,
+  async () => {
+    await nextTick();
+    fitNow();
+  },
+  { flush: 'post' }
+);
+
+watch(
+  () => [store.fontScale, store.languages.en, store.languages.cop, store.languages.ar, store.searchQuery],
+  async () => {
+    await nextTick();
+    fitNow();
+  },
+  { flush: 'post' }
+);
+
+watch(
+  viewportEl,
+  (viewport) => {
+    resizeObserver?.disconnect();
+    resizeObserver = null;
+    if (!viewport) return;
+    resizeObserver = new ResizeObserver(scheduleFit);
+    resizeObserver.observe(viewport);
+    fitNow();
+  },
+  { flush: 'post' }
+);
+
+if (typeof document !== 'undefined' && document.fonts) {
+  document.fonts.ready.then(fitNow);
+}
+
+onBeforeUnmount(() => {
+  resizeObserver?.disconnect();
+  if (fitFrame) cancelAnimationFrame(fitFrame);
+});
 </script>
 
 <template>
-  <main class="w-full flex flex-col min-w-0 pt-2 sm:pt-2.5 pb-2">
+  <main class="w-full flex flex-col">
     <!-- Search Status Banner -->
     <SearchStatusBanner />
 
     <!-- Compact Section Header (English left, Arabic right, same line) -->
-    <div
+    <!-- <div
       v-if="!store.searchQuery || store.searchQuery.length === 0"
       class="flex items-center justify-between gap-3 min-h-[44px] px-1"
     >
@@ -135,7 +259,7 @@ function prevSlide() {
       >
         {{ sectionTitleAr }}
       </span>
-    </div>
+    </div> -->
 
     <!-- Search Results Mode -->
     <template v-if="store.searchQuery && store.searchQuery.length > 0">
@@ -164,11 +288,13 @@ function prevSlide() {
       <!-- Slide Viewport (fills remaining height) -->
         <div
           v-if="totalSlides > 0"
+          ref="viewportEl"
           class="flex-1 min-h-0 relative flex items-center justify-center overflow-hidden bg-liturgy-parchmentCard dark:bg-liturgy-card rounded-none border-none shadow-none p-0"
         >
         <!-- Active Slide -->
         <Slide
           v-if="activeSlide"
+          ref="slideRef"
             :key="`${activeSlide.index}-${activeSlide.pageIdx ?? 0}-${currentSlide}`"
           :block="activeSlide.block"
           :type="activeSlide.type"

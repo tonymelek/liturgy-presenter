@@ -39,11 +39,8 @@ onMounted(() => {
             </div>
 
             <div class="min-w-0">
-              <h1 class="font-display font-bold text-xs sm:text-sm md:text-base text-amber-900 dark:text-amber-400 truncate">
-                Archangel Michael & Saint Anthony Coptic Orthodox Church
-              </h1>
               <p class="text-[11px] sm:text-xs text-stone-600 dark:text-stone-400 truncate">
-                Oakleigh, Victoria &bull; <span class="font-medium text-red-800 dark:text-amber-200">Sunday Mass — Liturgy of Saint Basil (Annual / Apostles' Feast)</span>
+                <span class="font-medium text-red-800 dark:text-amber-200">Sunday Mass — Liturgy of Saint Basil (Annual / Apostles' Feast)</span>
               </p>
             </div>
           </div>
@@ -88,7 +85,7 @@ onMounted(() => {
     </div>
 
     <!-- Main Workspace Layout -->
-    <div class="flex min-h-[calc(100vh-105px)]">
+    <div class="flex min-h-[calc(100vh-75px)]">
       <!-- Main Content Reading Pane -->
       <LiturgyView />
     </div>

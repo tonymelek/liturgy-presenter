@@ -42,6 +42,11 @@
 }
 
 @layer base {
+  :root {
+    /* Default slide text size; overwritten by the auto-fit measurement. */
+    --slide-fs: 1.125rem;
+  }
+
   * {
     @apply border-liturgy-borderLight dark:border-liturgy-borderDark;
   }

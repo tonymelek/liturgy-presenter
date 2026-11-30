@@ -44,13 +44,16 @@ export const useLiturgyStore = defineStore('liturgy', () => {
   });
 
   // Font classes matching original
-  // English, Coptic and Arabic all share the same size at every scale.
-  const FONT_CLASSES = [
-    { body: 'text-sm sm:text-base', cop: 'text-sm sm:text-base', ar: 'text-sm sm:text-base', title: 'text-sm sm:text-base' },
-    { body: 'text-base sm:text-lg', cop: 'text-base sm:text-lg', ar: 'text-base sm:text-lg', title: 'text-base sm:text-lg' },
-    { body: 'text-lg sm:text-xl', cop: 'text-lg sm:text-xl', ar: 'text-lg sm:text-xl', title: 'text-lg sm:text-xl' },
-    { body: 'text-xl sm:text-2xl md:text-3xl leading-relaxed', cop: 'text-xl sm:text-2xl md:text-3xl leading-relaxed', ar: 'text-xl sm:text-2xl md:text-3xl leading-loose', title: 'text-xl sm:text-2xl' }
-  ];
+  // English, Coptic and Arabic share one size, driven by the auto-fit
+  // measurement in LiturgyView (`--slide-fs`); the size buttons set a
+  // fill ratio of the maximum fitted size.
+  const FIT_TEXT = {
+    body: 'text-[length:var(--slide-fs)]',
+    cop: 'text-[length:var(--slide-fs)]',
+    ar: 'text-[length:var(--slide-fs)]',
+    title: 'text-[length:calc(var(--slide-fs)*1.15)]'
+  };
+  const FONT_CLASSES = [FIT_TEXT, FIT_TEXT, FIT_TEXT, FIT_TEXT];
 
   const fontConfig = computed(() => FONT_CLASSES[fontScale.value]);
 
