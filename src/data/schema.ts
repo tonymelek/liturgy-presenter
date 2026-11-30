@@ -21,24 +21,16 @@ export interface LiturgicalPage {
   lines?: DialogueLine[];
 }
 
-export interface RubricBlock {
-  type: 'rubric';
+/** Liturgy JSON blocks (speaker fields optional on rubrics). */
+export interface LiturgicalBlock {
+  type: 'rubric' | 'speaker';
   text: LiturgicalText;
-  pages?: LiturgicalPage[];
-  lines?: DialogueLine[];
-}
-
-export interface SpeakerBlock {
-  type: 'speaker';
-  speaker: LiturgicalText;
-  title: LiturgicalText;
-  text: LiturgicalText;
+  speaker?: LiturgicalText;
+  title?: LiturgicalText;
   pages?: LiturgicalPage[];
   /** When set, render each line with its own speaker pill (same slide) */
   lines?: DialogueLine[];
 }
-
-export type LiturgicalBlock = RubricBlock | SpeakerBlock;
 
 export interface LiturgySection {
   id: string;

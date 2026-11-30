@@ -8,8 +8,9 @@ import section06 from './06-anaphora.json';
 import section07 from './07-litanies-commemoration.json';
 import section08 from './08-fraction-confession.json';
 import section09 from './09-communion-end.json';
+import type { LiturgySection } from '../schema';
 
-export const liturgySections = [
+export const liturgySections: LiturgySection[] = [
   section01,
   section02,
   section03,
@@ -19,6 +20,4 @@ export const liturgySections = [
   section07,
   section08,
   section09,
-] as const;
-
-export type LiturgySections = typeof liturgySections;
+] as LiturgySection[];

@@ -3,7 +3,7 @@ import { computed } from 'vue';
 import { useLiturgyStore } from '@/stores/liturgy';
 import LanguageColumn from './LanguageColumn.vue';
 import PhoneticBar from './PhoneticBar.vue';
-import type { LiturgicalBlock, LiturgicalText } from '@/data/schema';
+import type { LiturgicalBlock } from '@/data/schema';
 
 const store = useLiturgyStore();
 

@@ -3,7 +3,7 @@ import { computed } from 'vue';
 
 interface Props {
   item: {
-    section: { id: string; number: string; title: { en: string; ar: string } };
+    section: { id: string; number: string; title: { en?: string; ar?: string } };
     index: number;
     isActive: boolean;
   };

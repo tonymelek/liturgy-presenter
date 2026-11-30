@@ -26,7 +26,7 @@ const slides = computed(() => {
     return [];
   }
   const blocks = sec.blocks || [];
-  const slideItems: Array<{ block: LiturgicalBlock; type: 'default' | 'fullscreen' | 'twoColumn' | 'rubric' | 'minimal'; index: number; pageIdx?: number }> = [];
+  const slideItems: Array<{ block: LiturgicalBlock; type: 'default' | 'fullscreen' | 'twoColumn' | 'rubric' | 'minimal' | 'threeColumn'; index: number; pageIdx?: number }> = [];
 
   blocks.forEach((block, blockIdx) => {
     const pages = block.pages;
@@ -173,7 +173,6 @@ function prevSlide() {
           :block="activeSlide.block"
           :type="activeSlide.type"
           :font-config="store.fontConfig"
-          :section-badge="activeSlide.sectionBadge"
           :highlight="store.searchQuery"
           class="absolute inset-0 w-full h-full transition-opacity duration-300 ease-in-out"
         />
@@ -191,23 +190,28 @@ function prevSlide() {
           class="absolute inset-y-0 right-0 w-1/2 z-20 cursor-pointer"
           aria-label="Next slide"
         />
+      </div>
 
-        <!-- Slide Indicators -->
-        <div v-if="totalSlides > 1" class="absolute bottom-4 left-1/2 -translate-x-1/2 z-30 flex gap-2">
-          <button
-            v-for="(_, i) in totalSlides"
-            :key="i"
-            @click="goToSlide(i)"
-            :class="[
-              'w-2 h-2 rounded-full transition-colors',
-              currentSlide === i
-                ? 'bg-amber-600 dark:bg-amber-400'
-                : 'bg-stone-300/50 dark:bg-stone-700/50 hover:bg-stone-400 dark:hover:bg-stone-600'
-            ]"
-            :aria-current="currentSlide === i ? 'true' : 'false'"
-            :aria-label="`Slide ${i + 1}`"
-          />
-        </div>
+      <!-- Slide Indicators (below the page) -->
+      <div
+        v-if="totalSlides > 1"
+        class="mt-2 flex flex-wrap items-center justify-center gap-1"
+      >
+        <button
+          v-for="(_, i) in totalSlides"
+          :key="i"
+          @click="goToSlide(i)"
+          :class="[
+            'min-w-7 h-7 px-1.5 rounded-full border-2 text-xs font-semibold leading-none flex items-center justify-center transition-colors',
+            currentSlide === i
+              ? 'border-amber-600 dark:border-amber-400 bg-amber-500/10 text-amber-800 dark:text-amber-300'
+              : 'border-transparent text-stone-500 dark:text-stone-500 hover:bg-stone-200/70 dark:hover:bg-stone-800 hover:text-stone-700 dark:hover:text-stone-300'
+          ]"
+          :aria-current="currentSlide === i ? 'true' : 'false'"
+          :aria-label="`Slide ${i + 1}`"
+        >
+          {{ i + 1 }}
+        </button>
       </div>
 
       <div v-else class="p-10 text-center flex-1 flex flex-col items-center justify-center">

@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { LiturgicalText } from '@/data/schema';
-import { toCoptic } from '@/composables/useCoptic';
 
 interface Props {
   lang: 'en' | 'cop' | 'ar';
@@ -17,13 +16,8 @@ const markClass = 'bg-amber-400 text-stone-950 px-1 rounded font-semibold';
 
 const rawText = computed(() => props.text[props.lang] || '');
 
-const copticText = computed(() => {
-  if (props.lang === 'cop') return toCoptic(rawText.value);
-  return rawText.value;
-});
-
 const displayText = computed(() => {
-  const text = copticText.value;
+  const text = rawText.value;
   if (!props.highlight || props.highlight.length < 2) return text;
   const escaped = props.highlight.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const regex = new RegExp(`(${escaped})`, 'gi');

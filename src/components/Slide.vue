@@ -1,12 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import type { LiturgicalBlock, LiturgicalText } from '@/data/schema';
+import type { LiturgicalBlock } from '@/data/schema';
 import LanguageColumn from './LanguageColumn.vue';
 import PhoneticBar from './PhoneticBar.vue';
-import { useLiturgyStore } from '@/stores/liturgy';
-import { toCoptic } from '@/composables/useCoptic';
-
-const store = useLiturgyStore();
 
 interface Props {
   block: LiturgicalBlock;
@@ -28,8 +24,6 @@ function speakerPillClass(name?: string): string {
 }
 
 const speakerBadgeStyle = computed(() => speakerPillClass(props.block.speaker?.en));
-
-const isRubric = computed(() => props.block.type === 'rubric');
 
 const hasTextContent = computed(() => {
   const b = props.block;
@@ -187,7 +181,7 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
           class="leading-relaxed coptic-text"
           :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200']"
           style="white-space: pre-wrap"
-          v-html="highlightText(toCoptic(line.text?.cop || ''))"
+          v-html="highlightText(line.text?.cop || '')"
         />
         <div
           class="leading-relaxed arabic-text text-right"
@@ -220,7 +214,7 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
       class="grid grid-cols-3 gap-4 py-3 border-b border-stone-100/70 dark:border-stone-800/40 last:border-0 items-start"
     >
       <div class="leading-relaxed" :class="[fontConfig.body, 'text-stone-800 dark:text-stone-100']" style="white-space: pre-wrap" v-html="highlightText(row.en)" />
-      <div class="leading-relaxed coptic-text" :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200']" style="white-space: pre-wrap" v-html="highlightText(toCoptic(row.cop))" />
+      <div class="leading-relaxed coptic-text" :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200']" style="white-space: pre-wrap" v-html="highlightText(row.cop)" />
       <div class="leading-relaxed arabic-text text-right" dir="rtl" :class="[fontConfig.ar, 'text-stone-900 dark:text-stone-50']" style="white-space: pre-wrap" v-html="highlightText(row.ar)" />
     </div>
   </div>

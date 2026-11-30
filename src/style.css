@@ -17,9 +17,8 @@
 }
 
 @font-face {
-  font-family: 'Coptic Alt';
-  /* Replace with your alternative Coptic font URL */
-  src: url('/fonts/coptic-alt.woff') format('woff');
+  font-family: 'Coptic Reader';
+  src: url('/fonts/coptic_reader.woff') format('woff');
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
@@ -29,8 +28,7 @@
   --font-sans: 'Inter', sans-serif;
   --font-display: 'Cinzel', serif;
   --font-arabic: 'Arabic Reader', 'Amiri', serif;
-  --font-coptic: 'Coptic Local', 'Noto Sans Coptic', serif;
-  --font-coptic-alt: 'Coptic Alt', 'Noto Sans Coptic', serif;
+  --font-coptic: 'Coptic Reader', 'Coptic Local', serif;
 
   --color-liturgy-gold: #FACC15;
   --color-liturgy-amber: #D97706;
@@ -103,5 +101,4 @@
   .font-display { font-family: var(--font-display); }
   .font-arabic { font-family: var(--font-arabic); }
   .font-coptic { font-family: var(--font-coptic); }
-  .font-coptic-alt { font-family: var(--font-coptic-alt); }
 }

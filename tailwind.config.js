@@ -11,7 +11,6 @@ export default {
         sans: ['Inter', 'sans-serif'],
         display: ['Cinzel', 'serif'],
         arabic: ['Amiri', 'serif'],
-        coptic: ['"Noto Sans Coptic"', 'serif'],
       },
       colors: {
         liturgy: {

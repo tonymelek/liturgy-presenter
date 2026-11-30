@@ -44,12 +44,12 @@ export const useLiturgyStore = defineStore('liturgy', () => {
   });
 
   // Font classes matching original
-  // Coptic ~1.5× English at each scale (glyphs read small at Latin-equivalent sizes)
+  // English, Coptic and Arabic all share the same size at every scale.
   const FONT_CLASSES = [
-    { body: 'text-xs sm:text-sm', cop: 'text-base sm:text-lg', ar: 'text-base sm:text-lg', title: 'text-sm sm:text-base' },
-    { body: 'text-sm sm:text-base', cop: 'text-lg sm:text-xl', ar: 'text-lg sm:text-xl', title: 'text-base sm:text-lg' },
-    { body: 'text-base sm:text-lg', cop: 'text-xl sm:text-2xl', ar: 'text-xl sm:text-2xl', title: 'text-lg sm:text-xl' },
-    { body: 'text-lg sm:text-xl md:text-2xl leading-relaxed', cop: 'text-2xl sm:text-3xl md:text-4xl leading-relaxed', ar: 'text-2xl sm:text-3xl md:text-4xl leading-loose', title: 'text-xl sm:text-2xl' }
+    { body: 'text-sm sm:text-base', cop: 'text-sm sm:text-base', ar: 'text-sm sm:text-base', title: 'text-sm sm:text-base' },
+    { body: 'text-base sm:text-lg', cop: 'text-base sm:text-lg', ar: 'text-base sm:text-lg', title: 'text-base sm:text-lg' },
+    { body: 'text-lg sm:text-xl', cop: 'text-lg sm:text-xl', ar: 'text-lg sm:text-xl', title: 'text-lg sm:text-xl' },
+    { body: 'text-xl sm:text-2xl md:text-3xl leading-relaxed', cop: 'text-xl sm:text-2xl md:text-3xl leading-relaxed', ar: 'text-xl sm:text-2xl md:text-3xl leading-loose', title: 'text-xl sm:text-2xl' }
   ];
 
   const fontConfig = computed(() => FONT_CLASSES[fontScale.value]);
@@ -142,6 +142,9 @@ export const useLiturgyStore = defineStore('liturgy', () => {
 
       const savedScale = localStorage.getItem('coptic_mass_scale');
       if (savedScale !== null) fontScale.value = parseInt(savedScale, 10);
+
+      // Single Coptic typeface now; drop the old local/alt preference.
+      localStorage.removeItem('coptic_mass_coptic_font');
     } catch {}
   }
 

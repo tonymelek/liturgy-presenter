@@ -3,7 +3,7 @@ import { ref, computed } from 'vue';
 import { useLiturgyStore } from '@/stores/liturgy';
 
 const store = useLiturgyStore();
-const searchInputRef = ref<HTMLInputElement>(null);
+const searchInputRef = ref<HTMLInputElement | null>(null);
 
 const showClear = computed(() => store.searchQuery.length > 0);
 

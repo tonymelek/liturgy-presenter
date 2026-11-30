@@ -10,8 +10,6 @@ interface Props {
 
 const props = defineProps<Props>();
 
-const markClass = 'bg-amber-400 text-stone-950 px-1 rounded font-semibold';
-
 function highlightText(text: string): string {
   if (!props.highlight || props.highlight.length < 2) return text;
   const escaped = props.highlight.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

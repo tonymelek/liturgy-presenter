@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@vueuse/core": "^15.1.0",
-    "coptic-antonios-unicode": "^1.0.8",
     "pinia": "^4.1.0",
     "vue": "^3.5.46"
   },

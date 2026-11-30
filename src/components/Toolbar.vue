@@ -1,15 +1,14 @@
 <script setup lang="ts">
-import { computed } from 'vue';
 import { useLiturgyStore } from '@/stores/liturgy';
 
 const store = useLiturgyStore();
 
-const langOptions = [
+const langOptions: Array<{ key: 'en' | 'cop' | 'ar' | 'ph'; label: string; class?: string }> = [
   { key: 'en', label: 'English' },
   { key: 'cop', label: 'Coptic' },
   { key: 'ar', label: 'العربية', class: 'arabic-text text-sm leading-none' },
   { key: 'ph', label: 'Phonetic (Coptic-Ar/En)' },
-] as const;
+];
 
 const fontOptions = [
   { scale: 0, label: 'A-', title: 'Small' },
