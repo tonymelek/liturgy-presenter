@@ -16,6 +16,10 @@ export const useLiturgyStore = defineStore('liturgy', () => {
   });
   const searchQuery = ref('');
 
+  /** Set by jumpToSlide(); LiturgyView watches it to select a slide. */
+  const jumpTarget = ref<{ sectionIndex: number; slideIndex: number; seq: number } | null>(null);
+  let jumpSeq = 0;
+
   // Data - expose imported sections directly as a computed ref
   const liturgySections = ref<LiturgySection[]>(importedSections);
 
@@ -72,9 +76,19 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     }
   }
 
+  /** Jump straight to a slide found by search. */
+  function jumpToSlide(sectionIndex: number, slideIndex: number) {
+    if (sectionIndex < 0 || sectionIndex >= totalSections.value) return;
+    activeSectionIndex.value = sectionIndex;
+    jumpTarget.value = { sectionIndex, slideIndex, seq: ++jumpSeq };
+  }
+
   function toggleLanguage(lang: keyof typeof languages.value) {
-    const activeCount = Object.values(languages.value).filter(Boolean).length;
-    if (languages.value[lang] && activeCount === 1) return; // Prevent turning off all
+    // Keep at least one of the three text languages visible.
+    if (lang !== 'ph' && languages.value[lang]) {
+      const activeTextLangs = (['en', 'cop', 'ar'] as const).filter((key) => languages.value[key]).length;
+      if (activeTextLangs === 1) return;
+    }
     languages.value[lang] = !languages.value[lang];
     persistLanguages();
   }
@@ -158,6 +172,7 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     theme,
     languages,
     searchQuery,
+    jumpTarget,
     // Data
     liturgySections,
     // Computed
@@ -173,6 +188,7 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     // Actions
     setActiveSection,
     navigateSection,
+    jumpToSlide,
     toggleLanguage,
     setFontScale,
     toggleTheme,

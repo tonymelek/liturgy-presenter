@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Class-based dark mode: the theme toggle flips `.dark` on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @font-face {
   font-family: 'Arabic Reader';
   src: url('/fonts/arabic-reader.ttf') format('truetype');

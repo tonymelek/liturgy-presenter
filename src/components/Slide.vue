@@ -8,11 +8,27 @@ interface Props {
   block: LiturgicalBlock;
   type?: 'default' | 'fullscreen' | 'twoColumn' | 'rubric' | 'minimal' | 'threeColumn';
   fontConfig: { body: string; cop: string; ar: string; title: string };
+  languages: { en: boolean; cop: boolean; ar: boolean; ph: boolean };
   sectionBadge?: string;
   highlight?: string;
 }
 
 const props = defineProps<Props>();
+
+type LangKey = 'en' | 'cop' | 'ar';
+const LANG_ORDER: LangKey[] = ['en', 'cop', 'ar'];
+
+const visibleLangCount = computed(() => LANG_ORDER.filter((key) => props.languages[key]).length);
+const langGridClass = computed(
+  () => ({ 1: 'grid-cols-1', 2: 'grid-cols-2', 3: 'grid-cols-3' }[visibleLangCount.value] ?? 'grid-cols-3')
+);
+const twoColGridClass = computed(() => {
+  const shown =
+    (props.languages.en && props.block.text?.en ? 1 : 0) +
+    (props.languages.cop && props.block.text?.cop ? 1 : 0);
+  return shown >= 2 ? 'md:grid-cols-2' : 'md:grid-cols-1';
+});
+
 
 const slideType = computed(() => props.type ?? 'default');
 
@@ -78,18 +94,18 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
       <span v-if="block.speaker?.en" class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border" :class="speakerBadgeStyle">
         {{ block.speaker.en }}
       </span>
-      <h3 v-if="block.title?.en" :class="['font-display font-bold', fontConfig.title, 'text-stone-900 dark:text-amber-300']" v-html="highlightText(block.title.en)" style="white-space: pre-wrap" />
+      <h3 v-if="languages.en && block.title?.en" :class="['font-display font-bold', fontConfig.title, 'text-stone-900 dark:text-amber-300']" v-html="highlightText(block.title.en)" style="white-space: pre-wrap" />
     </div>
-    <div v-if="block.title?.ar" class="arabic-text font-bold text-base sm:text-lg text-red-900 dark:text-amber-400" dir="rtl" v-html="highlightText(block.title.ar)" style="white-space: pre-wrap" />
+    <div v-if="languages.ar && block.title?.ar" class="arabic-text font-bold text-base sm:text-lg text-red-900 dark:text-amber-400" dir="rtl" v-html="highlightText(block.title.ar)" style="white-space: pre-wrap" />
   </div>
 
   <div v-if="hasTextContent" class="grid grid-cols-1">
-    <LanguageColumn v-if="block.text.en" lang="en" label="English" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" />
-    <LanguageColumn v-if="block.text.cop" lang="cop" label="Coptic" :text="block.text" :fontClass="fontConfig.cop" :highlight="props.highlight" />
-    <LanguageColumn v-if="block.text.ar" lang="ar" label="العربية" :text="block.text" :fontClass="fontConfig.ar" :highlight="props.highlight" />
+    <LanguageColumn v-if="languages.en && block.text.en" lang="en" label="English" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" />
+    <LanguageColumn v-if="languages.cop && block.text.cop" lang="cop" label="Coptic" :text="block.text" :fontClass="fontConfig.cop" :highlight="props.highlight" />
+    <LanguageColumn v-if="languages.ar && block.text.ar" lang="ar" label="العربية" :text="block.text" :fontClass="fontConfig.ar" :highlight="props.highlight" />
   </div>
 
-  <PhoneticBar v-if="block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" />
+  <PhoneticBar v-if="languages.ph && block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" />
 </article>
 
 <!-- ============ RUBRIC: Centered instructional text ============ -->
@@ -97,8 +113,8 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
   <div v-if="sectionBadge" class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-amber-600 text-white mb-4">
     {{ sectionBadge }}
   </div>
-  <p v-if="block.text.en" :class="[fontConfig.body, 'italic font-medium']" v-html="highlightText(block.text.en)" style="white-space: pre-wrap" />
-  <p v-if="block.text.ar" :class="['arabic-text', fontConfig.ar, 'text-right mt-4']" dir="rtl" v-html="highlightText(block.text.ar)" style="white-space: pre-wrap" />
+  <p v-if="languages.en && block.text.en" :class="[fontConfig.body, 'italic font-medium']" v-html="highlightText(block.text.en)" style="white-space: pre-wrap" />
+  <p v-if="languages.ar && block.text.ar" :class="['arabic-text', fontConfig.ar, 'text-right mt-4']" dir="rtl" v-html="highlightText(block.text.ar)" style="white-space: pre-wrap" />
 </article>
 
 <!-- ============ FULLSCREEN: Large text filling the slide ============ -->
@@ -107,12 +123,12 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
     {{ sectionBadge }}
   </div>
 
-  <h3 v-if="block.title?.en" class="font-display font-bold text-3xl sm:text-5xl md:text-6xl text-stone-900 dark:text-amber-300 mb-8 text-center leading-tight" v-html="highlightText(block.title.en)" style="white-space: pre-wrap" />
-  <h3 v-if="block.title?.ar" class="arabic-text font-bold text-3xl sm:text-5xl md:text-6xl text-red-900 dark:text-amber-400 mb-8 text-center leading-tight" dir="rtl" v-html="highlightText(block.title.ar)" style="white-space: pre-wrap" />
+  <h3 v-if="languages.en && block.title?.en" class="font-display font-bold text-3xl sm:text-5xl md:text-6xl text-stone-900 dark:text-amber-300 mb-8 text-center leading-tight" v-html="highlightText(block.title.en)" style="white-space: pre-wrap" />
+  <h3 v-if="languages.ar && block.title?.ar" class="arabic-text font-bold text-3xl sm:text-5xl md:text-6xl text-red-900 dark:text-amber-400 mb-8 text-center leading-tight" dir="rtl" v-html="highlightText(block.title.ar)" style="white-space: pre-wrap" />
 
-  <div v-if="block.text?.en" class="text-center" :class="fontConfig.body" v-html="highlightText(block.text.en)" style="white-space: pre-wrap" />
-  <div v-if="block.text?.ar" class="arabic-text text-center mt-6" dir="rtl" :class="fontConfig.ar" v-html="highlightText(block.text.ar)" style="white-space: pre-wrap" />
-  <div v-if="block.text?.cop" class="coptic-text text-center mt-6 text-amber-950 dark:text-amber-200" dir="rtl" :class="fontConfig.cop" v-html="highlightText(block.text.cop)" style="white-space: pre-wrap" />
+  <div v-if="languages.en && block.text?.en" class="text-center" :class="fontConfig.body" v-html="highlightText(block.text.en)" style="white-space: pre-wrap" />
+  <div v-if="languages.ar && block.text?.ar" class="arabic-text text-center mt-6" dir="rtl" :class="fontConfig.ar" v-html="highlightText(block.text.ar)" style="white-space: pre-wrap" />
+  <div v-if="languages.cop && block.text?.cop" class="coptic-text text-center mt-6 text-amber-950 dark:text-amber-200" dir="rtl" :class="fontConfig.cop" v-html="highlightText(block.text.cop)" style="white-space: pre-wrap" />
 </article>
 
 <!-- ============ TWO COLUMN: Split layout (e.g., English | Coptic) ============ -->
@@ -121,37 +137,40 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
     {{ sectionBadge }}
   </div>
 
-  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 h-full">
+  <div class="grid grid-cols-1 gap-6 h-full" :class="twoColGridClass">
     <!-- Left column: English -->
-    <div v-if="block.text?.en" class="p-4 rounded-xl bg-stone-50/50 dark:bg-stone-900/50 border border-stone-200/50 dark:border-stone-800/50">
+    <div v-if="languages.en && block.text?.en" class="p-4 rounded-xl bg-stone-50/50 dark:bg-stone-900/50 border border-stone-200/50 dark:border-stone-800/50">
       <h4 class="font-display font-bold text-stone-900 dark:text-amber-300 mb-3 text-sm sm:text-base">English</h4>
       <div :class="[fontConfig.body, 'text-stone-800 dark:text-stone-100 leading-relaxed']" v-html="highlightText(block.text.en)" style="white-space: pre-wrap;" />
     </div>
 
     <!-- Right column: Coptic -->
-    <div v-if="block.text?.cop" class="p-4 rounded-xl bg-amber-50/50 dark:bg-amber-900/10 border border-amber-200/50 dark:border-stone-800/50">
+    <div v-if="languages.cop && block.text?.cop" class="p-4 rounded-xl bg-amber-50/50 dark:bg-amber-900/10 border border-amber-200/50 dark:border-stone-800/50">
       <h4 class="font-display font-bold text-amber-950 dark:text-amber-300 mb-3 text-sm sm:text-base">Coptic</h4>
       <div class="coptic-text" :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200 leading-relaxed']" v-html="highlightText(block.text.cop)" style="white-space: pre-wrap;" />
     </div>
   </div>
 
-  <PhoneticBar v-if="block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" class="mt-6" />
+  <PhoneticBar v-if="languages.ph && block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" class="mt-6" />
 </article>
 
 <!-- ============ THREE COLUMN: dialogue lines OR verse-aligned languages ============ -->
 <article v-else-if="isThreeColumn" class="w-full h-full flex flex-col">
   <!-- Title -->
-  <div class="px-4 sm:px-6 py-3 text-center shrink-0">
-    <h3 v-if="block.title?.en" class="font-display font-bold text-xl sm:text-2xl text-stone-900 dark:text-amber-300 mb-1" v-html="highlightText(block.title.en)" style="white-space: pre-wrap" />
-    <h3 v-if="block.title?.ar" class="arabic-text font-bold text-lg sm:text-xl text-red-900 dark:text-amber-400 mb-1" dir="rtl" v-html="highlightText(block.title.ar)" style="white-space: pre-wrap" />
+  <div
+    v-if="(languages.en && block.title?.en) || (languages.ar && block.title?.ar)"
+    class="px-4 sm:px-6 py-3 text-center shrink-0"
+  >
+    <h3 v-if="languages.en && block.title?.en" class="font-display font-bold text-xl sm:text-2xl text-stone-900 dark:text-amber-300 mb-1" v-html="highlightText(block.title.en)" style="white-space: pre-wrap" />
+    <h3 v-if="languages.ar && block.title?.ar" class="arabic-text font-bold text-lg sm:text-xl text-red-900 dark:text-amber-400 mb-1" dir="rtl" v-html="highlightText(block.title.ar)" style="white-space: pre-wrap" />
   </div>
 
   <!-- Mode A: structured dialogue lines (pill per speaker, same slide) -->
   <div v-if="hasDialogueLines" class="flex flex-col px-4 sm:px-6 flex-1 min-h-0 overflow-y-auto gap-4">
-    <div class="grid grid-cols-3 gap-4 pb-2 border-b border-stone-200/60 dark:border-stone-800/60 sticky top-0 bg-liturgy-parchmentCard dark:bg-liturgy-card z-10">
-      <div class="text-[10px] uppercase tracking-widest font-semibold text-stone-400">English</div>
-      <div class="text-[10px] uppercase tracking-widest font-semibold text-amber-700 dark:text-amber-400">Coptic</div>
-      <div class="text-[10px] uppercase tracking-widest font-semibold text-stone-400 text-right">العربية</div>
+    <div class="grid gap-4 pb-2 border-b border-stone-200/60 dark:border-stone-800/60 sticky top-0 bg-liturgy-parchmentCard dark:bg-liturgy-card z-10" :class="langGridClass">
+      <div v-if="languages.en" class="text-[10px] uppercase tracking-widest font-semibold text-stone-400">English</div>
+      <div v-if="languages.cop" class="text-[10px] uppercase tracking-widest font-semibold text-amber-700 dark:text-amber-400">Coptic</div>
+      <div v-if="languages.ar" class="text-[10px] uppercase tracking-widest font-semibold text-stone-400 text-right">العربية</div>
     </div>
 
     <div
@@ -170,20 +189,23 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
       </div>
 
       <!-- Aligned languages for this speaker turn -->
-      <div class="grid grid-cols-3 gap-4 items-start">
+      <div class="grid gap-4 items-start" :class="langGridClass">
         <div
+          v-if="languages.en"
           class="leading-relaxed"
           :class="[fontConfig.body, 'text-stone-800 dark:text-stone-100']"
           style="white-space: pre-wrap"
           v-html="highlightText(line.text?.en || '')"
         />
         <div
+          v-if="languages.cop"
           class="leading-relaxed coptic-text"
           :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200']"
           style="white-space: pre-wrap"
           v-html="highlightText(line.text?.cop || '')"
         />
         <div
+          v-if="languages.ar"
           class="leading-relaxed arabic-text text-right"
           dir="rtl"
           :class="[fontConfig.ar, 'text-stone-900 dark:text-stone-50']"
@@ -202,24 +224,25 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
       </span>
     </div>
 
-    <div class="grid grid-cols-3 gap-4 pb-2 border-b border-stone-200/60 dark:border-stone-800/60 sticky top-0 bg-liturgy-parchmentCard dark:bg-liturgy-card z-10">
-      <div class="text-[10px] uppercase tracking-widest font-semibold text-stone-400">English</div>
-      <div class="text-[10px] uppercase tracking-widest font-semibold text-amber-700 dark:text-amber-400">Coptic</div>
-      <div class="text-[10px] uppercase tracking-widest font-semibold text-stone-400 text-right">العربية</div>
+    <div class="grid gap-4 pb-2 border-b border-stone-200/60 dark:border-stone-800/60 sticky top-0 bg-liturgy-parchmentCard dark:bg-liturgy-card z-10" :class="langGridClass">
+      <div v-if="languages.en" class="text-[10px] uppercase tracking-widest font-semibold text-stone-400">English</div>
+      <div v-if="languages.cop" class="text-[10px] uppercase tracking-widest font-semibold text-amber-700 dark:text-amber-400">Coptic</div>
+      <div v-if="languages.ar" class="text-[10px] uppercase tracking-widest font-semibold text-stone-400 text-right">العربية</div>
     </div>
 
     <div
       v-for="(row, i) in verseRows"
       :key="i"
-      class="grid grid-cols-3 gap-4 py-3 border-b border-stone-100/70 dark:border-stone-800/40 last:border-0 items-start"
+      class="grid gap-4 py-3 border-b border-stone-100/70 dark:border-stone-800/40 last:border-0 items-start"
+      :class="langGridClass"
     >
-      <div class="leading-relaxed" :class="[fontConfig.body, 'text-stone-800 dark:text-stone-100']" style="white-space: pre-wrap" v-html="highlightText(row.en)" />
-      <div class="leading-relaxed coptic-text" :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200']" style="white-space: pre-wrap" v-html="highlightText(row.cop)" />
-      <div class="leading-relaxed arabic-text text-right" dir="rtl" :class="[fontConfig.ar, 'text-stone-900 dark:text-stone-50']" style="white-space: pre-wrap" v-html="highlightText(row.ar)" />
+      <div v-if="languages.en" class="leading-relaxed" :class="[fontConfig.body, 'text-stone-800 dark:text-stone-100']" style="white-space: pre-wrap" v-html="highlightText(row.en)" />
+      <div v-if="languages.cop" class="leading-relaxed coptic-text" :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200']" style="white-space: pre-wrap" v-html="highlightText(row.cop)" />
+      <div v-if="languages.ar" class="leading-relaxed arabic-text text-right" dir="rtl" :class="[fontConfig.ar, 'text-stone-900 dark:text-stone-50']" style="white-space: pre-wrap" v-html="highlightText(row.ar)" />
     </div>
   </div>
 
-  <PhoneticBar v-if="block.text?.ph || block.text?.ph_en || block.text?.ph_ar" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" class="mt-2" />
+  <PhoneticBar v-if="languages.ph && (block.text?.ph || block.text?.ph_en || block.text?.ph_ar)" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" class="mt-2" />
 </article>
 
 <!-- ============ MINIMAL: Clean simple layout (fallback) ============ -->
@@ -228,13 +251,13 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
     {{ sectionBadge }}
   </div>
 
-  <h3 v-if="block.title?.en" class="font-display font-bold text-xl sm:text-2xl text-stone-900 dark:text-stone-100 mb-2" v-html="highlightText(block.title.en)" />
-  <h3 v-if="block.title?.ar" class="arabic-text font-bold text-lg sm:text-xl text-red-900 dark:text-amber-400 mb-4" dir="rtl" v-html="highlightText(block.title.ar)" />
+  <h3 v-if="languages.en && block.title?.en" class="font-display font-bold text-xl sm:text-2xl text-stone-900 dark:text-stone-100 mb-2" v-html="highlightText(block.title.en)" />
+  <h3 v-if="languages.ar && block.title?.ar" class="arabic-text font-bold text-lg sm:text-xl text-red-900 dark:text-amber-400 mb-4" dir="rtl" v-html="highlightText(block.title.ar)" />
 
-  <div v-if="block.text?.en" :class="[fontConfig.body, 'text-stone-800 dark:text-stone-100 leading-relaxed mb-4']" v-html="highlightText(block.text.en)" style="white-space: pre-wrap;" />
-  <div v-if="block.text?.cop" class="coptic-text" :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200 leading-relaxed mb-4']" v-html="highlightText(block.text.cop)" style="white-space: pre-wrap;" />
-  <div v-if="block.text?.ar" class="arabic-text" :class="[fontConfig.ar, 'text-stone-900 dark:text-stone-50 leading-relaxed']" dir="rtl" v-html="highlightText(block.text.ar)" style="white-space: pre-wrap;" />
+  <div v-if="languages.en && block.text?.en" :class="[fontConfig.body, 'text-stone-800 dark:text-stone-100 leading-relaxed mb-4']" v-html="highlightText(block.text.en)" style="white-space: pre-wrap;" />
+  <div v-if="languages.cop && block.text?.cop" class="coptic-text" :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200 leading-relaxed mb-4']" v-html="highlightText(block.text.cop)" style="white-space: pre-wrap;" />
+  <div v-if="languages.ar && block.text?.ar" class="arabic-text" :class="[fontConfig.ar, 'text-stone-900 dark:text-stone-50 leading-relaxed']" dir="rtl" v-html="highlightText(block.text.ar)" style="white-space: pre-wrap;" />
 
-  <PhoneticBar v-if="block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" class="mt-4" />
+  <PhoneticBar v-if="languages.ph && block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" class="mt-4" />
 </article>
 </template>

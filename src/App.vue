@@ -3,6 +3,7 @@ import { onMounted, ref } from 'vue';
 import { useLiturgyStore } from '@/stores/liturgy';
 import Toolbar from '@/components/Toolbar.vue';
 import SearchToolbar from '@/components/SearchToolbar.vue';
+import SearchResultsPanel from '@/components/SearchResultsPanel.vue';
 import Navigation from '@/components/Navigation.vue';
 import LiturgyView from '@/components/LiturgyView.vue';
 
@@ -80,6 +81,7 @@ onMounted(() => {
         <!-- Search -->
         <div class="mt-6">
           <SearchToolbar />
+          <SearchResultsPanel @select="controlsDrawerOpen = false" />
         </div>
       </div>
     </div>

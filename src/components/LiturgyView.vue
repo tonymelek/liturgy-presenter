@@ -2,85 +2,21 @@
 import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue';
 import { useLiturgyStore } from '@/stores/liturgy';
 import { useKeyboardNav } from '@/composables/useKeyboardNav';
-import { useSearch } from '@/composables/useSearch';
 import { liturgySections } from '@/data/sections';
-import SearchStatusBanner from './SearchStatusBanner.vue';
+import { buildSlides } from '@/lib/slides';
 import Slide from './Slide.vue';
-import type { LiturgicalBlock } from '@/data/schema';
 
 const store = useLiturgyStore();
 useKeyboardNav();
 
-const { searchResults, hasResults } = useSearch();
-
 // Slide navigation state
 const currentSlide = ref(0);
 
-// Slides: each block becomes one slide; explicit `pages` in JSON split into multiple slides
-const slides = computed(() => {
-  const sections = liturgySections;
-  const idx = store.activeSectionIndex;
-  const sec = sections?.[idx];
-  if (!sec) {
-    console.warn('[LiturgyView] no section at index', idx, 'sections count:', sections?.length);
-    return [];
-  }
-  const blocks = sec.blocks || [];
-  const slideItems: Array<{ block: LiturgicalBlock; type: 'default' | 'fullscreen' | 'twoColumn' | 'rubric' | 'minimal' | 'threeColumn'; index: number; pageIdx?: number }> = [];
-
-  blocks.forEach((block, blockIdx) => {
-    const pages = block.pages;
-    // Explicit pages -> each page is its own slide (you control semantic alignment per language)
-    if (pages && pages.length > 0) {
-      pages.forEach((page, pageIdx) => {
-        const slideBlock: LiturgicalBlock = {
-          ...block,
-          text: page.text ?? block.text,
-          title: page.title ?? block.title,
-          lines: page.lines,
-        };
-        let t: typeof slideItems[number]['type'] = 'default';
-        if (block.type === 'rubric') t = 'rubric';
-        // Dialogue lines or all three languages -> three-column / dialogue layout
-        else if (page.lines && page.lines.length > 0) t = 'threeColumn';
-        else if (page.text?.en && page.text?.cop && page.text?.ar) t = 'threeColumn';
-        else if (page.text?.en && page.text?.cop && !page.text?.ar) t = 'twoColumn';
-        else if (block.type === 'speaker' && page.text?.en && page.text?.en.length > 400) t = 'fullscreen';
-        else if (block.type === 'speaker' && page.text?.en && page.text?.en.length < 120) t = 'minimal';
-        slideItems.push({ block: slideBlock, type: t, index: blockIdx, pageIdx });
-      });
-      return;
-    }
-    // No pages -> block is one slide (current behavior)
-    let t: typeof slideItems[number]['type'] = 'default';
-    if (block.type === 'rubric') t = 'rubric';
-    else if (block.lines && block.lines.length > 0) t = 'threeColumn';
-    else if (block.text?.en && block.text?.cop && block.text?.ar) t = 'threeColumn';
-    else if (block.text?.en && block.text?.cop && !block.text?.ar) t = 'twoColumn';
-    else if (block.type === 'speaker' && block.text?.en && block.text?.en.length > 400) t = 'fullscreen';
-    else if (block.type === 'speaker' && block.text?.en && block.text?.en.length < 120) t = 'minimal';
-    slideItems.push({ block, type: t, index: blockIdx });
-  });
-
-  return slideItems;
-});
+// Each block is one slide; explicit `pages` in JSON split into several slides.
+const slides = computed(() => buildSlides(liturgySections[store.activeSectionIndex], store.activeSectionIndex));
 
 const totalSlides = computed(() => slides.value.length);
 const activeSlide = computed(() => slides.value[currentSlide.value] ?? null);
-
-const sectionNumber = computed(() => {
-  const sec = liturgySections[store.activeSectionIndex];
-  return sec?.number ?? '?';
-});
-const sectionCount = computed(() => liturgySections.length);
-const sectionTitleEn = computed(() => {
-  const sec = liturgySections[store.activeSectionIndex];
-  return sec?.title?.en ?? '';
-});
-const sectionTitleAr = computed(() => {
-  const sec = liturgySections[store.activeSectionIndex];
-  return sec?.title?.ar ?? '';
-});
 
 function goToSlide(index: number) {
   if (index >= 0 && index < totalSlides.value) {
@@ -199,8 +135,35 @@ watch(
   { flush: 'post' }
 );
 
+// Search results (and the section list) change which section is active.
+// Apply a requested jump on the same render pass, otherwise start the new
+// section at its first slide so we never point past the end of its slides.
+let appliedJumpSeq = -1;
+
 watch(
-  () => [store.fontScale, store.languages.en, store.languages.cop, store.languages.ar, store.searchQuery],
+  () => [store.activeSectionIndex, store.jumpTarget] as const,
+  async ([sectionIndex], previous) => {
+    await nextTick();
+    const target = store.jumpTarget;
+    const last = Math.max(0, totalSlides.value - 1);
+
+    if (target && target.sectionIndex === sectionIndex && target.seq !== appliedJumpSeq) {
+      appliedJumpSeq = target.seq;
+      currentSlide.value = Math.min(Math.max(0, target.slideIndex), last);
+      return;
+    }
+
+    if (previous && previous[0] !== sectionIndex) {
+      currentSlide.value = 0;
+    } else if (currentSlide.value > last) {
+      currentSlide.value = last;
+    }
+  },
+  { flush: 'post' }
+);
+
+watch(
+  () => [store.fontScale, store.languages.en, store.languages.cop, store.languages.ar, store.languages.ph, store.searchQuery],
   async () => {
     await nextTick();
     fitNow();
@@ -233,9 +196,6 @@ onBeforeUnmount(() => {
 
 <template>
   <main class="w-full flex flex-col">
-    <!-- Search Status Banner -->
-    <SearchStatusBanner />
-
     <!-- Compact Section Header (English left, Arabic right, same line) -->
     <!-- <div
       v-if="!store.searchQuery || store.searchQuery.length === 0"
@@ -261,30 +221,7 @@ onBeforeUnmount(() => {
       </span>
     </div> -->
 
-    <!-- Search Results Mode -->
-    <template v-if="store.searchQuery && store.searchQuery.length > 0">
-      <div v-if="!hasResults" class="p-10 text-center rounded-2xl bg-liturgy-parchmentCard dark:bg-liturgy-card border border-liturgy-borderLight dark:border-liturgy-borderDark flex-1 flex flex-col items-center justify-center">
-        <p class="text-stone-500 dark:text-stone-400 text-sm">
-          No liturgical passages matched "<span class="font-semibold text-amber-500">{{ store.searchQuery }}</span>".
-        </p>
-      </div>
-      <template v-else>
-        <div class="space-y-4 flex-1 overflow-y-auto">
-          <Slide
-            v-for="result in searchResults"
-            :key="result.section.id + '_' + result.block.type"
-            :block="result.block"
-            type="default"
-            :font-config="store.fontConfig"
-            :section-badge="result.section.number + ' • ' + result.section.title.en"
-            :highlight="store.searchQuery"
-          />
-        </div>
-      </template>
-    </template>
-
-    <!-- Normal Section View (Slideshow) -->
-    <template v-else>
+    <!-- Slideshow -->
       <!-- Slide Viewport (fills remaining height) -->
         <div
           v-if="totalSlides > 0"
@@ -299,6 +236,7 @@ onBeforeUnmount(() => {
           :block="activeSlide.block"
           :type="activeSlide.type"
           :font-config="store.fontConfig"
+          :languages="store.languages"
           :highlight="store.searchQuery"
           class="absolute inset-0 w-full h-full transition-opacity duration-300 ease-in-out"
         />
@@ -343,6 +281,5 @@ onBeforeUnmount(() => {
       <div v-else class="p-10 text-center flex-1 flex flex-col items-center justify-center">
         <p class="text-stone-500 dark:text-stone-400 text-sm">No slides in this section.</p>
       </div>
-    </template>
   </main>
 </template>
