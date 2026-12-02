@@ -3,11 +3,12 @@ import { useLiturgyStore } from '@/stores/liturgy';
 
 const store = useLiturgyStore();
 
-const langOptions: Array<{ key: 'en' | 'cop' | 'ar' | 'ph'; label: string; class?: string }> = [
+const langOptions: Array<{ key: 'en' | 'cop' | 'ar' | 'phEn' | 'phAr'; label: string; class?: string }> = [
   { key: 'en', label: 'English' },
   { key: 'cop', label: 'Coptic' },
   { key: 'ar', label: 'العربية', class: 'arabic-text text-sm leading-none' },
-  { key: 'ph', label: 'Phonetic (Coptic-Ar/En)' },
+  { key: 'phEn', label: 'Phonetic EN' },
+  { key: 'phAr', label: 'Phonetic AR' },
 ];
 
 const fontOptions = [

@@ -2,7 +2,6 @@
 import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue';
 import { useLiturgyStore } from '@/stores/liturgy';
 import { useKeyboardNav } from '@/composables/useKeyboardNav';
-import { liturgySections } from '@/data/sections';
 import { buildSlides } from '@/lib/slides';
 import Slide from './Slide.vue';
 
@@ -13,7 +12,9 @@ useKeyboardNav();
 const currentSlide = ref(0);
 
 // Each block is one slide; explicit `pages` in JSON split into several slides.
-const slides = computed(() => buildSlides(liturgySections[store.activeSectionIndex], store.activeSectionIndex));
+const slides = computed(() =>
+  buildSlides(store.liturgySections[store.activeSectionIndex], store.activeSectionIndex)
+);
 
 const totalSlides = computed(() => slides.value.length);
 const activeSlide = computed(() => slides.value[currentSlide.value] ?? null);
@@ -135,6 +136,29 @@ watch(
   { flush: 'post' }
 );
 
+// Readings arrive asynchronously and replace the active section's blocks, so
+// a slide can change content (loading → verses) without a slide/index change.
+watch(
+  activeSlide,
+  async () => {
+    await nextTick();
+    fitNow();
+  },
+  { flush: 'post' }
+);
+
+// When async readings change how many slides a section has, keep the cursor in range.
+watch(
+  totalSlides,
+  async (count) => {
+    await nextTick();
+    if (count === 0) return;
+    if (currentSlide.value > count - 1) currentSlide.value = count - 1;
+    fitNow();
+  },
+  { flush: 'post' }
+);
+
 // Search results (and the section list) change which section is active.
 // Apply a requested jump on the same render pass, otherwise start the new
 // section at its first slide so we never point past the end of its slides.
@@ -163,7 +187,7 @@ watch(
 );
 
 watch(
-  () => [store.fontScale, store.languages.en, store.languages.cop, store.languages.ar, store.languages.ph, store.searchQuery],
+  () => [store.fontScale, store.languages.en, store.languages.cop, store.languages.ar, store.languages.phEn, store.languages.phAr, store.searchQuery],
   async () => {
     await nextTick();
     fitNow();

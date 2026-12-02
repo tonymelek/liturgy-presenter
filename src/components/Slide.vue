@@ -6,9 +6,9 @@ import PhoneticBar from './PhoneticBar.vue';
 
 interface Props {
   block: LiturgicalBlock;
-  type?: 'default' | 'fullscreen' | 'twoColumn' | 'rubric' | 'minimal' | 'threeColumn';
+  type?: 'default' | 'fullscreen' | 'twoColumn' | 'rubric' | 'minimal' | 'threeColumn' | 'reading';
   fontConfig: { body: string; cop: string; ar: string; title: string };
-  languages: { en: boolean; cop: boolean; ar: boolean; ph: boolean };
+  languages: { en: boolean; cop: boolean; ar: boolean; phEn: boolean; phAr: boolean };
   sectionBadge?: string;
   highlight?: string;
 }
@@ -81,6 +81,15 @@ const isFullscreen = computed(() => slideType.value === 'fullscreen');
 const isTwoColumn = computed(() => slideType.value === 'twoColumn');
 const isRubricTpl = computed(() => slideType.value === 'rubric');
 const isThreeColumn = computed(() => slideType.value === 'threeColumn');
+const isReading = computed(() => slideType.value === 'reading');
+
+/** Side-by-side only when both reading languages are visible. */
+const readingGridClass = computed(() => {
+  const shown =
+    (props.languages.en && props.block.text?.en ? 1 : 0) +
+    (props.languages.ar && props.block.text?.ar ? 1 : 0);
+  return shown >= 2 ? 'md:grid-cols-2' : 'grid-cols-1';
+});
 </script>
 
 <template>
@@ -105,7 +114,7 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
     <LanguageColumn v-if="languages.ar && block.text.ar" lang="ar" label="العربية" :text="block.text" :fontClass="fontConfig.ar" :highlight="props.highlight" />
   </div>
 
-  <PhoneticBar v-if="languages.ph && block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" />
+  <PhoneticBar v-if="block.text.ph" :text="block.text" :font-class="fontConfig.body" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" />
 </article>
 
 <!-- ============ RUBRIC: Centered instructional text ============ -->
@@ -151,7 +160,7 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
     </div>
   </div>
 
-  <PhoneticBar v-if="languages.ph && block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" class="mt-6" />
+  <PhoneticBar v-if="block.text.ph" :text="block.text" :font-class="fontConfig.body" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" class="mt-6" />
 </article>
 
 <!-- ============ THREE COLUMN: dialogue lines OR verse-aligned languages ============ -->
@@ -242,7 +251,55 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
     </div>
   </div>
 
-  <PhoneticBar v-if="languages.ph && (block.text?.ph || block.text?.ph_en || block.text?.ph_ar)" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" class="mt-2" />
+  <PhoneticBar v-if="block.text?.ph || block.text?.ph_en || block.text?.ph_ar" :text="block.text" :font-class="fontConfig.body" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" class="mt-2" />
+</article>
+
+<!-- ============ READING: Citation title + verse text ============ -->
+<article v-else-if="isReading" class="w-full h-full flex flex-col p-5 sm:p-8 overflow-hidden">
+  <header class="shrink-0 text-center border-b border-stone-200/70 dark:border-stone-800/70 pb-3 mb-4">
+    <div
+      v-if="block.reading"
+      class="text-[10px] font-bold uppercase tracking-widest text-amber-700 dark:text-amber-400"
+    >
+      {{ block.reading.label.en }}
+      <span v-if="(block.reading.parts ?? 1) > 1" class="text-stone-400 dark:text-stone-500">
+        · {{ block.reading.part }}/{{ block.reading.parts }}
+      </span>
+    </div>
+
+    <h3
+      v-if="languages.en && block.title?.en"
+      :class="['font-display font-bold', fontConfig.title, 'text-stone-900 dark:text-amber-300 leading-tight']"
+      v-html="highlightText(block.title.en)"
+    />
+    <h3
+      v-if="languages.ar && block.title?.ar"
+      :class="['arabic-text font-bold', fontConfig.body, 'text-red-900 dark:text-amber-400 mt-1']"
+      dir="rtl"
+      v-html="highlightText(block.title.ar)"
+    />
+  </header>
+
+  <div class="flex-1 min-h-0 grid gap-x-8 gap-y-4 content-start" :class="readingGridClass">
+    <div v-if="languages.en && block.text?.en" class="min-w-0">
+      <div class="text-[10px] uppercase tracking-widest font-semibold text-stone-400 mb-1">English</div>
+      <div
+        :class="[fontConfig.body, 'text-stone-800 dark:text-stone-100']"
+        style="white-space: pre-wrap; line-height: 1.7"
+        v-html="highlightText(block.text.en)"
+      />
+    </div>
+
+    <div v-if="languages.ar && block.text?.ar" class="min-w-0" dir="rtl">
+      <div class="text-[10px] uppercase tracking-widest font-semibold text-stone-400 mb-1 text-right">العربية</div>
+      <div
+        class="arabic-text text-right"
+        :class="[fontConfig.ar, 'text-stone-900 dark:text-stone-50']"
+        style="white-space: pre-wrap; line-height: 1.9"
+        v-html="highlightText(block.text.ar)"
+      />
+    </div>
+  </div>
 </article>
 
 <!-- ============ MINIMAL: Clean simple layout (fallback) ============ -->
@@ -258,6 +315,6 @@ const isThreeColumn = computed(() => slideType.value === 'threeColumn');
   <div v-if="languages.cop && block.text?.cop" class="coptic-text" :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200 leading-relaxed mb-4']" v-html="highlightText(block.text.cop)" style="white-space: pre-wrap;" />
   <div v-if="languages.ar && block.text?.ar" class="arabic-text" :class="[fontConfig.ar, 'text-stone-900 dark:text-stone-50 leading-relaxed']" dir="rtl" v-html="highlightText(block.text.ar)" style="white-space: pre-wrap;" />
 
-  <PhoneticBar v-if="languages.ph && block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" class="mt-4" />
+  <PhoneticBar v-if="block.text.ph" :text="block.text" :font-class="fontConfig.body" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" class="mt-4" />
 </article>
 </template>

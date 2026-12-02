@@ -15,6 +15,8 @@ const controlsDrawerOpen = ref(false);
 
 onMounted(() => {
   store.loadPreferences();
+  // Fetch the day's readings and splice them into section 04.
+  void store.loadReadings();
 });
 </script>
 

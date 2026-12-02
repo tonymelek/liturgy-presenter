@@ -1,6 +1,5 @@
 import { computed } from 'vue';
 import { useLiturgyStore } from '@/stores/liturgy';
-import { liturgySections } from '@/data/sections';
 import { buildSlides, type SlideItem } from '@/lib/slides';
 import type { LiturgicalBlock } from '@/data/schema';
 
@@ -45,26 +44,29 @@ function previewFor(block: LiturgicalBlock): string {
   return raw.replace(/\s+/g, ' ').trim();
 }
 
-/** Pre-built index of every slide in the liturgy, used by drawer search. */
-export const slideIndex: IndexedSlide[] = liturgySections.flatMap((section, sectionIndex) =>
-  buildSlides(section, sectionIndex).map((slide) => ({
-    ...slide,
-    sectionNumber: section.number,
-    sectionTitle: section.title?.en ?? '',
-    heading: slide.block.title?.en || slide.block.speaker?.en || section.title?.en || 'Untitled',
-    snippet: previewFor(slide.block),
-    haystack: blockText(slide.block).toLowerCase(),
-  }))
-);
-
 export function useSlideIndex() {
   const store = useLiturgyStore();
+
+  // Rebuilt when the async readings replace section 04's blocks, so search
+  // results and their jump targets always match the slides on screen.
+  const slideIndex = computed<IndexedSlide[]>(() =>
+    store.liturgySections.flatMap((section, sectionIndex) =>
+      buildSlides(section, sectionIndex).map((slide) => ({
+        ...slide,
+        sectionNumber: section.number,
+        sectionTitle: section.title?.en ?? '',
+        heading: slide.block.title?.en || slide.block.speaker?.en || section.title?.en || 'Untitled',
+        snippet: previewFor(slide.block),
+        haystack: blockText(slide.block).toLowerCase(),
+      }))
+    )
+  );
 
   const results = computed<IndexedSlide[]>(() => {
     const query = store.searchQuery.trim().toLowerCase();
     if (query.length < 2) return [];
-    return slideIndex.filter((slide) => slide.haystack.includes(query)).slice(0, 100);
+    return slideIndex.value.filter((slide) => slide.haystack.includes(query)).slice(0, 100);
   });
 
-  return { results, total: computed(() => slideIndex.length) };
+  return { results, total: computed(() => slideIndex.value.length) };
 }

@@ -1,6 +1,6 @@
 import type { LiturgicalBlock, LiturgySection } from '@/data/schema';
 
-export type SlideType = 'default' | 'fullscreen' | 'twoColumn' | 'rubric' | 'minimal' | 'threeColumn';
+export type SlideType = 'default' | 'fullscreen' | 'twoColumn' | 'rubric' | 'minimal' | 'threeColumn' | 'reading';
 
 export interface SlideItem {
   block: LiturgicalBlock;
@@ -15,6 +15,7 @@ export interface SlideItem {
 }
 
 function layoutFor(block: LiturgicalBlock, text: LiturgicalBlock['text'], lines: LiturgicalBlock['lines']): SlideType {
+  if (block.type === 'reading') return 'reading';
   if (block.type === 'rubric') return 'rubric';
   if (lines && lines.length > 0) return 'threeColumn';
   if (text?.en && text?.cop && text?.ar) return 'threeColumn';

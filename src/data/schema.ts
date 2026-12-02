@@ -23,13 +23,26 @@ export interface LiturgicalPage {
 
 /** Liturgy JSON blocks (speaker fields optional on rubrics). */
 export interface LiturgicalBlock {
-  type: 'rubric' | 'speaker';
+  type: 'rubric' | 'speaker' | 'reading';
   text: LiturgicalText;
   speaker?: LiturgicalText;
   title?: LiturgicalText;
   pages?: LiturgicalPage[];
   /** When set, render each line with its own speaker pill (same slide) */
   lines?: DialogueLine[];
+  /** Metadata for dynamically generated reading slides. */
+  reading?: {
+    /** Reading name, e.g. Pauline Epistle. */
+    label: LiturgicalText;
+    /** Citation used to fetch the verse text (MT numbering for psalms). */
+    citation: string;
+    /** Citation shown as the slide title (Coptic/LXX numbering for psalms). */
+    display: string;
+    /** Position of this slide within the reading. */
+    part?: number;
+    /** Total number of slides for this reading. */
+    parts?: number;
+  };
 }
 
 export interface LiturgySection {

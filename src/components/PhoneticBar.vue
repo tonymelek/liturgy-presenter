@@ -6,6 +6,10 @@ interface Props {
   text: LiturgicalText;
   fontClass: string;
   highlight?: string;
+  /** Show the English transliteration line. */
+  showEn?: boolean;
+  /** Show the Arabic transliteration line. */
+  showAr?: boolean;
 }
 
 const props = defineProps<Props>();
@@ -18,9 +22,9 @@ function highlightText(text: string): string {
   return text.replace(regex, `<mark class="${markClass}">$1</mark>`);
 }
 
-const phEn = computed(() => props.text.ph_en ?? props.text.ph ?? '');
-const phAr = computed(() => props.text.ph_ar ?? '');
-const hasPh = computed(() => !!phEn.value || !!phAr.value || !!props.text.ph);
+const phEn = computed(() => (props.showEn === false ? '' : props.text.ph_en ?? props.text.ph ?? ''));
+const phAr = computed(() => (props.showAr === false ? '' : props.text.ph_ar ?? ''));
+const hasPh = computed(() => !!phEn.value || !!phAr.value);
 </script>
 
 <template>
@@ -38,7 +42,5 @@ const hasPh = computed(() => !!phEn.value || !!phAr.value || !!props.text.ph);
       <div class="text-[10px] uppercase tracking-widest font-semibold text-emerald-700 dark:text-emerald-400 mb-0.5">العربية</div>
       <div class="arabic-text" :class="[fontClass, 'text-stone-700 dark:text-emerald-200/90 font-medium']" dir="rtl" v-html="highlightText(phAr)" style="line-height: 1.85; white-space: pre-wrap;" />
     </div>
-
-    <div v-if="!phEn && !phAr && props.text.ph" :class="[fontClass, 'text-stone-700 dark:text-emerald-200/90 font-medium']" v-html="highlightText(props.text.ph)" style="line-height: 1.85;" />
   </div>
 </template>

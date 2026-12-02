@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
-import type { LiturgySection } from '@/data/schema';
+import type { LiturgicalBlock, LiturgySection } from '@/data/schema';
 import { liturgySections as importedSections } from '@/data/sections';
 
 export const useLiturgyStore = defineStore('liturgy', () => {
@@ -12,7 +12,8 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     en: true,
     cop: true,
     ar: true,
-    ph: true,
+    phEn: true,
+    phAr: true,
   });
   const searchQuery = ref('');
 
@@ -20,8 +21,11 @@ export const useLiturgyStore = defineStore('liturgy', () => {
   const jumpTarget = ref<{ sectionIndex: number; slideIndex: number; seq: number } | null>(null);
   let jumpSeq = 0;
 
-  // Data - expose imported sections directly as a computed ref
-  const liturgySections = ref<LiturgySection[]>(importedSections);
+  // Data - clone the section wrappers so splicing in readings never mutates
+  // the imported module data (which is reused as the pristine base).
+  const liturgySections = ref<LiturgySection[]>(
+    importedSections.map((section) => ({ ...section }))
+  );
 
   // Computed
   const activeSection = computed(() => liturgySections.value[activeSectionIndex.value]);
@@ -85,7 +89,7 @@ export const useLiturgyStore = defineStore('liturgy', () => {
 
   function toggleLanguage(lang: keyof typeof languages.value) {
     // Keep at least one of the three text languages visible.
-    if (lang !== 'ph' && languages.value[lang]) {
+    if ((lang === 'en' || lang === 'cop' || lang === 'ar') && languages.value[lang]) {
       const activeTextLangs = (['en', 'cop', 'ar'] as const).filter((key) => languages.value[key]).length;
       if (activeTextLangs === 1) return;
     }
@@ -154,7 +158,15 @@ export const useLiturgyStore = defineStore('liturgy', () => {
 
       const savedLangs = localStorage.getItem('coptic_mass_langs');
       if (savedLangs) {
-        languages.value = { ...languages.value, ...JSON.parse(savedLangs) };
+        const parsed = JSON.parse(savedLangs) as Record<string, unknown>;
+        // Older saves used one `ph` flag for both phonetic lines.
+        if (typeof parsed.ph === 'boolean' && parsed.phEn === undefined && parsed.phAr === undefined) {
+          parsed.phEn = parsed.ph;
+          parsed.phAr = parsed.ph;
+        }
+        delete parsed.ph;
+        languages.value = { ...languages.value, ...(parsed as typeof languages.value) };
+        persistLanguages();
       }
 
       const savedScale = localStorage.getItem('coptic_mass_scale');
@@ -163,6 +175,53 @@ export const useLiturgyStore = defineStore('liturgy', () => {
       // Single Coptic typeface now; drop the old local/alt preference.
       localStorage.removeItem('coptic_mass_coptic_font');
     } catch {}
+  }
+
+  // ------------------------------------------------------------------ //
+  // Readings: fetched for the current liturgical day and spliced into
+  // section 04, right after the readings-order rubric.
+  // ------------------------------------------------------------------ //
+  const readingsLoading = ref(false);
+  const READINGS_SECTION_ID = 'readings-gospel';
+
+  function applyReadingBlocks(blocks: LiturgicalBlock[]) {
+    const index = liturgySections.value.findIndex((section) => section.id === READINGS_SECTION_ID);
+    const base = importedSections.find((section) => section.id === READINGS_SECTION_ID);
+    if (index < 0 || !base) return;
+
+    liturgySections.value[index] = {
+      ...liturgySections.value[index],
+      blocks: [...base.blocks.slice(0, 1), ...blocks, ...base.blocks.slice(1)],
+    };
+  }
+
+  async function loadReadings(date: Date = new Date()) {
+    if (readingsLoading.value) return;
+    readingsLoading.value = true;
+
+    applyReadingBlocks([
+      {
+        type: 'reading',
+        title: { en: 'Liturgy Readings', ar: 'قراءات القداس' },
+        text: { en: 'Loading today’s readings…' },
+      },
+    ]);
+
+    try {
+      // Lazy-loaded so the katamaros/bible assets stay out of the initial bundle.
+      const { buildReadingSlides } = await import('@/lib/readings');
+      applyReadingBlocks(await buildReadingSlides(date));
+    } catch {
+      applyReadingBlocks([
+        {
+          type: 'reading',
+          title: { en: 'Liturgy Readings', ar: 'قراءات القداس' },
+          text: { en: 'Could not load today’s readings.' },
+        },
+      ]);
+    } finally {
+      readingsLoading.value = false;
+    }
   }
 
   return {
@@ -196,5 +255,6 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     setSearchQuery,
     clearSearch,
     loadPreferences,
+    loadReadings,
   };
 });
