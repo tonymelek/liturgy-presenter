@@ -1,0 +1,29 @@
+{
+  "title": {
+    "en": "Introduction to the Creed",
+    "ar": "مقدمة قانون الإيمان"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Deacon",
+        "ar": "الشماس"
+      },
+      "title": {
+        "en": "Introduction to the Creed",
+        "ar": "مقدمة قانون الإيمان",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "In the wisdom of God, let us attend. Lord have mercy. Lord have mercy. Truly —",
+        "cop": "Ⲉⲛ ⲥⲟⲫⲓⲁ̀ Ⲑⲉⲟⲩ ⲡ̀ⲣⲟⲥⲭⲱⲙⲉⲛ, Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ, Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ, ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ.",
+        "ar": "أنصتوا بحكمة الله، يارب إرحم، يارب إرحم. بالحقيقة.",
+        "ph": "En Sofia Theou eproschomen kyrie eleison kyrie eleison khen ou methmi.\nإن صوفيا ثيئو إبروس خومين كيريي إليسون كيريي إليسون خين أوميثمي",
+        "ph_en": "En Sofia Theou eproschomen kyrie eleison kyrie eleison khen ou methmi.",
+        "ph_ar": "إن صوفيا ثيئو إبروس خومين كيريي إليسون كيريي إليسون خين أوميثمي"
+      }
+    }
+  ]
+}

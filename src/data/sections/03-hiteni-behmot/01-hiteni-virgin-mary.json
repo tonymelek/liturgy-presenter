@@ -1,0 +1,29 @@
+{
+  "title": {
+    "en": "Hiteni — Virgin Mary, Mother of God",
+    "ar": "بشفاعات والدة الإله القديسة مريم"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Virgin Mary, Mother of God",
+        "ar": "بشفاعات والدة الإله القديسة مريم",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the intercessions of the Mother of God Saint Mary, O Lord grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑ̅ⲩ̅ Ⲙⲁⲣⲓⲁ̀, Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بشفاعات والدة الإله القديسة مريم. يا رب أنعم علينا بمغفرة خطايانا.",
+        "ph": "Hiten ni-epresvia ente ti-theotokos ethowab Maria: Ep-chois ari-ehmot nan em-piko e-vol ente nen novi.\nهـيتين نـى إبـرسفيــا : إنـتيه تى ثـيـؤطـوكوس إثـؤواب ماريـــــا إبـشـويس: آرى إهموت نان امبـيكو ايفـول إنتيه نـيـن نـوفى",
+        "ph_en": "Hiten ni-epresvia ente ti-theotokos ethowab Maria: Ep-chois ari-ehmot nan em-piko e-vol ente nen novi.",
+        "ph_ar": "هـيتين نـى إبـرسفيــا : إنـتيه تى ثـيـؤطـوكوس إثـؤواب ماريـــــا إبـشـويس: آرى إهموت نان امبـيكو ايفـول إنتيه نـيـن نـوفى"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": {
+    "en": "Greet One Another & Hymn of Intercessions",
+    "ar": "قبلوا بعضكم بعضاً وهيتين ني"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Deacon / Congregation",
+        "ar": "الشماس / الشعب"
+      },
+      "title": {
+        "en": "Greet One Another & Hymn of Intercessions",
+        "ar": "قبلوا بعضكم بعضاً وهيتين ني",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Deacon: Greet one another with a Holy kiss. Lord have mercy. Lord have mercy. Lord have mercy. Yea, Lord, who are Jesus Christ, the Son of God, hear us and have mercy upon us. Offer (offer, offer) in order. Stand with trembling. Look towards the East. Let us attend.\n\nCongregation: Through the intercessions of the Theotokos, Saint Mary, O Lord, grant us the forgiveness of our sins. We Worship You, O Christ, with Your Good Father and the Holy Spirit, for You (have come/risen) and saved us.",
+        "cop": "D: Ⲁⲥⲡⲁⲍⲉⲥⲑⲉ ⲁⲗⲗⲏⲗⲟⲩⲥ ⲉⲛ ⲫⲓⲗⲏⲙⲁⲧⲓ ⲁ̀ⲅⲓⲱ̀. Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ (3), ⲥⲉ Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲧⲉ ⲫⲁⲓ ⲡⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ. Ⲡⲣⲟⲥⲫⲉⲣⲓⲛ (3) ⲕⲁⲧⲁ ⲧ̀ⲣⲟⲡⲟⲛ, ⲥ̀ⲧⲁⲑⲏⲧⲉ ⲕⲁⲧⲁ ⲧ̀ⲣⲟⲙⲟⲩ, ⲓⲥ ⲁ̀ⲛⲁⲧⲟⲗⲁⲥ ⲃⲗⲉⲯⲁⲧⲉ. Ⲡ̀ⲣⲟⲥⲭⲱⲙⲉⲛ.\n\nC: Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑ̅ⲩ̅ Ⲙⲁⲣⲓⲁ̀, Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ. Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ, ϫⲉ (ⲁⲕⲓ̀ / ⲁⲕⲧⲱⲛⲕ) ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+        "ar": "الشماس: قبلوا بعضكم بعضا بقبلة مقدسة. يارب ارحم. يارب ارحم. يارب ارحم. نعم يارب الذي هو يسوع المسيح ابن الله، اسمعنا وارحمنا. تقدموا على الرسم، قفوا برعدة، والي الشرق أنظروا. ننصت.\n\nالشعب: بشفاعات والدة الاله القديسة مريم، يارب انعم لنا بمغفرة خطايانا. نسجد لك أيها المسيح، مع ابيك الصالح، والروح القدس، لأنك أتيت/قمت وخلصتنا.",
+        "ph": "Hiteni ebresvia ente ti theotokos ethoub maria, epshois ari ehmot nan embi ko evol ente nen novi. Ten osht emmok o bekhrestos nem pek yout en agathos nem pi ebnevma ethouab je ak ei (tonk) aksoti emmon.\nهيتين نى ابريسفيا إنتى تى ثيؤطوكوس إثؤواب ماريا: إبشويس آرى اهموت نان امبى كو إيفول انتى نين نوفى. تين أوأوشت إمموك أوبى إخرستوس نيم بيك يوت إن آغاثوس نيم بى إبنيفما إثؤواب جى آك إى/طونك آك سوتى إممون",
+        "ph_en": "Hiteni ebresvia ente ti theotokos ethoub maria, epshois ari ehmot nan embi ko evol ente nen novi. Ten osht emmok o bekhrestos nem pek yout en agathos nem pi ebnevma ethouab je ak ei (tonk) aksoti emmon.",
+        "ph_ar": "هيتين نى ابريسفيا إنتى تى ثيؤطوكوس إثؤواب ماريا: إبشويس آرى اهموت نان امبى كو إيفول انتى نين نوفى. تين أوأوشت إمموك أوبى إخرستوس نيم بيك يوت إن آغاثوس نيم بى إبنيفما إثؤواب جى آك إى/طونك آك سوتى إممون"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Greet One Another & Hymn of Intercessions ",
+            "ar": "قبلوا بعضكم بعضاً وهيتين ني "
+          },
+          "text": {
+            "en": "Deacon: Greet one another with a Holy kiss. Lord have mercy. Lord have mercy. Lord have mercy. Yea, Lord, who are Jesus Christ, the Son of God, hear us and have mercy upon us. Offer (offer, offer) in order. Stand with trembling. Look towards the East. Let us attend.",
+            "cop": "D: Ⲁⲥⲡⲁⲍⲉⲥⲑⲉ ⲁⲗⲗⲏⲗⲟⲩⲥ ⲉⲛ ⲫⲓⲗⲏⲙⲁⲧⲓ ⲁ̀ⲅⲓⲱ̀. Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ (3), ⲥⲉ Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲧⲉ ⲫⲁⲓ ⲡⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ. Ⲡⲣⲟⲥⲫⲉⲣⲓⲛ (3) ⲕⲁⲧⲁ ⲧ̀ⲣⲟⲡⲟⲛ, ⲥ̀ⲧⲁⲑⲏⲧⲉ ⲕⲁⲧⲁ ⲧ̀ⲣⲟⲙⲟⲩ, ⲓⲥ ⲁ̀ⲛⲁⲧⲟⲗⲁⲥ ⲃⲗⲉⲯⲁⲧⲉ. Ⲡ̀ⲣⲟⲥⲭⲱⲙⲉⲛ.",
+            "ar": "الشماس: قبلوا بعضكم بعضا بقبلة مقدسة. يارب ارحم. يارب ارحم. يارب ارحم. نعم يارب الذي هو يسوع المسيح ابن الله، اسمعنا وارحمنا. تقدموا على الرسم، قفوا برعدة، والي الشرق أنظروا. ننصت."
+          }
+        },
+        {
+          "title": {
+            "en": "Greet One Another & Hymn of Intercessions ",
+            "ar": "قبلوا بعضكم بعضاً وهيتين ني "
+          },
+          "text": {
+            "en": "Congregation: Through the intercessions of the Theotokos, Saint Mary, O Lord, grant us the forgiveness of our sins. We Worship You, O Christ, with Your Good Father and the Holy Spirit, for You (have come/risen) and saved us.",
+            "cop": "C: Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑ̅ⲩ̅ Ⲙⲁⲣⲓⲁ̀, Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ. Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ, ϫⲉ (ⲁⲕⲓ̀ / ⲁⲕⲧⲱⲛⲕ) ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+            "ar": "الشعب: بشفاعات والدة الاله القديسة مريم، يارب انعم لنا بمغفرة خطايانا. نسجد لك أيها المسيح، مع ابيك الصالح، والروح القدس، لأنك أتيت/قمت وخلصتنا.",
+            "ph": "Hiteni ebresvia ente ti theotokos ethoub maria, epshois ari ehmot nan embi ko evol ente nen novi. Ten osht emmok o bekhrestos nem pek yout en agathos nem pi ebnevma ethouab je ak ei (tonk) aksoti emmon.\nهيتين نى ابريسفيا إنتى تى ثيؤطوكوس إثؤواب ماريا: إبشويس آرى اهموت نان امبى كو إيفول انتى نين نوفى. تين أوأوشت إمموك أوبى إخرستوس نيم بيك يوت إن آغاثوس نيم بى إبنيفما إثؤواب جى آك إى/طونك آك سوتى إممون",
+            "ph_en": "Hiteni ebresvia ente ti theotokos ethoub maria, epshois ari ehmot nan embi ko evol ente nen novi. Ten osht emmok o bekhrestos nem pek yout en agathos nem pi ebnevma ethouab je ak ei (tonk) aksoti emmon.",
+            "ph_ar": "هيتين نى ابريسفيا إنتى تى ثيؤطوكوس إثؤواب ماريا: إبشويس آرى اهموت نان امبى كو إيفول انتى نين نوفى. تين أوأوشت إمموك أوبى إخرستوس نيم بيك يوت إن آغاثوس نيم بى إبنيفما إثؤواب جى آك إى/طونك آك سوتى إممون"
+          }
+        }
+      ]
+    }
+  ]
+}

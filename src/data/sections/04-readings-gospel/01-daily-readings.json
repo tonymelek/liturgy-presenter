@@ -1,0 +1,15 @@
+{
+  "title": {
+    "en": "Daily Readings",
+    "ar": "القراءات اليومية"
+  },
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "Liturgy Readings Order: 1. The Pauline Epistle (البولس) → 2. The Catholic Epistle (الكاثوليكون) → 3. The Acts / Praxis (الإبركسيس) → 4. Praxis Response (مرد الإبركسيس) → 5. Trisagion (الثلاث تقديسات) → 6. Prayer for the Gospel (أوشية الإنجيل) → 7. Psalm & Gospel (المزمور والإنجيل).",
+        "ar": "ترتيب قراءات القداس: ١. البولس ← ٢. الكاثوليكون ← ٣. الإبركسيس ← ٤. مرد الإبركسيس ← ٥. الثلاث تقديسات ← ٦. أوشية الإنجيل ← ٧. مزمور وإنجيل القداس."
+      }
+    }
+  ]
+}

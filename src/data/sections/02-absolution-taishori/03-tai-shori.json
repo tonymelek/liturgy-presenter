@@ -1,0 +1,30 @@
+{
+  "title": {
+    "en": "Tai Shori — The Censer of Gold",
+    "ar": "طاي شوري — المجمرة الذهب"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Tai Shori — The Censer of Gold",
+        "ar": "طاي شوري — المجمرة الذهب",
+        "cop": "",
+        "ph": ""
+      },
+      
+      "text": {
+        "en": "This censer of pure gold, bearing the aroma, is in the hands of Aaron the priest, offering up incense on the altar.",
+        "cop": "Ⲧⲁⲓ ϣⲟⲩⲣⲏ ⲛ̀ⲛⲟⲩⲃ ⲛ̀ⲕⲁⲑⲁⲣⲟⲥ ⲉⲧϥⲁⲓ ϧⲁ ⲡⲓ ⲁ̀ⲣⲱⲙⲁⲧⲁ ⲉⲧ ϧⲉⲛ ⲛⲉⲛϫⲓϫ ⲛ̀Ⲁⲁⲣⲱⲛ ⲡⲓⲟⲩⲏⲃ ⲉϥⲧⲁⲗⲉ ⲟⲩⲥⲑⲟⲓⲛⲟⲩϥⲓ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ϫⲉⲛ ⲡⲓⲙⲁ ⲛ̀ⲉⲣϣⲱⲟⲩϣⲓ.",
+        "ar": "هذه المجمرة الذهب النقى ، الحاملة العنبر التى فى يد هارون الكاهن يرفع بخوراً على المذبح.",
+        "ph": "Tai Shori en noob en Katharos: etfa ikha pi Aromata: et khen nen jij en Aaron pi owib: ef tali oo esthoinoofi epshoi ejen pi ma en ershooshi.\nطاي شـورى ان نـوب إنكاثا روس إيت فاي خابى آروماطا اتخين نين جـيج ان آآرون بـى أويب افطالى أو إسطـوى نوفـى إى إبـشوى ايجين بيما إن إرشؤوشى",
+        "ph_en": "Tai Shori en noob en Katharos: etfa ikha pi Aromata: et khen nen jij en Aaron pi owib: ef tali oo esthoinoofi epshoi ejen pi ma en ershooshi.",
+        "ph_ar": "طاي شـورى ان نـوب إنكاثا روس إيت فاي خابى آروماطا اتخين نين جـيج ان آآرون بـى أويب افطالى أو إسطـوى نوفـى إى إبـشوى ايجين بيما إن إرشؤوشى"
+      }
+    }
+  ]
+}

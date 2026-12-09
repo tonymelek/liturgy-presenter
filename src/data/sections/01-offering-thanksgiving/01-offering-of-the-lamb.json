@@ -1,0 +1,103 @@
+{
+  "title": {
+    "en": "Offering of the Lamb",
+    "ar": "تقديم الحمل"
+  },
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "Offering of the Lamb — While the Priest chooses the Lamb, the congregation chants Kyrie Eleison 41 times.",
+        "ar": "تقديم الحمل — يرتل الشعب \"يارب ارحم\" ٤١ مرة أثناء اختيار الحمل."
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Lord Have Mercy (41 Times)",
+        "ar": "يارب ارحم (٤١ مرة)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Lord, hear us and have mercy on us and forgive us our sins. Amen.\nLord Have Mercy. [41 times]",
+        "cop": "Ⲕⲩⲣⲓⲉ̀ Ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ",
+        "ar": "نسألك يارب واسمعنا وارحمنا واغفر لنا خطايانا. امين.\nيارب ارحم. [٤١ مرة]",
+        "ph": "Kyrie Eleison (كيريى إليسون)",
+        "ph_en": "Kyrie Eleison ( )",
+        "ph_ar": "كيريى إليسون"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest / Congregation",
+        "ar": "الكاهن / الشعب"
+      },
+      "title": {
+        "en": "Holy, Holy, Holy & Absolution",
+        "ar": "قدوس قدوس قدوس والتحليل"
+      },
+      "text": {
+        "en": "Holy Holy Holy. Lord of hosts. Heaven and earth are full of Your glory and honor. Have mercy on us, O God the Father, the Pantocrator. O Holy Trinity, have mercy on us. O Lord, God of hosts, be with us. For we have no helper in our hardships and tribulations but You.\nAbsolve, forgive, and remit, O God, our transgressions; those which we have committed willingly and those we have committed unwillingly, those which we have committed knowingly and those we have committed unknowingly, the hidden and manifest, O Lord forgive us, for the sake of Your Holy name which is called upon us. Let it be according to Your mercy, O Lord, and not according to our sins.\nMake us worthy to pray thankfully: Our Father Who Art In Heavens…",
+        "ar": "قدوس، قدوس، قدوس، رب الصباؤوت. السماء والأرض مملوءتان من مجدك وكرامتك. ارحمنا يا الله الآب ضابط الكل. أيها الثالوث القدوس ارحمنا. أيها الرب إله القوات كن معنا، لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك.\nحل واغفر واصفح لنا يا الله عن سيئاتنا، التي صنعناها بإرادتنا والتي صنعناها بغير إرادتنا، التي فعلناها بمعرفة والتي فعلناها بغير معرفة، الخفية والظاهرة. يا رب اغفرها لنا، من أجل اسمك القدوس الذي دعي علينا. كرحمتك يا رب وليس كخطايانا.\nواجعلنا مستحقين أن نقول بشكر: أبانا الذي في السموات..."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Holy, Holy, Holy & Absolution ",
+            "ar": "قدوس قدوس قدوس والتحليل "
+          },
+          "text": {
+            "en": "Holy Holy Holy. Lord of hosts. Heaven and earth are full of Your glory and honor. Have mercy on us, O God the Father, the Pantocrator. O Holy Trinity, have mercy on us.",
+            "ar": "قدوس، قدوس، قدوس، رب الصباؤوت. السماء والأرض مملوءتان من مجدك وكرامتك. ارحمنا يا الله الآب ضابط الكل. أيها الثالوث القدوس ارحمنا."
+          }
+        },
+        {
+          "title": {
+            "en": "Holy, Holy, Holy & Absolution ",
+            "ar": "قدوس قدوس قدوس والتحليل "
+          },
+          "text": {
+            "en": "O Lord, God of hosts, be with us. For we have no helper in our hardships and tribulations but You.",
+            "ar": "أيها الرب إله القوات كن معنا، لأنه ليس لنا معين في شدائدنا وضيقاتنا سواك."
+          }
+        },
+        {
+          "title": {
+            "en": "Holy, Holy, Holy & Absolution ",
+            "ar": "قدوس قدوس قدوس والتحليل "
+          },
+          "text": {
+            "en": "Absolve, forgive, and remit, O God, our transgressions; those which we have committed willingly and those we have committed unwillingly,",
+            "ar": "حل واغفر واصفح لنا يا الله عن سيئاتنا، التي صنعناها بإرادتنا والتي صنعناها بغير إرادتنا،"
+          }
+        },
+        {
+          "title": {
+            "en": "Holy, Holy, Holy & Absolution ",
+            "ar": "قدوس قدوس قدوس والتحليل "
+          },
+          "text": {
+            "en": "those which we have committed knowingly and those we have committed unknowingly, the hidden and manifest, O Lord forgive us, for the sake of Your Holy name which is called upon us.",
+            "ar": "التي فعلناها بمعرفة والتي فعلناها بغير معرفة، الخفية والظاهرة. يا رب اغفرها لنا، من أجل اسمك القدوس الذي دعي علينا."
+          }
+        },
+        {
+          "title": {
+            "en": "Holy, Holy, Holy & Absolution ",
+            "ar": "قدوس قدوس قدوس والتحليل "
+          },
+          "text": {
+            "en": "Let it be according to Your mercy, O Lord, and not according to our sins.\nMake us worthy to pray thankfully: Our Father Who Art In Heavens…",
+            "ar": "كرحمتك يا رب وليس كخطايانا.\nواجعلنا مستحقين أن نقول بشكر: أبانا الذي في السموات..."
+          }
+        }
+      ]
+    }
+  ]
+}

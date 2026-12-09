@@ -1,0 +1,56 @@
+{
+  "title": {
+    "en": "The Holies for the Holy",
+    "ar": "القدسات للقديسين"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest / Congregation",
+        "ar": "الكاهن / الشعب"
+      },
+      "title": {
+        "en": "The Holies for the Holy",
+        "ar": "القدسات للقديسين",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Priest: The Holies for the holy. Blessed be the Lord Jesus Christ the Son of God; the sanctification is by the Holy Spirit. Amen.\nCongregation: One is the Holy Father, one is the Holy Son, one is the Holy Spirit. Amen.\nPriest: Peace be with all. | Congregation: And with your spirit.\nPriest: The Holy Body and the precious, True Blood of Jesus Christ, the Son of our God. Amen. | Congregation: Amen.\nPriest: The Holy, Precious Body and the True Blood of Jesus Christ, the Son of our God. Amen. | Congregation: Amen.",
+        "cop": "P: Ⲧⲁ ⲁⲅⲓⲁ̀ ⲧⲓⲥ ⲁ̀ⲅⲏⲥ. Ⲉⲩⲗⲟⲅⲏⲧⲟⲥ Ⲕⲩⲣⲓⲟⲥ Ⲓⲏⲥⲟⲩⲥ Ⲭⲣⲓⲥⲧⲟⲥ Ⲩ̀ⲓⲟⲥ Ⲑⲉⲟⲩ ⲁ̀ⲅⲓⲁⲥⲙⲟⲥ Ⲡⲛⲉⲩⲙⲁ ⲁ̀ⲅⲓⲟⲛ, ⲁ̀ⲙⲏⲛ.\nC: Ⲓⲥ ⲟ̀ ⲡⲁⲛⲁⲅⲓⲟⲥ Ⲡⲁⲧⲏⲣ, Ⲓⲥ ⲟ̀ ⲡⲁⲛⲁⲅⲓⲟⲥ Ⲩⲓⲟⲥ, ⲉⲛ ⲧⲟ ⲡⲁⲛⲁⲅⲓⲟⲛ Ⲡⲛⲉⲩⲙⲁ. Ⲁ̀ⲙⲏⲛ.\nP: Ⲓⲣⲏⲛⲏ ⲡⲁⲥⲓ. | C: Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.\nP: Ⲥⲱⲙⲁ ⲁ̀ⲅⲓⲟⲛ ⲕⲉ ⲉ̀ⲙⲁ ⲧⲓⲙⲓⲟⲛ ⲁ̀ⲗⲏⲑⲓⲛⲟⲛ Ⲓⲏⲥⲟⲩ Ⲭⲣⲓⲥⲧⲟⲩ ⲧⲟⲩ ⲩ̀ⲓⲟⲩ ⲧⲟⲩ Ⲑⲉⲟⲩ ⲏ̀ⲙⲱⲛ, ⲁ̀ⲙⲏⲛ. | C: Ⲁⲙⲏⲛ.\nP: Ⲁⲅⲓⲟⲛ ⲧⲓⲙⲓⲟⲛ ⲥⲱⲙⲁ ⲕⲉ ⲉ̀ⲙⲁ ⲁⲗⲏⲑⲓⲛⲟⲛ, Ⲓⲏⲥⲟⲩ Ⲭⲣⲓⲥⲧⲟⲩ ⲧⲟⲩ Ⲩ̀ⲓⲟⲩ ⲧⲟⲩ Ⲑⲉⲟⲩ ⲏ̀ⲙⲱⲛ, ⲁ̀ⲙⲏⲛ. | C: Ⲁⲙⲏⲛ.",
+        "ar": "الكاهن: القدسات للقديسين. مبارك الرب يسوع المسيح ابن الله، وقدوس الروح القدس. آمين.\nالشعب: واحد هو الآب القدوس. واحد هو الابن القدوس. واحد هو الروح القدس. آمين.\nالكاهن: السلام للكل. | الشعب: ولروحك أيضاً.\nالكاهن: جسد مقدس، ودم كريم حقيقي، ليسوع المسيح ابن إلهنا. آمين. | الشعب: آمين.\nالكاهن: مقدس وكريم، جسد ودم حقيقي، ليسوع المسيح ابن إلهنا. آمين. | الشعب: آمين.",
+        "ph": "Is o panagios Patir, is o panagios Ios, en to panagion Epnevma. Amin.\nإيس أوبان آجيوس باتير إيس أوبان آجيوس غيوس إنطو باناجيون إبنيقما آمين",
+        "ph_en": "Is o panagios Patir, is o panagios Ios, en to panagion Epnevma. Amin.",
+        "ph_ar": "إيس أوبان آجيوس باتير إيس أوبان آجيوس غيوس إنطو باناجيون إبنيقما آمين"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "The Holies for the Holy ",
+            "ar": "القدسات للقديسين "
+          },
+          "text": {
+            "en": "Priest: The Holies for the holy. Blessed be the Lord Jesus Christ the Son of God; the sanctification is by the Holy Spirit. Amen.\nCongregation: One is the Holy Father, one is the Holy Son, one is the Holy Spirit. Amen.\nPriest: Peace be with all. | Congregation: And with your spirit.",
+            "cop": "P: Ⲧⲁ ⲁⲅⲓⲁ̀ ⲧⲓⲥ ⲁ̀ⲅⲏⲥ. Ⲉⲩⲗⲟⲅⲏⲧⲟⲥ Ⲕⲩⲣⲓⲟⲥ Ⲓⲏⲥⲟⲩⲥ Ⲭⲣⲓⲥⲧⲟⲥ Ⲩ̀ⲓⲟⲥ Ⲑⲉⲟⲩ ⲁ̀ⲅⲓⲁⲥⲙⲟⲥ Ⲡⲛⲉⲩⲙⲁ ⲁ̀ⲅⲓⲟⲛ, ⲁ̀ⲙⲏⲛ.\nC: Ⲓⲥ ⲟ̀ ⲡⲁⲛⲁⲅⲓⲟⲥ Ⲡⲁⲧⲏⲣ, Ⲓⲥ ⲟ̀ ⲡⲁⲛⲁⲅⲓⲟⲥ Ⲩⲓⲟⲥ, ⲉⲛ ⲧⲟ ⲡⲁⲛⲁⲅⲓⲟⲛ Ⲡⲛⲉⲩⲙⲁ. Ⲁ̀ⲙⲏⲛ.\nP: Ⲓⲣⲏⲛⲏ ⲡⲁⲥⲓ. | C: Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
+            "ar": "الكاهن: القدسات للقديسين. مبارك الرب يسوع المسيح ابن الله، وقدوس الروح القدس. آمين.\nالشعب: واحد هو الآب القدوس. واحد هو الابن القدوس. واحد هو الروح القدس. آمين.\nالكاهن: السلام للكل. | الشعب: ولروحك أيضاً.",
+            "ph": "Is o panagios Patir, is o panagios Ios, en to panagion Epnevma. Amin.\nإيس أوبان آجيوس باتير إيس أوبان آجيوس غيوس إنطو باناجيون إبنيقما آمين",
+            "ph_en": "Is o panagios Patir, is o panagios Ios, en to panagion Epnevma. Amin.",
+            "ph_ar": "إيس أوبان آجيوس باتير إيس أوبان آجيوس غيوس إنطو باناجيون إبنيقما آمين"
+          }
+        },
+        {
+          "title": {
+            "en": "The Holies for the Holy ",
+            "ar": "القدسات للقديسين "
+          },
+          "text": {
+            "en": "Priest: The Holy Body and the precious, True Blood of Jesus Christ, the Son of our God. Amen. | Congregation: Amen.\nPriest: The Holy, Precious Body and the True Blood of Jesus Christ, the Son of our God. Amen. | Congregation: Amen.",
+            "cop": "P: Ⲥⲱⲙⲁ ⲁ̀ⲅⲓⲟⲛ ⲕⲉ ⲉ̀ⲙⲁ ⲧⲓⲙⲓⲟⲛ ⲁ̀ⲗⲏⲑⲓⲛⲟⲛ Ⲓⲏⲥⲟⲩ Ⲭⲣⲓⲥⲧⲟⲩ ⲧⲟⲩ ⲩ̀ⲓⲟⲩ ⲧⲟⲩ Ⲑⲉⲟⲩ ⲏ̀ⲙⲱⲛ, ⲁ̀ⲙⲏⲛ. | C: Ⲁⲙⲏⲛ.\nP: Ⲁⲅⲓⲟⲛ ⲧⲓⲙⲓⲟⲛ ⲥⲱⲙⲁ ⲕⲉ ⲉ̀ⲙⲁ ⲁⲗⲏⲑⲓⲛⲟⲛ, Ⲓⲏⲥⲟⲩ Ⲭⲣⲓⲥⲧⲟⲩ ⲧⲟⲩ Ⲩ̀ⲓⲟⲩ ⲧⲟⲩ Ⲑⲉⲟⲩ ⲏ̀ⲙⲱⲛ, ⲁ̀ⲙⲏⲛ. | C: Ⲁⲙⲏⲛ.",
+            "ar": "الكاهن: جسد مقدس، ودم كريم حقيقي، ليسوع المسيح ابن إلهنا. آمين. | الشعب: آمين.\nالكاهن: مقدس وكريم، جسد ودم حقيقي، ليسوع المسيح ابن إلهنا. آمين. | الشعب: آمين."
+          }
+        }
+      ]
+    }
+  ]
+}

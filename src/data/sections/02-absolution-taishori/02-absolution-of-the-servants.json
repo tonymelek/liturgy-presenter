@@ -1,54 +1,9 @@
 {
-  "id": "absolution-taishori",
-  "number": "02",
   "title": {
-    "en": "Absolution of the Servants & Tai Shori",
-    "ar": "تحليل الخدام وطاي شوري"
-  },
-  "subtitle": {
-    "en": "Nisavev Tero, Absolution of the Servants, and The Censer of Gold (Tai Shori)"
+    "en": "The Absolution of the Servants",
+    "ar": "تحليل الخدام"
   },
   "blocks": [
-    {
-      "type": "speaker",
-      "speaker": {
-        "en": "Deacon / Congregation",
-        "ar": "الشماس / الشعب"
-      },
-      "title": {
-        "en": "Saved. Amen.",
-        "ar": "خلصت حقاً",
-        "cop": "",
-        "ph": ""
-      },
-      "text": {
-        "en": "Saved. Amen. And with your spirit.",
-        "cop": "Ⲥⲱⲑⲓⲥ ⲁ̀ⲙⲏⲛ ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
-        "ar": "خلصت حقا ولروحك.",
-        "ph": "Sothis Amin, ke to epnevmati so."
-      }
-    },
-    {
-      "type": "speaker",
-      "speaker": {
-        "en": "Congregation",
-        "ar": "الشعب"
-      },
-      "title": {
-        "en": "Nisavev Tero (All you wise men of Israel)",
-        "ar": "يا كل حكماء إسرائيل (ني سافيف تيرو)",
-        "cop": "",
-        "ph": ""
-      },
-      "text": {
-        "en": "All you wise men of Israel, the makers of golden thread, make a robe of Aaron, befitting the honor of the priesthood of:",
-        "cop": "Ⲛⲓⲥⲁⲃⲉⲫ ⲧⲏⲣⲟⲩ ⲛ̀ⲧⲉ ⲡⲓⲒⲥⲣⲁⲏⲗ, ⲛⲏⲉ̀ⲧⲉⲣϩⲱⲃ ⲉ̀ⲛⲓⲕⲁⲡ ⲛ̀ⲛⲟⲩⲃ, ⲙⲁⲑⲁⲙⲓⲟ ⲛ̀ⲟⲩϣ̀ⲑⲏⲛ ⲛ̀ⲧⲉ Ⲁⲁⲣⲱⲛ, ⲕⲁⲧⲁ ⲡ̀ⲧⲁⲓⲟ ⲛ̀ϯⲙⲉⲧⲟⲩⲏⲃ.",
-        "ar": "يا كل حكماء اسرائيل صناع خيوط الذهب، اصنعوا ثوبا هارونيا لائقا بكرامة كهنوت:",
-        "ph": "Ni Sa-viv Tero, ente pisra-eel, ni-et-er-hob eni-kap enob, ma-thami-io eno-eshteen en-aaroon ka-ta ebtaio ente-met-oweeb.\nنى سافيف تيرو انتيه بى إسرائيل نى إيت إيرهوب إيه نى كاب إن نوب ماثاميو إن أو إشتين إن أ آرون: كاطا إبطايو انتى ميت أويب.",
-        "ph_en": "Ni Sa-viv Tero, ente pisra-eel, ni-et-er-hob eni-kap enob, ma-thami-io eno-eshteen en-aaroon ka-ta ebtaio ente-met-oweeb.",
-        "ph_ar": "نى سافيف تيرو انتيه بى إسرائيل نى إيت إيرهوب إيه نى كاب إن نوب ماثاميو إن أو إشتين إن أ آرون: كاطا إبطايو انتى ميت أويب."
-      }
-    },
     {
       "type": "speaker",
       "speaker": {
@@ -140,48 +95,6 @@
           }
         }
       ]
-    },
-    {
-      "type": "speaker",
-      "speaker": {
-        "en": "Deacon / Congregation",
-        "ar": "الشماس / الشعب"
-      },
-      "title": {
-        "en": "Saved. Amen.",
-        "ar": "خلصت حقاً",
-        "cop": "",
-        "ph": ""
-      },
-      "text": {
-        "en": "Saved. Amen. And with your spirit.",
-        "cop": "Ⲥⲱⲑⲓⲥ ⲁ̀ⲙⲏⲛ ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
-        "ar": "خلصت حقا ولروحك.",
-        "ph": "Sothis Amin, ke to epnevmati so. (تيس أمين كيه طو إبنفما تى سو)",
-        "ph_en": "Sothis Amin, ke to epnevmati so. ( )",
-        "ph_ar": "تيس أمين كيه طو إبنفما تى سو"
-      }
-    },
-    {
-      "type": "speaker",
-      "speaker": {
-        "en": "Congregation",
-        "ar": "الشعب"
-      },
-      "title": {
-        "en": "Tai Shori — The Censer of Gold",
-        "ar": "طاي شوري — المجمرة الذهب",
-        "cop": "",
-        "ph": ""
-      },
-      "text": {
-        "en": "This censer of pure gold, bearing the aroma, is in the hands of Aaron the priest, offering up incense on the altar.",
-        "cop": "Ⲧⲁⲓ ϣⲟⲩⲣⲏ ⲛ̀ⲛⲟⲩⲃ ⲛ̀ⲕⲁⲑⲁⲣⲟⲥ ⲉⲧϥⲁⲓ ϧⲁ ⲡⲓ ⲁ̀ⲣⲱⲙⲁⲧⲁ ⲉⲧ ϧⲉⲛ ⲛⲉⲛϫⲓϫ ⲛ̀Ⲁⲁⲣⲱⲛ ⲡⲓⲟⲩⲏⲃ ⲉϥⲧⲁⲗⲉ ⲟⲩⲥⲑⲟⲓⲛⲟⲩϥⲓ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ϫⲉⲛ ⲡⲓⲙⲁ ⲛ̀ⲉⲣϣⲱⲟⲩϣⲓ.",
-        "ar": "هذه المجمرة الذهب النقى ، الحاملة العنبر التى فى يد هارون الكاهن يرفع بخوراً على المذبح.",
-        "ph": "Tai Shori en noob en Katharos: etfa ikha pi Aromata: et khen nen jij en Aaron pi owib: ef tali oo esthoinoofi epshoi ejen pi ma en ershooshi.\nطاي شـورى ان نـوب إنكاثا روس إيت فاي خابى آروماطا اتخين نين جـيج ان آآرون بـى أويب افطالى أو إسطـوى نوفـى إى إبـشوى ايجين بيما إن إرشؤوشى",
-        "ph_en": "Tai Shori en noob en Katharos: etfa ikha pi Aromata: et khen nen jij en Aaron pi owib: ef tali oo esthoinoofi epshoi ejen pi ma en ershooshi.",
-        "ph_ar": "طاي شـورى ان نـوب إنكاثا روس إيت فاي خابى آروماطا اتخين نين جـيج ان آآرون بـى أويب افطالى أو إسطـوى نوفـى إى إبـشوى ايجين بيما إن إرشؤوشى"
-      }
     }
   ]
 }

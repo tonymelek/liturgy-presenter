@@ -1,0 +1,29 @@
+{
+  "title": {
+    "en": "Apostles' Feast Hymn — Kyrios Iesous",
+    "ar": "لحن عيد الرسل — كيريوس إيسوس"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Apostles' Feast Hymn — Kyrios Iesous",
+        "ar": "لحن عيد الرسل — كيريوس إيسوس",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Our Lord Jesus Christ, has chosen His Apostles.",
+        "cop": "Ⲕⲩⲣⲓⲟⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ, ⲁϥⲥⲱⲧⲡ ⲛ̀ⲛⲉϥⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ.",
+        "ar": "الرب يسوع المسيح، إختار رُسله.",
+        "ph": "Kyrios Iesous Pekhristos, afsotp en-nef apostolos.\nكيريوس إيسوس بيخريستوس، افسوتب إننيف آبوسطولوس:",
+        "ph_en": "Kyrios Iesous Pekhristos, afsotp en-nef apostolos.",
+        "ph_ar": "كيريوس إيسوس بيخريستوس، افسوتب إننيف آبوسطولوس:"
+      }
+    }
+  ]
+}

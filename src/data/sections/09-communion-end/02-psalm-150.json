@@ -1,81 +1,9 @@
 {
-  "id": "communion-end",
-  "number": "09",
   "title": {
-    "en": "Communion (Psalm 150) & End of Service Hymn",
-    "ar": "التوزيع (المزمور ١٥٠) وختام الصلاة"
-  },
-  "subtitle": {
-    "en": "Prayer Before Communion, Psalm 150 (All 15 Verses) & Conclusion of Prayers"
+    "en": "Psalm 150",
+    "ar": "المزمور ١٥٠"
   },
   "blocks": [
-    {
-      "type": "speaker",
-      "speaker": {
-        "en": "Congregation (Silent / Personal)",
-        "ar": "الشعب (صامت / شخصي)"
-      },
-      "title": {
-        "en": "The Prayer Before Communion",
-        "ar": "صلاة قبل التناول"
-      },
-      "text": {
-        "en": "Lord, I am not worthy to have You come under my roof because I am a sinner, but only say the words; “Your sins are forgiven” and my soul will be healed. I am barren and empty of any goodness, I have nothing but Your compassion, mercy and love to mankind. You descended from Your Heavenly Glory to our humility and consented to be born in a Manger. O Holy Savior, do not reject my humble and miserable soul which is waiting for Your Glorified coming. As You did not refuse to enter the leper’s house to heal him, please Lord, come into my soul to cleanse it. As You did not stop the adulteress from kissing Your feet, please Lord do not prevent me from coming near You to receive Your Holy Body and Your Sacred Blood. May this Holy Communion banish every corruption and mortify all my evil desires. Help me to obey Your commandments and heal my body from every sin. May Your spirit dwell within me and make me united with You so I may live for the Glory of Your Name. Amen.",
-        "ar": "يا رب إني غير مستحق أن تدخل تحت سقف بيتي لأني إنسان خاطئ، فقُل كلمة أولاً لتبرأ نفسي. قل لنفسي: مغفورة لكِ خطاياكِ. إني مقفر وخال من كل صلاح، وليس لي سوى تحننك ورأفتك ومحبتك للبشر.. وأنت قد تنازلت من سماء مجدك غير المدرَك إلى ذلنا، وإرتضيت أن تولد في مذود البقر. فلا ترفض يا مخلصي القدوس أن تقبل إلى نفسي الذليلة الحقيرة التي تنتظر حضورك البهيّ. إنك لم تستنكف من دخول بيت الأبرص لتشفيه، فإسمح يا إلهي بالدخول إلى نفسي لتطهرها، لم تمنع الخاطئة من تقبيل قدميك، فلا تحرمني الدنو منك لتناول جسدك الطاهر ودمك الأقدس، بل فليصر تناولي للإشتراك معك، ولإبادة كل ما هو دنس، ولإماتة أهوائي الدنيئة، وللعمل بوصاياك المحيية، ولشفاء نفسي وجسدي من كل خطية، ولقبول مواهبك، ولسُكنى نعمتك، ولحلول روحك، وللإتحاد بك، والثبات فيك، لأحيا لمجد إسمك القدوس. آمين."
-      },
-      "pages": [
-        {
-          "title": {
-            "en": "The Prayer Before Communion ",
-            "ar": "صلاة قبل التناول "
-          },
-          "text": {
-            "en": "Lord, I am not worthy to have You come under my roof because I am a sinner, but only say the words; “Your sins are forgiven” and my soul will be healed.",
-            "ar": "يا رب إني غير مستحق أن تدخل تحت سقف بيتي لأني إنسان خاطئ، فقُل كلمة أولاً لتبرأ نفسي. قل لنفسي: مغفورة لكِ خطاياكِ."
-          }
-        },
-        {
-          "title": {
-            "en": "The Prayer Before Communion ",
-            "ar": "صلاة قبل التناول "
-          },
-          "text": {
-            "en": "I am barren and empty of any goodness, I have nothing but Your compassion, mercy and love to mankind. You descended from Your Heavenly Glory to our humility and consented to be born in a Manger.",
-            "ar": "إني مقفر وخال من كل صلاح، وليس لي سوى تحننك ورأفتك ومحبتك للبشر.. وأنت قد تنازلت من سماء مجدك غير المدرَك إلى ذلنا، وإرتضيت أن تولد في مذود البقر."
-          }
-        },
-        {
-          "title": {
-            "en": "The Prayer Before Communion ",
-            "ar": "صلاة قبل التناول "
-          },
-          "text": {
-            "en": "O Holy Savior, do not reject my humble and miserable soul which is waiting for Your Glorified coming. As You did not refuse to enter the leper’s house to heal him, please Lord, come into my soul to cleanse it.",
-            "ar": "فلا ترفض يا مخلصي القدوس أن تقبل إلى نفسي الذليلة الحقيرة التي تنتظر حضورك البهيّ. إنك لم تستنكف من دخول بيت الأبرص لتشفيه، فإسمح يا إلهي بالدخول إلى نفسي لتطهرها،"
-          }
-        },
-        {
-          "title": {
-            "en": "The Prayer Before Communion ",
-            "ar": "صلاة قبل التناول "
-          },
-          "text": {
-            "en": "As You did not stop the adulteress from kissing Your feet, please Lord do not prevent me from coming near You to receive Your Holy Body and Your Sacred Blood.",
-            "ar": "لم تمنع الخاطئة من تقبيل قدميك، فلا تحرمني الدنو منك لتناول جسدك الطاهر ودمك الأقدس،"
-          }
-        },
-        {
-          "title": {
-            "en": "The Prayer Before Communion ",
-            "ar": "صلاة قبل التناول "
-          },
-          "text": {
-            "en": "May this Holy Communion banish every corruption and mortify all my evil desires. Help me to obey Your commandments and heal my body from every sin. May Your spirit dwell within me and make me united with You so I may live for the Glory of Your Name. Amen.",
-            "ar": "بل فليصر تناولي للإشتراك معك، ولإبادة كل ما هو دنس، ولإماتة أهوائي الدنيئة، وللعمل بوصاياك المحيية، ولشفاء نفسي وجسدي من كل خطية، ولقبول مواهبك، ولسُكنى نعمتك، ولحلول روحك، وللإتحاد بك، والثبات فيك، لأحيا لمجد إسمك القدوس. آمين."
-          }
-        }
-      ]
-    },
     {
       "type": "speaker",
       "speaker": {
@@ -164,57 +92,6 @@
         "ph_en": "12. Zoksa patri, ke ey-oo, ke agiou epnevmaty. Alleluia",
         "ph_ar": "ذوكسا بترى كى إيو كى آجيو ابنيفماتى الليلويا\n13. Kenin ke a-i ke estos e-onas ton e-onon amen alleluia — كى نين كى آإى كى إسطوس إى أو ناس طون آمين الليلويا\n14. Alleluia Alleluia Zoxaci otheos imon Alleluia — الليلويا الليلويا ذوكساسى اوثيه اوس ايمون الليلويا\n15. Alleluia Alleluia Pi o-oo fa pennoty pe Alleluia — الليلويا الليلويا بي أو أو فا بين نوتى بيه الليلويا"
       }
-    },
-    {
-      "type": "speaker",
-      "speaker": {
-        "en": "Congregation",
-        "ar": "الشعب"
-      },
-      "title": {
-        "en": "The End of Service Hymn (The Conclusion for the Prayers)",
-        "ar": "ختام الصلاة (قانون ختام الصلوات)",
-        "cop": "",
-        "ph": ""
-      },
-      "text": {
-        "en": "Jesus Christ the Son of God, hear us and have mercy upon us.\nAmen, alleluia. Glory be to the Father and to the Son and to the Holy Spirit, now, and forever, and to the age of ages. Amen. We proclaim and say, “O our Lord, Jesus Christ...”",
-        "cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.\nⲀ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀, ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ Ⲡⲛⲉⲩⲙⲁⲧⲓ, ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ, ⲁ̀ⲙⲏⲛ. Ⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ, ϫⲉ ⲱ̀ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ...",
-        "ar": "يسوع المسيح ابن الله اسمعنا وارحمنا.\nآمين. هلليلويا. المجد للآب والابن والروح القدس، الآن وكل أوان والى دهر الدهور آمين. نصرخ قائلين ياربنا يسوع المسيح...",
-        "ph": "Isos Pekhristos epshiri em Efnoti sotem eron owoh nainan.\nAmeen alleluia: Zoxa Patri ke Iyo ke Agio Epnevmati. Ke nin ke a-i ke istos e-onas ton e-onon Ameen. Tenosh evol engo emmos je O Penshois Isos Pekhristos...\nايسوس بخرستوس ابشيري ام افنوتي سوتيم ايرون اووه ناي نان\nأمين الليلويا ذكصابترى كى إيو كى اجيو بنفماتى: كى نين كى آإ كى إستوس إيون استون إي إونون أمين. تين أوش إيفول إنجو إمموس : جى أوبنشويس إيسوس بخرستوس :",
-        "ph_en": "Isos Pekhristos epshiri em Efnoti sotem eron owoh nainan.",
-        "ph_ar": "Ameen alleluia: Zoxa Patri ke Iyo ke Agio Epnevmati. Ke nin ke a-i ke istos e-onas ton e-onon Ameen. Tenosh evol engo emmos je O Penshois Isos Pekhristos... ايسوس بخرستوس ابشيري ام افنوتي سوتيم ايرون اووه ناي نان أمين الليلويا ذكصابترى كى إيو كى اجيو بنفماتى: كى نين كى آإ كى إستوس إيون استون إي إونون أمين. تين أوش إيفول إنجو إمموس : جى أوبنشويس إيسوس بخرستوس :"
-      },
-      "pages": [
-        {
-          "title": {
-            "en": "The End of Service Hymn (The Conclusion for the Prayers) ",
-            "ar": "ختام الصلاة (قانون ختام الصلوات) "
-          },
-          "text": {
-            "en": "Jesus Christ the Son of God, hear us and have mercy upon us.",
-            "cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.",
-            "ar": "يسوع المسيح ابن الله اسمعنا وارحمنا.",
-            "ph": "Isos Pekhristos epshiri em Efnoti sotem eron owoh nainan.\nايسوس بخرستوس ابشيري ام افنوتي سوتيم ايرون اووه ناي نان",
-            "ph_en": "Isos Pekhristos epshiri em Efnoti sotem eron owoh nainan.",
-            "ph_ar": "ايسوس بخرستوس ابشيري ام افنوتي سوتيم ايرون اووه ناي نان"
-          }
-        },
-        {
-          "title": {
-            "en": "The End of Service Hymn (The Conclusion for the Prayers) ",
-            "ar": "ختام الصلاة (قانون ختام الصلوات) "
-          },
-          "text": {
-            "en": "Amen, alleluia. Glory be to the Father and to the Son and to the Holy Spirit, now, and forever, and to the age of ages. Amen. We proclaim and say, “O our Lord, Jesus Christ...”",
-            "cop": "Ⲁ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀, ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ Ⲡⲛⲉⲩⲙⲁⲧⲓ, ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ, ⲁ̀ⲙⲏⲛ. Ⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ, ϫⲉ ⲱ̀ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ...",
-            "ar": "آمين. هلليلويا. المجد للآب والابن والروح القدس، الآن وكل أوان والى دهر الدهور آمين. نصرخ قائلين ياربنا يسوع المسيح...",
-            "ph": "Ameen alleluia: Zoxa Patri ke Iyo ke Agio Epnevmati. Ke nin ke a-i ke istos e-onas ton e-onon Ameen. Tenosh evol engo emmos je O Penshois Isos Pekhristos...\nأمين الليلويا ذكصابترى كى إيو كى اجيو بنفماتى: كى نين كى آإ كى إستوس إيون استون إي إونون أمين. تين أوش إيفول إنجو إمموس : جى أوبنشويس إيسوس بخرستوس :",
-            "ph_en": "Ameen alleluia: Zoxa Patri ke Iyo ke Agio Epnevmati. Ke nin ke a-i ke istos e-onas ton e-onon Ameen. Tenosh evol engo emmos je O Penshois Isos Pekhristos...",
-            "ph_ar": "أمين الليلويا ذكصابترى كى إيو كى اجيو بنفماتى: كى نين كى آإ كى إستوس إيون استون إي إونون أمين. تين أوش إيفول إنجو إمموس : جى أوبنشويس إيسوس بخرستوس :"
-          }
-        }
-      ]
     }
   ]
 }

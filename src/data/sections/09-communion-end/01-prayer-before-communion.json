@@ -1,0 +1,75 @@
+{
+  "title": {
+    "en": "The Prayer Before Communion",
+    "ar": "صلاة قبل التناول"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation (Silent / Personal)",
+        "ar": "الشعب (صامت / شخصي)"
+      },
+      "title": {
+        "en": "The Prayer Before Communion",
+        "ar": "صلاة قبل التناول"
+      },
+      "text": {
+        "en": "Lord, I am not worthy to have You come under my roof because I am a sinner, but only say the words; “Your sins are forgiven” and my soul will be healed. I am barren and empty of any goodness, I have nothing but Your compassion, mercy and love to mankind. You descended from Your Heavenly Glory to our humility and consented to be born in a Manger. O Holy Savior, do not reject my humble and miserable soul which is waiting for Your Glorified coming. As You did not refuse to enter the leper’s house to heal him, please Lord, come into my soul to cleanse it. As You did not stop the adulteress from kissing Your feet, please Lord do not prevent me from coming near You to receive Your Holy Body and Your Sacred Blood. May this Holy Communion banish every corruption and mortify all my evil desires. Help me to obey Your commandments and heal my body from every sin. May Your spirit dwell within me and make me united with You so I may live for the Glory of Your Name. Amen.",
+        "ar": "يا رب إني غير مستحق أن تدخل تحت سقف بيتي لأني إنسان خاطئ، فقُل كلمة أولاً لتبرأ نفسي. قل لنفسي: مغفورة لكِ خطاياكِ. إني مقفر وخال من كل صلاح، وليس لي سوى تحننك ورأفتك ومحبتك للبشر.. وأنت قد تنازلت من سماء مجدك غير المدرَك إلى ذلنا، وإرتضيت أن تولد في مذود البقر. فلا ترفض يا مخلصي القدوس أن تقبل إلى نفسي الذليلة الحقيرة التي تنتظر حضورك البهيّ. إنك لم تستنكف من دخول بيت الأبرص لتشفيه، فإسمح يا إلهي بالدخول إلى نفسي لتطهرها، لم تمنع الخاطئة من تقبيل قدميك، فلا تحرمني الدنو منك لتناول جسدك الطاهر ودمك الأقدس، بل فليصر تناولي للإشتراك معك، ولإبادة كل ما هو دنس، ولإماتة أهوائي الدنيئة، وللعمل بوصاياك المحيية، ولشفاء نفسي وجسدي من كل خطية، ولقبول مواهبك، ولسُكنى نعمتك، ولحلول روحك، وللإتحاد بك، والثبات فيك، لأحيا لمجد إسمك القدوس. آمين."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "The Prayer Before Communion ",
+            "ar": "صلاة قبل التناول "
+          },
+          "text": {
+            "en": "Lord, I am not worthy to have You come under my roof because I am a sinner, but only say the words; “Your sins are forgiven” and my soul will be healed.",
+            "ar": "يا رب إني غير مستحق أن تدخل تحت سقف بيتي لأني إنسان خاطئ، فقُل كلمة أولاً لتبرأ نفسي. قل لنفسي: مغفورة لكِ خطاياكِ."
+          }
+        },
+        {
+          "title": {
+            "en": "The Prayer Before Communion ",
+            "ar": "صلاة قبل التناول "
+          },
+          "text": {
+            "en": "I am barren and empty of any goodness, I have nothing but Your compassion, mercy and love to mankind. You descended from Your Heavenly Glory to our humility and consented to be born in a Manger.",
+            "ar": "إني مقفر وخال من كل صلاح، وليس لي سوى تحننك ورأفتك ومحبتك للبشر.. وأنت قد تنازلت من سماء مجدك غير المدرَك إلى ذلنا، وإرتضيت أن تولد في مذود البقر."
+          }
+        },
+        {
+          "title": {
+            "en": "The Prayer Before Communion ",
+            "ar": "صلاة قبل التناول "
+          },
+          "text": {
+            "en": "O Holy Savior, do not reject my humble and miserable soul which is waiting for Your Glorified coming. As You did not refuse to enter the leper’s house to heal him, please Lord, come into my soul to cleanse it.",
+            "ar": "فلا ترفض يا مخلصي القدوس أن تقبل إلى نفسي الذليلة الحقيرة التي تنتظر حضورك البهيّ. إنك لم تستنكف من دخول بيت الأبرص لتشفيه، فإسمح يا إلهي بالدخول إلى نفسي لتطهرها،"
+          }
+        },
+        {
+          "title": {
+            "en": "The Prayer Before Communion ",
+            "ar": "صلاة قبل التناول "
+          },
+          "text": {
+            "en": "As You did not stop the adulteress from kissing Your feet, please Lord do not prevent me from coming near You to receive Your Holy Body and Your Sacred Blood.",
+            "ar": "لم تمنع الخاطئة من تقبيل قدميك، فلا تحرمني الدنو منك لتناول جسدك الطاهر ودمك الأقدس،"
+          }
+        },
+        {
+          "title": {
+            "en": "The Prayer Before Communion ",
+            "ar": "صلاة قبل التناول "
+          },
+          "text": {
+            "en": "May this Holy Communion banish every corruption and mortify all my evil desires. Help me to obey Your commandments and heal my body from every sin. May Your spirit dwell within me and make me united with You so I may live for the Glory of Your Name. Amen.",
+            "ar": "بل فليصر تناولي للإشتراك معك، ولإبادة كل ما هو دنس، ولإماتة أهوائي الدنيئة، وللعمل بوصاياك المحيية، ولشفاء نفسي وجسدي من كل خطية، ولقبول مواهبك، ولسُكنى نعمتك، ولحلول روحك، وللإتحاد بك، والثبات فيك، لأحيا لمجد إسمك القدوس. آمين."
+          }
+        }
+      ]
+    }
+  ]
+}

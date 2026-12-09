@@ -43,6 +43,11 @@ export interface LiturgicalBlock {
     /** Total number of slides for this reading. */
     parts?: number;
   };
+  /** Drawer subsection this block belongs to (set when subsection files load). */
+  subsection?: {
+    id: string;
+    title: LiturgicalText;
+  };
 }
 
 export interface LiturgySection {
