@@ -8,8 +8,12 @@ import Slide from './Slide.vue';
 const store = useLiturgyStore();
 useKeyboardNav();
 
-// Slide navigation state
-const currentSlide = ref(0);
+// Slide navigation state (shared with the drawer so it can highlight the
+// subsection that contains the visible slide).
+const currentSlide = computed({
+  get: () => store.currentSlideIndex,
+  set: (index: number) => store.setCurrentSlide(index),
+});
 
 // Each block is one slide; explicit `pages` in JSON split into several slides.
 const slides = computed(() =>

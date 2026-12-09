@@ -2,10 +2,13 @@ import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
 import type { LiturgicalBlock, LiturgySection } from '@/data/schema';
 import { liturgySections as importedSections } from '@/data/sections';
+import { DAILY_READINGS_SUBSECTION } from '@/lib/subsections';
 
 export const useLiturgyStore = defineStore('liturgy', () => {
   // State
   const activeSectionIndex = ref(0);
+  /** Slide index within the active section (kept in the store for drawer highlighting). */
+  const currentSlideIndex = ref(0);
   const fontScale = ref(1); // 0: Small, 1: Medium, 2: Large, 3: Projector/TV
   const theme = ref<'light' | 'dark'>('dark');
   const languages = ref({
@@ -85,6 +88,10 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     if (sectionIndex < 0 || sectionIndex >= totalSections.value) return;
     activeSectionIndex.value = sectionIndex;
     jumpTarget.value = { sectionIndex, slideIndex, seq: ++jumpSeq };
+  }
+
+  function setCurrentSlide(index: number) {
+    currentSlideIndex.value = Math.max(0, index);
   }
 
   function toggleLanguage(lang: keyof typeof languages.value) {
@@ -204,6 +211,7 @@ export const useLiturgyStore = defineStore('liturgy', () => {
         type: 'reading',
         title: { en: 'Liturgy Readings', ar: 'قراءات القداس' },
         text: { en: 'Loading today’s readings…' },
+        subsection: DAILY_READINGS_SUBSECTION,
       },
     ]);
 
@@ -217,6 +225,7 @@ export const useLiturgyStore = defineStore('liturgy', () => {
           type: 'reading',
           title: { en: 'Liturgy Readings', ar: 'قراءات القداس' },
           text: { en: 'Could not load today’s readings.' },
+          subsection: DAILY_READINGS_SUBSECTION,
         },
       ]);
     } finally {
@@ -227,6 +236,7 @@ export const useLiturgyStore = defineStore('liturgy', () => {
   return {
     // State
     activeSectionIndex,
+    currentSlideIndex,
     fontScale,
     theme,
     languages,
@@ -248,6 +258,7 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     setActiveSection,
     navigateSection,
     jumpToSlide,
+    setCurrentSlide,
     toggleLanguage,
     setFontScale,
     toggleTheme,

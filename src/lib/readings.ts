@@ -1,6 +1,7 @@
 import { CopticReadings } from 'coptic-readings';
 import { getBibleText } from 'bible-citation-text';
 import type { LiturgicalBlock } from '@/data/schema';
+import { DAILY_READINGS_SUBSECTION } from '@/lib/subsections';
 
 interface ReadingLabel {
   en: string;
@@ -49,6 +50,7 @@ async function readingSlides(
         title: { en: displayCitation },
         text: {},
         reading: { label, citation, display: displayCitation, part: 1, parts: 1 },
+        subsection: DAILY_READINGS_SUBSECTION,
       },
     ];
   }
@@ -74,6 +76,7 @@ async function readingSlides(
         part: i + 1,
         parts,
       },
+      subsection: DAILY_READINGS_SUBSECTION,
     };
   });
 }
@@ -96,6 +99,7 @@ export async function buildReadingSlides(date: Date = new Date()): Promise<Litur
       en: `${ref?.title ? `${ref.title}\n` : ''}${day.weekday}, ${copticLabel} (${day.copticDate})${feast}`,
       ar: copticLabel,
     },
+    subsection: DAILY_READINGS_SUBSECTION,
   };
 
   const liturgy = ref?.liturgy;

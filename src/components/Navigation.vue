@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
 import { useLiturgyStore } from '@/stores/liturgy';
+import { findSubsectionAt, getSubsections } from '@/lib/subsections';
 import NavItem from './NavItem.vue';
 
 const store = useLiturgyStore();
@@ -14,6 +15,8 @@ const emit = defineEmits<{ close: [] }>();
 
 const isMobile = computed(() => props.isMobile ?? false);
 const isDrawerOpen = ref(props.isOpen ?? false);
+/** Only one section's subsection list is open at a time. */
+const expandedSection = ref<number | null>(null);
 
 watch(() => props.isOpen, (val) => {
   if (val !== undefined) isDrawerOpen.value = val;
@@ -24,14 +27,34 @@ function closeDrawer() {
   emit('close');
 }
 
-const navItems = computed(() => store.liturgySections.map((sec, idx) => ({
-  section: sec,
-  index: idx,
-  isActive: idx === store.activeSectionIndex && !store.searchQuery,
-})));
+const navItems = computed(() => store.liturgySections.map((sec, idx) => {
+  const subsections = getSubsections(sec);
+  const isActive = idx === store.activeSectionIndex && !store.searchQuery;
+  const activeSubsection = isActive
+    ? findSubsectionAt(subsections, store.currentSlideIndex)
+    : undefined;
+
+  return {
+    section: sec,
+    index: idx,
+    isActive,
+    subsections,
+    expanded: expandedSection.value === idx,
+    activeSubsectionId: activeSubsection?.id,
+  };
+}));
 
 function handleSelect(idx: number) {
   store.setActiveSection(idx);
+  if (isMobile.value) closeDrawer();
+}
+
+function handleToggle(idx: number) {
+  expandedSection.value = expandedSection.value === idx ? null : idx;
+}
+
+function handleSubsection(sectionIndex: number, slideIndex: number) {
+  store.jumpToSlide(sectionIndex, slideIndex);
   if (isMobile.value) closeDrawer();
 }
 </script>
@@ -45,7 +68,14 @@ function handleSelect(idx: number) {
         <span class="text-[11px] text-stone-500">{{ store.totalSections }} Sections</span>
       </div>
       <nav class="space-y-1">
-        <NavItem v-for="item in navItems" :key="item.section.id" :item="item" @select="handleSelect" />
+        <NavItem
+          v-for="item in navItems"
+          :key="item.section.id"
+          :item="item"
+          @select="handleSelect"
+          @toggle="handleToggle"
+          @select-subsection="handleSubsection"
+        />
       </nav>
     </div>
   </aside>
@@ -66,7 +96,14 @@ function handleSelect(idx: number) {
         </button>
       </div>
       <nav class="space-y-1.5 overflow-y-auto flex-1 pr-1">
-        <NavItem v-for="item in navItems" :key="item.section.id" :item="item" @select="handleSelect" />
+        <NavItem
+          v-for="item in navItems"
+          :key="item.section.id"
+          :item="item"
+          @select="handleSelect"
+          @toggle="handleToggle"
+          @select-subsection="handleSubsection"
+        />
       </nav>
     </div>
   </div>
