@@ -1,0 +1,78 @@
+{
+  "title": {
+    "en": "Gospel Response — Kiahk Week 3",
+    "ar": "مرد الإنجيل — كيهك الأسبوع الثالث"
+  },
+  "season": "kiahk",
+  "slot": "gospel-response",
+  "weeks": [
+    3
+  ],
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Kiahk Week 3",
+        "ar": "مرد الإنجيل — كيهك الأسبوع الثالث",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "We exalt you worthily, with Elizabeth your cousin: saying, “Blessed are you among women, blessed is the fruit of your womb.”\nTherefore we glorify you, as the Mother of God at all times. Ask the Lord on our behalf, that He may forgive us our sins!\nBlessed be the Father and the Son and the Holy Spirit the perfect Trinity we worship Him and glorify Him.",
+        "cop": "Ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ ϧⲉⲛ ⲟⲩⲉⲙⲡ̀ϣⲁ: ⲛⲉⲙ Ⲉⲗⲓⲥⲁⲃⲉⲧ ⲧⲉⲥⲩⲅⲅⲉⲛⲏⲥ: ϫⲉ ⲧⲉⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ⲑⲟ ϧⲉⲛ ⲛⲓϩⲓⲟⲙⲓ: ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡ̀ⲟⲩⲧⲁϩ ⲛ̀ⲧⲉ ⲧⲉⲛⲉϫⲓ.\nⲈⲑⲃⲉ ⲫⲁⲓ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲉ: ϩⲱⲥ ⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ: ⲙⲁϯϩⲟ ⲉ̀Ⲡϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.\nϪⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+        "ar": "نعظمك باستحقاق مع اليصابات نسيبتك قائلين مباركة انت في النساء ومباركة هي ثمرة بطنك.\nمن أجل هذا نمجدك كوالدة الإله كل حين: اسألي الرب عنا ليغفر لنا خطايانا\nلأنَّهُ مُبارَكٌ الآبُ والابنُ، والرُّوحُ القدُسُ، الثالوثُ الكامِلُ، نسجُدُ لهُ ونمجِّدُهُ.",
+        "ph_en": "Tenshisi emmo khen ouemepsha: nem Elisavet tesyngenis: je te-esmarow-out entho khen nihiomi: efesmarow-out enje epoutah ente teneji.\nEthve fai tenti-ow-ou ne: hos theo-tokos ensiou niven: matiho e-Pshois e-ehre e-gon entefka nennovi nan e-vol.\nJe efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.",
+        "ph_ar": "تينشيسى إممو خين أويمابشا: نيم يليسافيت تيسينجينيس: جى تيإسماروؤت إنثو خين نيهيومى: إفإسماروؤت إنجى إبوتاه إنتى تينيجى.\nيثفى فاى تينتي إى وؤ نى: هوس ثيو توكوس إنسيو نيفين: ماتيهو إى بشويس إى اهرى إى جون إنتإف كا نيننوفى نان إى فول.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس.",
+        "ph": "Tenshisi emmo khen ouemepsha: nem Elisavet tesyngenis: je te-esmarow-out entho khen nihiomi: efesmarow-out enje epoutah ente teneji.\nEthve fai tenti-ow-ou ne: hos theo-tokos ensiou niven: matiho e-Pshois e-ehre e-gon entefka nennovi nan e-vol.\nJe efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.\nتينشيسى إممو خين أويمابشا: نيم يليسافيت تيسينجينيس: جى تيإسماروؤت إنثو خين نيهيومى: إفإسماروؤت إنجى إبوتاه إنتى تينيجى.\nيثفى فاى تينتي إى وؤ نى: هوس ثيو توكوس إنسيو نيفين: ماتيهو إى بشويس إى اهرى إى جون إنتإف كا نيننوفى نان إى فول.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Kiahk Week 3",
+            "ar": "مرد الإنجيل — كيهك الأسبوع الثالث"
+          },
+          "text": {
+            "en": "We exalt you worthily, with Elizabeth your cousin: saying, “Blessed are you among women, blessed is the fruit of your womb.”",
+            "cop": "Ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ ϧⲉⲛ ⲟⲩⲉⲙⲡ̀ϣⲁ: ⲛⲉⲙ Ⲉⲗⲓⲥⲁⲃⲉⲧ ⲧⲉⲥⲩⲅⲅⲉⲛⲏⲥ: ϫⲉ ⲧⲉⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ⲑⲟ ϧⲉⲛ ⲛⲓϩⲓⲟⲙⲓ: ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡ̀ⲟⲩⲧⲁϩ ⲛ̀ⲧⲉ ⲧⲉⲛⲉϫⲓ.",
+            "ar": "نعظمك باستحقاق مع اليصابات نسيبتك قائلين مباركة انت في النساء ومباركة هي ثمرة بطنك.",
+            "ph_en": "Tenshisi emmo khen ouemepsha: nem Elisavet tesyngenis: je te-esmarow-out entho khen nihiomi: efesmarow-out enje epoutah ente teneji.",
+            "ph_ar": "تينشيسى إممو خين أويمابشا: نيم يليسافيت تيسينجينيس: جى تيإسماروؤت إنثو خين نيهيومى: إفإسماروؤت إنجى إبوتاه إنتى تينيجى.",
+            "ph": "Tenshisi emmo khen ouemepsha: nem Elisavet tesyngenis: je te-esmarow-out entho khen nihiomi: efesmarow-out enje epoutah ente teneji.\nتينشيسى إممو خين أويمابشا: نيم يليسافيت تيسينجينيس: جى تيإسماروؤت إنثو خين نيهيومى: إفإسماروؤت إنجى إبوتاه إنتى تينيجى."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Kiahk Week 3",
+            "ar": "مرد الإنجيل — كيهك الأسبوع الثالث"
+          },
+          "text": {
+            "en": "Therefore we glorify you, as the Mother of God at all times. Ask the Lord on our behalf, that He may forgive us our sins!",
+            "cop": "Ⲉⲑⲃⲉ ⲫⲁⲓ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲉ: ϩⲱⲥ ⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ: ⲙⲁϯϩⲟ ⲉ̀Ⲡϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "ar": "من أجل هذا نمجدك كوالدة الإله كل حين: اسألي الرب عنا ليغفر لنا خطايانا",
+            "ph_en": "Ethve fai tenti-ow-ou ne: hos theo-tokos ensiou niven: matiho e-Pshois e-ehre e-gon entefka nennovi nan e-vol.",
+            "ph_ar": "يثفى فاى تينتي إى وؤ نى: هوس ثيو توكوس إنسيو نيفين: ماتيهو إى بشويس إى اهرى إى جون إنتإف كا نيننوفى نان إى فول.",
+            "ph": "Ethve fai tenti-ow-ou ne: hos theo-tokos ensiou niven: matiho e-Pshois e-ehre e-gon entefka nennovi nan e-vol.\nيثفى فاى تينتي إى وؤ نى: هوس ثيو توكوس إنسيو نيفين: ماتيهو إى بشويس إى اهرى إى جون إنتإف كا نيننوفى نان إى فول."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Kiahk Week 3",
+            "ar": "مرد الإنجيل — كيهك الأسبوع الثالث"
+          },
+          "text": {
+            "en": "Blessed be the Father and the Son and the Holy Spirit the perfect Trinity we worship Him and glorify Him.",
+            "cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+            "ar": "لأنَّهُ مُبارَكٌ الآبُ والابنُ، والرُّوحُ القدُسُ، الثالوثُ الكامِلُ، نسجُدُ لهُ ونمجِّدُهُ.",
+            "ph_en": "Je efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.",
+            "ph_ar": "جى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس.",
+            "ph": "Je efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس."
+          }
+        }
+      ]
+    }
+  ]
+}

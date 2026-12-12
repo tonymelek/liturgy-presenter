@@ -1,0 +1,59 @@
+{
+  "title": {
+    "en": "Praxis Response — Kiahk (Week 4)",
+    "ar": "مرد الإبركسيس — كيهك (الأسبوع 4)"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Praxis Response — Kiahk (Week 4)",
+        "ar": "مرد الإبركسيس — كيهك (الأسبوع 4)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Hail to you O Mary, with a holy hail, Hail to you O Mary, the Mother of the Holy One.\nBlessed are You indeed, with Your good Father, and the Holy Spirit, for You have risen and saved us. Have mercy on us.",
+        "cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϧⲉⲛ ⲟⲩⲭⲉⲣⲉ ⲉϥⲟⲩⲁⲃ: ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ⲑ̀ⲙⲁⲩ ⲙ̀ⲫⲏⲉⲑⲟⲩⲁⲃ.\nⲔⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ ⲁⲕⲧⲱⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+        "ar": "السلام لك يا مريم سلام مقدس السلام لك يا مريم ام القدوس.\nمبارك أنت بالحقيقة مع أبيك الصالح والروح القدس لأنك قمت وخلصتنا. [إرحمنا]",
+        "ph_en": "Shere ne Maria: khen oukere efowav: Shere ne Maria: ethmav emfiethowav.\nKesmarow-out a-lithos: nem Pekiot ena-gathos: nem Pi-epnevma ethowav: je aktonk aksoti emmon nai nan.",
+        "ph_ar": "شيرى نى ماريا: خين أوكيرى إف واف: شيرى نى ماريا: إثماف إم اف ييثواف.\nكإسماروؤت آ ليثوس: نيم بيك يوت إن آ غاثوس: نيم بي ابنيفما يثواف: جى اكتونك اكسوتي إممون ناى نان.",
+        "ph": "Shere ne Maria: khen oukere efowav: Shere ne Maria: ethmav emfiethowav.\nKesmarow-out a-lithos: nem Pekiot ena-gathos: nem Pi-epnevma ethowav: je aktonk aksoti emmon nai nan.\nشيرى نى ماريا: خين أوكيرى إف واف: شيرى نى ماريا: إثماف إم اف ييثواف.\nكإسماروؤت آ ليثوس: نيم بيك يوت إن آ غاثوس: نيم بي ابنيفما يثواف: جى اكتونك اكسوتي إممون ناى نان."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Praxis Response — Kiahk (Week 4)",
+            "ar": "مرد الإبركسيس — كيهك (الأسبوع 4)"
+          },
+          "text": {
+            "en": "Hail to you O Mary, with a holy hail, Hail to you O Mary, the Mother of the Holy One.",
+            "cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϧⲉⲛ ⲟⲩⲭⲉⲣⲉ ⲉϥⲟⲩⲁⲃ: ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ⲑ̀ⲙⲁⲩ ⲙ̀ⲫⲏⲉⲑⲟⲩⲁⲃ.",
+            "ar": "السلام لك يا مريم سلام مقدس السلام لك يا مريم ام القدوس.",
+            "ph_en": "Shere ne Maria: khen oukere efowav: Shere ne Maria: ethmav emfiethowav.",
+            "ph_ar": "شيرى نى ماريا: خين أوكيرى إف واف: شيرى نى ماريا: إثماف إم اف ييثواف.",
+            "ph": "Shere ne Maria: khen oukere efowav: Shere ne Maria: ethmav emfiethowav.\nشيرى نى ماريا: خين أوكيرى إف واف: شيرى نى ماريا: إثماف إم اف ييثواف."
+          }
+        },
+        {
+          "title": {
+            "en": "Praxis Response — Kiahk (Week 4)",
+            "ar": "مرد الإبركسيس — كيهك (الأسبوع 4)"
+          },
+          "text": {
+            "en": "Blessed are You indeed, with Your good Father, and the Holy Spirit, for You have risen and saved us. Have mercy on us.",
+            "cop": "Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ ⲁⲕⲧⲱⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar": "مبارك أنت بالحقيقة مع أبيك الصالح والروح القدس لأنك قمت وخلصتنا. [إرحمنا]",
+            "ph_en": "Kesmarow-out a-lithos: nem Pekiot ena-gathos: nem Pi-epnevma ethowav: je aktonk aksoti emmon nai nan.",
+            "ph_ar": "كإسماروؤت آ ليثوس: نيم بيك يوت إن آ غاثوس: نيم بي ابنيفما يثواف: جى اكتونك اكسوتي إممون ناى نان.",
+            "ph": "Kesmarow-out a-lithos: nem Pekiot ena-gathos: nem Pi-epnevma ethowav: je aktonk aksoti emmon nai nan.\nكإسماروؤت آ ليثوس: نيم بيك يوت إن آ غاثوس: نيم بي ابنيفما يثواف: جى اكتونك اكسوتي إممون ناى نان."
+          }
+        }
+      ]
+    }
+  ]
+}

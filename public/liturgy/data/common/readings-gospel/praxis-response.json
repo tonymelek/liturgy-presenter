@@ -1,0 +1,72 @@
+{
+  "title": {
+    "en": "Praxis Response — Annual & Apostles",
+    "ar": "مرد الإبركسيس (السنوي والآباء الرسل)"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Praxis Response — Annual & Apostles",
+        "ar": "مرد الإبركسيس (السنوي والآباء الرسل)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Their voices went forth, onto the face of the whole earth.\nHail to you, O Mary, the fair dove, who has borne unto us God the Logos.\nBlessed are You in truth, with Your Good Father and the Holy Spirit, for You have risen [come] and saved us. Have mercy upon us.",
+        "cop": "Ⲁⲡⲟⲩⲑ̀ⲣⲱⲟⲩ ϣⲉⲛⲁϥ ⲉ̀ⲃⲟⲗ ϩⲓϫⲉⲛ ⲡ̀ϩⲟ ⲙ̀ⲡ̀ⲕⲁϩⲓ ⲧⲏⲣϥ.\nⲬⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ̀, ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ, ⲑⲏ ⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ ⲙ̀Ⲫϯ Ⲡⲓⲗⲟⲅⲟⲥ.\nⲔⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ, ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ, ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ, ϫⲉ ⲁⲕⲧⲱⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+        "ar": "خرجت أصواتهم، إلى وجه الأرض كلها.\nالسلام لك يا مريم الحمامة الحسنة التي ولدت لنا الله الكلمة.\nمبارك أنت بالحقيقة مع أبيك الصالح والروح القدس لانك قمت وخلصتنا. ارحمنا.",
+        "ph": "Apo ikhro-o shenaf evol higen ipho em ipkahi tirf.\nShere ne Maria, ti-chrompi ethnesos, thi etasmisi nan em Efnoti Pilogos.\nEkesma-ro-oat Alethos: nem pek-iot en-agha-thos: nem pi-epnevma ethowab: je aktonk ak-soty emmon nai nan.\nآبو إخرو أو شيناف إيفول هيجين إبهو إم إبكاهي تيرف\nإك إزمارووت آليثوس : نيم بيك يوت إن أغاثوس: نيم بى إبنيفما اثؤاب جى آك تونك اكسوتى إممون ناى نان.",
+        "ph_en": "Apo ikhro-o shenaf evol higen ipho em ipkahi tirf.",
+        "ph_ar": "Shere ne Maria, ti-chrompi ethnesos, thi etasmisi nan em Efnoti Pilogos. Ekesma-ro-oat Alethos: nem pek-iot en-agha-thos: nem pi-epnevma ethowab: je aktonk ak-soty emmon nai nan. آبو إخرو أو شيناف إيفول هيجين إبهو إم إبكاهي تيرف إك إزمارووت آليثوس : نيم بيك يوت إن أغاثوس: نيم بى إبنيفما اثؤاب جى آك تونك اكسوتى إممون ناى نان."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Praxis Response — Annual & Apostles ",
+            "ar": "مرد الإبركسيس (السنوي والآباء الرسل) "
+          },
+          "text": {
+            "en": "Their voices went forth, onto the face of the whole earth.",
+            "cop": "Ⲁⲡⲟⲩⲑ̀ⲣⲱⲟⲩ ϣⲉⲛⲁϥ ⲉ̀ⲃⲟⲗ ϩⲓϫⲉⲛ ⲡ̀ϩⲟ ⲙ̀ⲡ̀ⲕⲁϩⲓ ⲧⲏⲣϥ.",
+            "ar": "خرجت أصواتهم، إلى وجه الأرض كلها.",
+            "ph": "Apo ikhro-o shenaf evol higen ipho em ipkahi tirf.\nآبو إخرو أو شيناف إيفول هيجين إبهو إم إبكاهي تيرف",
+            "ph_en": "Apo ikhro-o shenaf evol higen ipho em ipkahi tirf.",
+            "ph_ar": "آبو إخرو أو شيناف إيفول هيجين إبهو إم إبكاهي تيرف"
+          }
+        },
+        {
+          "title": {
+            "en": "Praxis Response — Annual & Apostles ",
+            "ar": "مرد الإبركسيس (السنوي والآباء الرسل) "
+          },
+          "text": {
+            "en": "Hail to you, O Mary, the fair dove, who has borne unto us God the Logos.",
+            "cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ̀, ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ, ⲑⲏ ⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ ⲙ̀Ⲫϯ Ⲡⲓⲗⲟⲅⲟⲥ.",
+            "ar": "السلام لك يا مريم الحمامة الحسنة التي ولدت لنا الله الكلمة.",
+            "ph": "Shere ne Maria, ti-chrompi ethnesos, thi etasmisi nan em Efnoti Pilogos.",
+            "ph_en": "Shere ne Maria, ti-chrompi ethnesos, thi etasmisi nan em Efnoti Pilogos."
+          }
+        },
+        {
+          "title": {
+            "en": "Praxis Response — Annual & Apostles ",
+            "ar": "مرد الإبركسيس (السنوي والآباء الرسل) "
+          },
+          "text": {
+            "en": "Blessed are You in truth, with Your Good Father and the Holy Spirit, for You have risen [come] and saved us. Have mercy upon us.",
+            "cop": "Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ, ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ, ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ, ϫⲉ ⲁⲕⲧⲱⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar": "مبارك أنت بالحقيقة مع أبيك الصالح والروح القدس لانك قمت وخلصتنا. ارحمنا.",
+            "ph": "Ekesma-ro-oat Alethos: nem pek-iot en-agha-thos: nem pi-epnevma ethowab: je aktonk ak-soty emmon nai nan.\nإك إزمارووت آليثوس : نيم بيك يوت إن أغاثوس: نيم بى إبنيفما اثؤاب جى آك تونك اكسوتى إممون ناى نان.",
+            "ph_en": "Ekesma-ro-oat Alethos: nem pek-iot en-agha-thos: nem pi-epnevma ethowab: je aktonk ak-soty emmon nai nan.",
+            "ph_ar": "إك إزمارووت آليثوس : نيم بيك يوت إن أغاثوس: نيم بى إبنيفما اثؤاب جى آك تونك اكسوتى إممون ناى نان."
+          }
+        }
+      ]
+    }
+  ]
+}

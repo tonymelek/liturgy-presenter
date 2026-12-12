@@ -1,0 +1,55 @@
+{
+  "title": {
+    "en": "Gospel Response — Joyful 29th",
+    "ar": "مرد الإنجيل — تذكار ٢٩"
+  },
+  "season": [
+    "memory_of_3_feasts_tout",
+    "memory_of_3_feasts_baba",
+    "memory_of_3_feasts_hator",
+    "memory_of_3_feasts_baramouda",
+    "memory_of_3_feasts_bashans",
+    "memory_of_3_feasts_paona",
+    "memory_of_3_feasts_epep"
+  ],
+  "slot": "gospel-response",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Joyful 29th",
+        "ar": "مرد الإنجيل — تذكار ٢٩",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Alleluia (4) Jesus Christ, the Son of God, is incarnate of the Virgin: is born of the Virgin in Bethlehem of Judea: is risen from the dead, on the third day",
+        "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁϥϭⲓⲥⲁⲣⲝ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ϯⲡⲁⲣⲑⲉⲛⲟⲥ. Ⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ Ϯⲓⲟⲇⲉⲁ: ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ⲙ̀ⲙⲁϩϣⲟⲙⲧ.",
+        "ar": "الليلويا (4) يسوع المسيح ابن الله تجسد من العذراء ، ولدته من العذراء في بيت لحم اليهودية ، قام من بين الأموات في اليوم الثالث. الليلويا.",
+        "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFnouti: afshisarks e-vol khen tiparthenos. Asmasf enje tiparthenos khen Vithleem ente Tiiozea: aftonf e-vol khen niethmow-out khen pie-hoou emmahshomt.",
+        "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف نوتي: افشيساركس إى فول خين تيبارثينوس. اسماسف إنجى تيبارثينوس خين فيثلييم إنتى تييوذىا: افتونف إى فول خين نييثموؤت خين بي إى هوو إمماهشومت.",
+        "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFnouti: afshisarks e-vol khen tiparthenos. Asmasf enje tiparthenos khen Vithleem ente Tiiozea: aftonf e-vol khen niethmow-out khen pie-hoou emmahshomt.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف نوتي: افشيساركس إى فول خين تيبارثينوس. اسماسف إنجى تيبارثينوس خين فيثلييم إنتى تييوذىا: افتونف إى فول خين نييثموؤت خين بي إى هوو إمماهشومت."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Joyful 29th",
+            "ar": "مرد الإنجيل — تذكار ٢٩"
+          },
+          "text": {
+            "en": "Alleluia (4) Jesus Christ, the Son of God, is incarnate of the Virgin: is born of the Virgin in Bethlehem of Judea: is risen from the dead, on the third day",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫⲛⲟⲩϯ: ⲁϥϭⲓⲥⲁⲣⲝ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ϯⲡⲁⲣⲑⲉⲛⲟⲥ. Ⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ Ϯⲓⲟⲇⲉⲁ: ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ⲙ̀ⲙⲁϩϣⲟⲙⲧ.",
+            "ar": "الليلويا (4) يسوع المسيح ابن الله تجسد من العذراء ، ولدته من العذراء في بيت لحم اليهودية ، قام من بين الأموات في اليوم الثالث. الليلويا.",
+            "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFnouti: afshisarks e-vol khen tiparthenos. Asmasf enje tiparthenos khen Vithleem ente Tiiozea: aftonf e-vol khen niethmow-out khen pie-hoou emmahshomt.",
+            "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف نوتي: افشيساركس إى فول خين تيبارثينوس. اسماسف إنجى تيبارثينوس خين فيثلييم إنتى تييوذىا: افتونف إى فول خين نييثموؤت خين بي إى هوو إمماهشومت.",
+            "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFnouti: afshisarks e-vol khen tiparthenos. Asmasf enje tiparthenos khen Vithleem ente Tiiozea: aftonf e-vol khen niethmow-out khen pie-hoou emmahshomt.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف نوتي: افشيساركس إى فول خين تيبارثينوس. اسماسف إنجى تيبارثينوس خين فيثلييم إنتى تييوذىا: افتونف إى فول خين نييثموؤت خين بي إى هوو إمماهشومت."
+          }
+        }
+      ]
+    }
+  ]
+}

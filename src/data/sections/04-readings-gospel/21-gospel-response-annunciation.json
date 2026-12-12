@@ -1,0 +1,57 @@
+{
+  "title": {
+    "en": "Gospel Response — Annunciation",
+    "ar": "مرد الإنجيل — البشارة"
+  },
+  "season": "annunciation",
+  "slot": "gospel-response",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Annunciation",
+        "ar": "مرد الإنجيل — البشارة",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Gabriel came to you: O Virgin Mary: With birth of the eternal Logos, he preached you: And the Son dwelt in you fully.\nAlleluia (4). Jesus Christ, the Son of God, was incarnate of the Virgin.",
+        "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϭⲓⲥⲁⲣⲝ ⲉⲃⲟⲗϧⲉⲛ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+        "ar": "غُبريــال جاء إليك: أيتها العذراء مريم: وبميلاد الكلمة الأذلى بشرك: حيث حل فيك الأبن بتمام.\nالليلويا (4) يسوع المسيح ابن الله تجسد من العذراء.",
+        "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshisarks evolkhen tiparthenos.",
+        "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشيساركس يفولخين تيبارثينوس.",
+        "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshisarks evolkhen tiparthenos.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشيساركس يفولخين تيبارثينوس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Annunciation",
+            "ar": "مرد الإنجيل — البشارة"
+          },
+          "text": {
+            "en": "Gabriel came to you: O Virgin Mary: With birth of the eternal Logos, he preached you: And the Son dwelt in you fully.",
+            "ar": "غُبريــال جاء إليك: أيتها العذراء مريم: وبميلاد الكلمة الأذلى بشرك: حيث حل فيك الأبن بتمام."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Annunciation",
+            "ar": "مرد الإنجيل — البشارة"
+          },
+          "text": {
+            "en": "Alleluia (4). Jesus Christ, the Son of God, was incarnate of the Virgin.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϭⲓⲥⲁⲣⲝ ⲉⲃⲟⲗϧⲉⲛ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+            "ar": "الليلويا (4) يسوع المسيح ابن الله تجسد من العذراء.",
+            "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshisarks evolkhen tiparthenos.",
+            "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشيساركس يفولخين تيبارثينوس.",
+            "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshisarks evolkhen tiparthenos.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشيساركس يفولخين تيبارثينوس."
+          }
+        }
+      ]
+    }
+  ]
+}

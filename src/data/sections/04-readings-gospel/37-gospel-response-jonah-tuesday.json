@@ -1,0 +1,68 @@
+{
+  "title": {
+    "en": "Gospel Response — Jonah Fast (Tuesday)",
+    "ar": "مرد الإنجيل — صوم يونان (الثلاثاء)"
+  },
+  "season": "jonah_fast",
+  "slot": "gospel-response",
+  "weekday": 2,
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "On Tuesday for the Fast of Jonah (in the Great Fast weekday tune):"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Jonah Fast (Tuesday)",
+        "ar": "مرد الإنجيل — صوم يونان (الثلاثاء)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Teach me repentance Lord, so that I repent, before death shuts my mouth, inside the gates of Hades.\nBlessed be the Father and the Son and the Holy Spirit the perfect Trinity we worship Him and glorify Him.",
+        "cop": "Ⲙⲟⲓ ⲛⲏⲓ Ⲡϭⲟⲓⲥ ⲛ̀ⲟⲩⲙⲉⲧⲁⲛⲟⲓⲁ: ⲉ̀ⲡ̀ϫⲓⲛⲧⲁⲉⲣⲙⲉⲧⲁ̀ⲛⲟⲓⲛ: ⲙ̀ⲡⲁⲧⲉ ⲫ̀ⲙⲟⲩ ⲙⲁϣ̀ⲑⲁⲙ ⲛ̀ⲣⲱⲓ: ϧⲉⲛ ⲛⲓⲡⲩⲗⲏ ⲛ̀ⲧⲉ ⲁ̀ⲙⲉⲛϯ.\nϪⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+        "ar": "اعطني يارب توبة لكي أتوب قبل أن يغلق الموت فمي في أبواب الجحيم.\nلأنَّهُ مُبارَكٌ الآبُ والابنُ، والرُّوحُ القدُسُ، الثالوثُ الكامِلُ، نسجُدُ لهُ ونمجِّدُهُ.",
+        "ph_en": "Moi ne Epshois enoumetanoia: e-epjintaermeta-noin: empate efmou ma-eshtham enroi: khen nipyli ente a-menti.\nJe efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.",
+        "ph_ar": "موى نى إبشويس إنوميتانويا: إى ابجينتايرميت آ نوين: إم اب اتى إفمو مااشثام إنروى: خين نيبيلى إنتى آ مينتي.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس.",
+        "ph": "Moi ne Epshois enoumetanoia: e-epjintaermeta-noin: empate efmou ma-eshtham enroi: khen nipyli ente a-menti.\nJe efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.\nموى نى إبشويس إنوميتانويا: إى ابجينتايرميت آ نوين: إم اب اتى إفمو مااشثام إنروى: خين نيبيلى إنتى آ مينتي.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Jonah Fast (Tuesday)",
+            "ar": "مرد الإنجيل — صوم يونان (الثلاثاء)"
+          },
+          "text": {
+            "en": "Teach me repentance Lord, so that I repent, before death shuts my mouth, inside the gates of Hades.",
+            "cop": "Ⲙⲟⲓ ⲛⲏⲓ Ⲡϭⲟⲓⲥ ⲛ̀ⲟⲩⲙⲉⲧⲁⲛⲟⲓⲁ: ⲉ̀ⲡ̀ϫⲓⲛⲧⲁⲉⲣⲙⲉⲧⲁ̀ⲛⲟⲓⲛ: ⲙ̀ⲡⲁⲧⲉ ⲫ̀ⲙⲟⲩ ⲙⲁϣ̀ⲑⲁⲙ ⲛ̀ⲣⲱⲓ: ϧⲉⲛ ⲛⲓⲡⲩⲗⲏ ⲛ̀ⲧⲉ ⲁ̀ⲙⲉⲛϯ.",
+            "ar": "اعطني يارب توبة لكي أتوب قبل أن يغلق الموت فمي في أبواب الجحيم.",
+            "ph_en": "Moi ne Epshois enoumetanoia: e-epjintaermeta-noin: empate efmou ma-eshtham enroi: khen nipyli ente a-menti.",
+            "ph_ar": "موى نى إبشويس إنوميتانويا: إى ابجينتايرميت آ نوين: إم اب اتى إفمو مااشثام إنروى: خين نيبيلى إنتى آ مينتي.",
+            "ph": "Moi ne Epshois enoumetanoia: e-epjintaermeta-noin: empate efmou ma-eshtham enroi: khen nipyli ente a-menti.\nموى نى إبشويس إنوميتانويا: إى ابجينتايرميت آ نوين: إم اب اتى إفمو مااشثام إنروى: خين نيبيلى إنتى آ مينتي."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Jonah Fast (Tuesday)",
+            "ar": "مرد الإنجيل — صوم يونان (الثلاثاء)"
+          },
+          "text": {
+            "en": "Blessed be the Father and the Son and the Holy Spirit the perfect Trinity we worship Him and glorify Him.",
+            "cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+            "ar": "لأنَّهُ مُبارَكٌ الآبُ والابنُ، والرُّوحُ القدُسُ، الثالوثُ الكامِلُ، نسجُدُ لهُ ونمجِّدُهُ.",
+            "ph_en": "Je efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.",
+            "ph_ar": "جى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس.",
+            "ph": "Je efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس."
+          }
+        }
+      ]
+    }
+  ]
+}

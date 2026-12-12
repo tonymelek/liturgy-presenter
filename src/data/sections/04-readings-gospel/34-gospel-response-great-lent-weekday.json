@@ -1,0 +1,96 @@
+{
+  "title": {
+    "en": "Gospel Response — Great Lent (Weekdays)",
+    "ar": "مرد الإنجيل — الصوم الكبير (أيام الأسبوع)"
+  },
+  "season": "great_lent",
+  "slot": "gospel-response",
+  "sunday": false,
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "For weekdays of the Great Fast, the response to the Gospel is chanted in the weekdays tune of the fast:"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Great Lent (Weekdays)",
+        "ar": "مرد الإنجيل — الصوم الكبير (أيام الأسبوع)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "The peace of God which surpasses, all understanding, will guard your hearts, in Christ Jesus our Lord.\nI have sinned, I have sinned. My Lord Jesus, forgive me; for there is no servant without sin, nor master without forgiveness.\nOur Father who art in heaven hallowed be Thy name Thy kingdom come for Thine is the glory forever.\nBlessed be the Father and the Son and the Holy Spirit the perfect Trinity we worship Him and glorify Him.",
+        "cop": "Ϯϩⲓⲣⲏⲛⲏ ⲛ̀ⲧⲉ Ⲫϯ: ⲑⲏⲉⲧϭⲟⲥⲓ ⲉ̀ⲛⲟⲩⲥ ⲛⲓⲃⲉⲛ: ⲉⲥⲉ̀ⲁ̀ⲣⲉϩ ⲉ̀ⲛⲉⲧⲉⲛϩⲏⲧ: ϧⲉⲛ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲉⲛϭⲟⲓⲥ.\nⲀⲓⲉⲣⲛⲟⲃⲓ ⲁⲓⲉⲣⲛⲟⲃⲓ: Ⲡⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ ⲭⲱ ⲛⲏⲓ ⲉ̀ⲃⲟⲗ: ϫⲉ ⲙ̀ⲙⲟⲛ ⲃⲱⲕ ⲛ̀ⲁⲧⲉⲣⲛⲟⲃⲓ: ⲟⲩⲇⲉ ⲙ̀ⲙⲟⲛ ϭⲟⲓⲥ ⲛ̀ⲁⲧⲭⲱ ⲉ̀ⲃⲟⲗ\nϪⲉ ⲡⲉⲛⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲙⲁⲣⲉϥⲧⲟⲩⲃⲟ ⲛ̀ϫⲉ ⲡⲉⲕⲣⲁⲛ: ⲙⲁⲣⲉⲥⲓ̀ ⲛ̀ϫⲉ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ: ϫⲉ ⲫⲱⲕ ⲡⲉ ⲡⲓⲱ̀ⲟⲩ ϣⲁ ⲛⲓⲉ̀ⲛⲉϩ.\nϪⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+        "ar": "سلام الله الذي يفوق كل عقل يحفظ قلوبكم بالمسيح يسوع ربنا.\nأخطأت أخطأت يا ربي يسوع إغفر لي لأنه ليس عبد بلا خطية ولا سيد بلا مغفرة.\nأبانا الذي في السموات، ليتقدس اسمك، ليأت ملكوتك لأن لك المجد إلي الأبد.\nلأنَّهُ مُبارَكٌ الآبُ والابنُ، والرُّوحُ القدُسُ، الثالوثُ الكامِلُ، نسجُدُ لهُ ونمجِّدُهُ.",
+        "ph_en": "Tihirini ente Efnouti: thiettshosi e-nous niven: ese-a-reh e-netenhit: khen Pikhrestos Iisous Penchois.\nAiernovi aiernovi: Pashois Iisous ko ne e-vol: je emmon vok enaternovi: ouze emmon shois enatko e-vol\nJe peniot etkhen nifiowi: mareftouvo enje pekran: maresi enje tekmetouro: je fok pe pi-ow-ou sha nie-neh.\nJe efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.",
+        "ph_ar": "تيهيرينى إنتى إفنوتي: ثييتتشوسى إى نوس نيفين: يس إى آ ريه إى نيتينهيت: خين بي اخرستوس ييسوس بين شويس.\nاييرنوفى اييرنوفى: باشويس ييسوس كو نى إى فول: جى إممون فوك إناتيرنوفى: أوذى إممون شويس إناتكو إى فول\nجى بين يوت يتخين نيفياوي: مارإف توفو إنجى بيك ران: ماريس إى إنجى تإك ميتورو: جى فوك بى بي إى وؤ شا ني إى نيه.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس.",
+        "ph": "Tihirini ente Efnouti: thiettshosi e-nous niven: ese-a-reh e-netenhit: khen Pikhrestos Iisous Penchois.\nAiernovi aiernovi: Pashois Iisous ko ne e-vol: je emmon vok enaternovi: ouze emmon shois enatko e-vol\nJe peniot etkhen nifiowi: mareftouvo enje pekran: maresi enje tekmetouro: je fok pe pi-ow-ou sha nie-neh.\nJe efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.\nتيهيرينى إنتى إفنوتي: ثييتتشوسى إى نوس نيفين: يس إى آ ريه إى نيتينهيت: خين بي اخرستوس ييسوس بين شويس.\nاييرنوفى اييرنوفى: باشويس ييسوس كو نى إى فول: جى إممون فوك إناتيرنوفى: أوذى إممون شويس إناتكو إى فول\nجى بين يوت يتخين نيفياوي: مارإف توفو إنجى بيك ران: ماريس إى إنجى تإك ميتورو: جى فوك بى بي إى وؤ شا ني إى نيه.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Great Lent (Weekdays)",
+            "ar": "مرد الإنجيل — الصوم الكبير (أيام الأسبوع)"
+          },
+          "text": {
+            "en": "The peace of God which surpasses, all understanding, will guard your hearts, in Christ Jesus our Lord.",
+            "cop": "Ϯϩⲓⲣⲏⲛⲏ ⲛ̀ⲧⲉ Ⲫϯ: ⲑⲏⲉⲧϭⲟⲥⲓ ⲉ̀ⲛⲟⲩⲥ ⲛⲓⲃⲉⲛ: ⲉⲥⲉ̀ⲁ̀ⲣⲉϩ ⲉ̀ⲛⲉⲧⲉⲛϩⲏⲧ: ϧⲉⲛ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲉⲛϭⲟⲓⲥ.",
+            "ar": "سلام الله الذي يفوق كل عقل يحفظ قلوبكم بالمسيح يسوع ربنا.",
+            "ph_en": "Tihirini ente Efnouti: thiettshosi e-nous niven: ese-a-reh e-netenhit: khen Pikhrestos Iisous Penchois.",
+            "ph_ar": "تيهيرينى إنتى إفنوتي: ثييتتشوسى إى نوس نيفين: يس إى آ ريه إى نيتينهيت: خين بي اخرستوس ييسوس بين شويس.",
+            "ph": "Tihirini ente Efnouti: thiettshosi e-nous niven: ese-a-reh e-netenhit: khen Pikhrestos Iisous Penchois.\nتيهيرينى إنتى إفنوتي: ثييتتشوسى إى نوس نيفين: يس إى آ ريه إى نيتينهيت: خين بي اخرستوس ييسوس بين شويس."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Great Lent (Weekdays)",
+            "ar": "مرد الإنجيل — الصوم الكبير (أيام الأسبوع)"
+          },
+          "text": {
+            "en": "I have sinned, I have sinned. My Lord Jesus, forgive me; for there is no servant without sin, nor master without forgiveness.",
+            "cop": "Ⲁⲓⲉⲣⲛⲟⲃⲓ ⲁⲓⲉⲣⲛⲟⲃⲓ: Ⲡⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ ⲭⲱ ⲛⲏⲓ ⲉ̀ⲃⲟⲗ: ϫⲉ ⲙ̀ⲙⲟⲛ ⲃⲱⲕ ⲛ̀ⲁⲧⲉⲣⲛⲟⲃⲓ: ⲟⲩⲇⲉ ⲙ̀ⲙⲟⲛ ϭⲟⲓⲥ ⲛ̀ⲁⲧⲭⲱ ⲉ̀ⲃⲟⲗ",
+            "ar": "أخطأت أخطأت يا ربي يسوع إغفر لي لأنه ليس عبد بلا خطية ولا سيد بلا مغفرة.",
+            "ph_en": "Aiernovi aiernovi: Pashois Iisous ko ne e-vol: je emmon vok enaternovi: ouze emmon shois enatko e-vol",
+            "ph_ar": "اييرنوفى اييرنوفى: باشويس ييسوس كو نى إى فول: جى إممون فوك إناتيرنوفى: أوذى إممون شويس إناتكو إى فول",
+            "ph": "Aiernovi aiernovi: Pashois Iisous ko ne e-vol: je emmon vok enaternovi: ouze emmon shois enatko e-vol\nاييرنوفى اييرنوفى: باشويس ييسوس كو نى إى فول: جى إممون فوك إناتيرنوفى: أوذى إممون شويس إناتكو إى فول"
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Great Lent (Weekdays)",
+            "ar": "مرد الإنجيل — الصوم الكبير (أيام الأسبوع)"
+          },
+          "text": {
+            "en": "Our Father who art in heaven hallowed be Thy name Thy kingdom come for Thine is the glory forever.",
+            "cop": "Ϫⲉ ⲡⲉⲛⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲙⲁⲣⲉϥⲧⲟⲩⲃⲟ ⲛ̀ϫⲉ ⲡⲉⲕⲣⲁⲛ: ⲙⲁⲣⲉⲥⲓ̀ ⲛ̀ϫⲉ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ: ϫⲉ ⲫⲱⲕ ⲡⲉ ⲡⲓⲱ̀ⲟⲩ ϣⲁ ⲛⲓⲉ̀ⲛⲉϩ.",
+            "ar": "أبانا الذي في السموات، ليتقدس اسمك، ليأت ملكوتك لأن لك المجد إلي الأبد.",
+            "ph_en": "Je peniot etkhen nifiowi: mareftouvo enje pekran: maresi enje tekmetouro: je fok pe pi-ow-ou sha nie-neh.",
+            "ph_ar": "جى بين يوت يتخين نيفياوي: مارإف توفو إنجى بيك ران: ماريس إى إنجى تإك ميتورو: جى فوك بى بي إى وؤ شا ني إى نيه.",
+            "ph": "Je peniot etkhen nifiowi: mareftouvo enje pekran: maresi enje tekmetouro: je fok pe pi-ow-ou sha nie-neh.\nجى بين يوت يتخين نيفياوي: مارإف توفو إنجى بيك ران: ماريس إى إنجى تإك ميتورو: جى فوك بى بي إى وؤ شا ني إى نيه."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Great Lent (Weekdays)",
+            "ar": "مرد الإنجيل — الصوم الكبير (أيام الأسبوع)"
+          },
+          "text": {
+            "en": "Blessed be the Father and the Son and the Holy Spirit the perfect Trinity we worship Him and glorify Him.",
+            "cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+            "ar": "لأنَّهُ مُبارَكٌ الآبُ والابنُ، والرُّوحُ القدُسُ، الثالوثُ الكامِلُ، نسجُدُ لهُ ونمجِّدُهُ.",
+            "ph_en": "Je efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.",
+            "ph_ar": "جى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس.",
+            "ph": "Je efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس."
+          }
+        }
+      ]
+    }
+  ]
+}

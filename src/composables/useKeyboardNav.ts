@@ -10,10 +10,21 @@ export function useKeyboardNav() {
 
     switch (e.key) {
       case 'ArrowRight':
+      case 'PageDown':
+      case ' ':
+        e.preventDefault();
+        store.navigateSlide(1);
+        break;
+      case 'ArrowLeft':
+      case 'PageUp':
+        e.preventDefault();
+        store.navigateSlide(-1);
+        break;
+      case 'ArrowDown':
         e.preventDefault();
         store.navigateSection(1);
         break;
-      case 'ArrowLeft':
+      case 'ArrowUp':
         e.preventDefault();
         store.navigateSection(-1);
         break;

@@ -1,0 +1,47 @@
+{
+  "title": {
+    "en": "Hiteni — Kiahk: Zacharias & Elizabeth",
+    "ar": "هيتين كيهك — زكريا وأليصابات"
+  },
+  "season": "kiahk",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Kiahk: Zacharias & Elizabeth",
+        "ar": "هيتين كيهك — زكريا وأليصابات",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the prayers: of the priest Zacharias: and his wife Elizabeth: O Lord, grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ: ⲛ̀ⲧⲉ ⲡⲓⲟⲩⲏⲃ Ⲍⲁⲭⲁⲣⲓⲁⲥ: ⲛⲉⲙ ⲧⲉϥⲥ̀ϩⲓⲙⲓ Ⲉⲗⲓⲥⲁⲃⲉⲧ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بصلوات الكاهن زكريا وامرأته اليصابات ياربُ أنعم علينا بمغفرة خطايانا.",
+        "ph_en": "Hiten nievki: ente piouiv Zakarias: nem tefeshimi Elisavet: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.",
+        "ph_ar": "هيتين نييفكى: إنتى بيويف زاكارياس: نيم تإف اسهيمى يليسافيت: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى.",
+        "ph": "Hiten nievki: ente piouiv Zakarias: nem tefeshimi Elisavet: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.\nهيتين نييفكى: إنتى بيويف زاكارياس: نيم تإف اسهيمى يليسافيت: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Hiteni — Kiahk: Zacharias & Elizabeth",
+            "ar": "هيتين كيهك — زكريا وأليصابات"
+          },
+          "text": {
+            "en": "Through the prayers: of the priest Zacharias: and his wife Elizabeth: O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ: ⲛ̀ⲧⲉ ⲡⲓⲟⲩⲏⲃ Ⲍⲁⲭⲁⲣⲓⲁⲥ: ⲛⲉⲙ ⲧⲉϥⲥ̀ϩⲓⲙⲓ Ⲉⲗⲓⲥⲁⲃⲉⲧ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات الكاهن زكريا وامرأته اليصابات ياربُ أنعم علينا بمغفرة خطايانا.",
+            "ph_en": "Hiten nievki: ente piouiv Zakarias: nem tefeshimi Elisavet: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.",
+            "ph_ar": "هيتين نييفكى: إنتى بيويف زاكارياس: نيم تإف اسهيمى يليسافيت: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى.",
+            "ph": "Hiten nievki: ente piouiv Zakarias: nem tefeshimi Elisavet: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.\nهيتين نييفكى: إنتى بيويف زاكارياس: نيم تإف اسهيمى يليسافيت: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى."
+          }
+        }
+      ]
+    }
+  ],
+  "insertAfter": "hiteni-heavenly-orders"
+}

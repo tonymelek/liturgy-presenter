@@ -1,4 +1,6 @@
-// Auto-generated from basil.html
+/** Season id matching coptic-readings feast.name (or `annual`). */
+export type LiturgySeason = string;
+
 export interface LiturgicalText {
   en?: string;
   ar?: string;

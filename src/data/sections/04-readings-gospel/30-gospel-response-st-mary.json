@@ -1,0 +1,50 @@
+{
+  "title": {
+    "en": "Gospel Response — St. Mary",
+    "ar": "مرد الإنجيل — العذراء"
+  },
+  "season": [
+    "st_mary_feast",
+    "st_mary_fast"
+  ],
+  "slot": "gospel-response",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — St. Mary",
+        "ar": "مرد الإنجيل — العذراء",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "We exalt you worthily, with Elizabeth your cousin: saying, “Blessed are you among women, blessed is the fruit of your womb.”",
+        "cop": "Ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ ϧⲉⲛ ⲟⲩⲉⲙⲡ̀ϣⲁ: ⲛⲉⲙ Ⲉⲗⲓⲥⲁⲃⲉⲧ ⲧⲉⲥⲩⲅⲅⲉⲛⲏⲥ: ϫⲉ ⲧⲉⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ⲑⲟ ϧⲉⲛ ⲛⲓϩⲓⲟⲙⲓ: ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡ̀ⲟⲩⲧⲁϩ ⲛ̀ⲧⲉ ⲧⲉⲛⲉϫⲓ.",
+        "ar": "نعظمك باستحقاق مع اليصابات نسيبتك قائلين مباركة انت في النساء ومباركة هي ثمرة بطنك.",
+        "ph_en": "Tenshisi emmo khen ouemepsha: nem Elisavet tesyngenis: je te-esmarow-out entho khen nihiomi: efesmarow-out enje epoutah ente teneji.",
+        "ph_ar": "تينشيسى إممو خين أويمابشا: نيم يليسافيت تيسينجينيس: جى تيإسماروؤت إنثو خين نيهيومى: إفإسماروؤت إنجى إبوتاه إنتى تينيجى.",
+        "ph": "Tenshisi emmo khen ouemepsha: nem Elisavet tesyngenis: je te-esmarow-out entho khen nihiomi: efesmarow-out enje epoutah ente teneji.\nتينشيسى إممو خين أويمابشا: نيم يليسافيت تيسينجينيس: جى تيإسماروؤت إنثو خين نيهيومى: إفإسماروؤت إنجى إبوتاه إنتى تينيجى."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — St. Mary",
+            "ar": "مرد الإنجيل — العذراء"
+          },
+          "text": {
+            "en": "We exalt you worthily, with Elizabeth your cousin: saying, “Blessed are you among women, blessed is the fruit of your womb.”",
+            "cop": "Ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ ϧⲉⲛ ⲟⲩⲉⲙⲡ̀ϣⲁ: ⲛⲉⲙ Ⲉⲗⲓⲥⲁⲃⲉⲧ ⲧⲉⲥⲩⲅⲅⲉⲛⲏⲥ: ϫⲉ ⲧⲉⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ⲑⲟ ϧⲉⲛ ⲛⲓϩⲓⲟⲙⲓ: ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡ̀ⲟⲩⲧⲁϩ ⲛ̀ⲧⲉ ⲧⲉⲛⲉϫⲓ.",
+            "ar": "نعظمك باستحقاق مع اليصابات نسيبتك قائلين مباركة انت في النساء ومباركة هي ثمرة بطنك.",
+            "ph_en": "Tenshisi emmo khen ouemepsha: nem Elisavet tesyngenis: je te-esmarow-out entho khen nihiomi: efesmarow-out enje epoutah ente teneji.",
+            "ph_ar": "تينشيسى إممو خين أويمابشا: نيم يليسافيت تيسينجينيس: جى تيإسماروؤت إنثو خين نيهيومى: إفإسماروؤت إنجى إبوتاه إنتى تينيجى.",
+            "ph": "Tenshisi emmo khen ouemepsha: nem Elisavet tesyngenis: je te-esmarow-out entho khen nihiomi: efesmarow-out enje epoutah ente teneji.\nتينشيسى إممو خين أويمابشا: نيم يليسافيت تيسينجينيس: جى تيإسماروؤت إنثو خين نيهيومى: إفإسماروؤت إنجى إبوتاه إنتى تينيجى."
+          }
+        }
+      ]
+    }
+  ]
+}

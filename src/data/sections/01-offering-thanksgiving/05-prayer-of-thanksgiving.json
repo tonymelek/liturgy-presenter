@@ -23,60 +23,17 @@
       "pages": [
         {
           "title": {
-            "en": "The Prayer of Thanksgiving ",
-            "ar": "صلاة الشكر "
+            "en": "The Prayer of Thanksgiving",
+            "ar": "صلاة الشكر"
           },
           "text": {
-            "en": "Let us Pray. Stand up for prayer. Peace be with all. And with your spirit.",
-            "cop": "Ϣⲗⲏⲗ. Ⲉⲡⲓ ⲡ̀ⲣⲟⲥⲉⲩⲭⲏ ⲥ̀ⲧⲁⲑⲏⲧⲉ. Ⲓⲣⲏⲛⲏ ⲡⲁⲥⲓ. Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
-            "ar": "صل. للصلاة قفوا. السلام للكل. ولروحك أيضاً."
-          },
-          "lines": [
-            {
-              "speaker": {
-                "en": "Priest",
-                "ar": "الكاهن"
-              },
-              "text": {
-                "en": "Let us Pray.",
-                "cop": "Ϣⲗⲏⲗ.",
-                "ar": "صل."
-              }
-            },
-            {
-              "speaker": {
-                "en": "Deacon",
-                "ar": "الشماس"
-              },
-              "text": {
-                "en": "Stand up for prayer.",
-                "cop": "Ⲉⲡⲓ ⲡ̀ⲣⲟⲥⲉⲩⲭⲏ ⲥ̀ⲧⲁⲑⲏⲧⲉ.",
-                "ar": "للصلاة قفوا."
-              }
-            },
-            {
-              "speaker": {
-                "en": "Priest",
-                "ar": "الكاهن"
-              },
-              "text": {
-                "en": "Peace be with all.",
-                "cop": "Ⲓⲣⲏⲛⲏ ⲡⲁⲥⲓ.",
-                "ar": "السلام للكل."
-              }
-            },
-            {
-              "speaker": {
-                "en": "Congregation",
-                "ar": "الشعب"
-              },
-              "text": {
-                "en": "And with your spirit.",
-                "cop": "Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
-                "ar": "ولروحك أيضاً."
-              }
-            }
-          ]
+            "en": "Priest: Let us pray.\nDeacon: Stand up for prayer.\nPriest: Peace be with all.\nCongregation: And with your spirit.",
+            "cop": "P: Ϣⲗⲏⲗ.\nD: Ⲉⲡⲓⲡ̀ⲣⲟⲥⲉⲩⲭⲏ ⲥ̀ⲧⲁⲑⲏⲧⲉ.\nP: Ⲓⲣⲏⲛⲏ ⲡⲁⲥⲓ.\nC: Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
+            "ar": "الكاهن: صلُّوا.\nالشماس: للصلاةِ قفوا.\nالكاهن: السلامُ للكلِّ.\nالشعب: ولروحِكَ [أيضاً].",
+            "ph_en": "P: Shlil.\nD: Epi-eprosevki estathite.\nP: Irini pasi.\nC: Ke to epnevmati sou.",
+            "ph_ar": "P: شليل.\nD: إيبي ابروسيفكي استاثيتي.\nP: إيريني باسي.\nC: كي تو إبنيفماتي سو.",
+            "ph": "P: Shlil.\nD: Epi-eprosevki estathite.\nP: Irini pasi.\nC: Ke to epnevmati sou.\nP: شليل.\nD: إيبي ابروسيفكي استاثيتي.\nP: إيريني باسي.\nC: كي تو إبنيفماتي سو."
+          }
         },
         {
           "title": {

@@ -1,0 +1,281 @@
+{
+  "title": {
+    "en": "Fraction — Feasts of the Virgin",
+    "ar": "قسمة أعياد العذراء"
+  },
+  "season": [
+    "st_mary_feast",
+    "st_mary_fast"
+  ],
+  "slot": "fraction",
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "While breaking the holy Body, the priest says the following Fraction:",
+        "ar": "يقول الكاهن وهو يقسم الجسد المقدس:"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest",
+        "ar": "الكاهن"
+      },
+      "title": {
+        "en": "Fraction — Feasts of the Virgin",
+        "ar": "قسمة أعياد العذراء",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Behold, Immanuel our God, the Lamb of God who takes away the sin of the whole world, is with us today on this table;\nwho is seated on the throne of His glory,\nand before whom stand all the heavenly orders; whom the angels praise with voices of blessing and before whom the archangels fall down and worship.\nThe four incorporeal living creatures sing the hymn of the Trisagion.\nAnd the twenty-four presbyters are seated on their thrones, with twenty-four golden crowns upon their heads and in their hands twenty-four golden bowls full of incense, which are the prayers of the saints. They fall down before Him who lives for ever and ever.\nAnd the one hundred and forty-four thousand, the undefiled virgins, praise the Lord, saying, “Holy, holy, holy. Amen. Alleluia.”\nAnd we also worship the Holy Trinity, praising Him, saying,\n“Holy is God the Father, the Pantocrator. Amen. Alleluia.\nHoly is His only-begotten Son, Jesus Christ our Lord. Amen. Alleluia.\nHoly is the Holy Spirit, the Paraclete. Amen. Alleluia.”\nHoly and full of glory is the holy Theotokos, Saint Mary, the Virgin. Amen. Alleluia.\nHoly and full of glory is this sacrifice, which has been slain for the life of the whole world. Amen. Alleluia.\nTherefore, our good Savior proclaimed, saying, “My Body is food indeed and My Blood is drink indeed.\nHe who eats My Body and drinks My Blood dwells in Me, and I in him.”\nWe ask You, O our Master, purify our souls, bodies, and spirits,\nso that with a pure heart, cleansed lips, an enlightened soul, an unashamed face, a faith unfeigned, a pure conscience, a perfect patience, and a firm hope,\nwe may dare with boldness, without fear, to pray to You, O God, the holy Father who is in the heavens, and say,",
+        "cop": "Ϩⲏⲡⲡⲉ ϥ̀ⲭⲏ ⲛⲉⲙⲁⲛ ϩⲓϫⲉⲛ ⲧⲁⲓⲧ̀ⲣⲁⲡⲉⲍⲁ ⲙ̀ⲫⲟⲟⲩ ⲛ̀ϫⲉ Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ Ⲡⲉⲛⲛⲟⲩϯ: ⲡⲓϩⲓⲏⲃ ⲛ̀ⲧⲉ Ⲫⲛⲟⲩϯ ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ.\nⲪⲏⲉⲧϩⲉⲙⲥⲓ ϩⲓϫⲉⲛ ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ ⲛ̀ⲧⲉ ⲡⲉϥⲱ̀ⲟⲩ.\nⲪⲏⲉ̀ⲧⲟⲩⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧⲟⲩ ⲛⲁϩⲣⲁϥ ⲛ̀ϫⲉ ⲛⲓⲧⲁⲅⲙⲁ ⲧⲏⲣⲟⲩ ⲛ̀ⲉⲡⲟⲩⲣⲁⲛⲓⲟⲛ: ⲫⲏⲉ̀ⲧⲟⲩϩⲱⲥ ⲉ̀ⲣⲟϥ ⲛ̀ϫⲉ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ ϧⲉⲛ ⲛⲓⲥ̀ⲙⲏ ⲛ̀ⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ: ⲟⲩⲟϩ ⲉⲩϩⲓⲧⲟⲩ ⲉⲩⲟⲩⲱϣⲧ ⲙ̀ⲙⲟϥ ⲛ̀ϫⲉ ⲛⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ.\nⲠⲓϥ̀ⲧⲟⲟⲩ ⲛ̀ⲍⲱⲟⲛ ⲛ̀ⲁ̀ⲥⲱⲙⲁⲧⲟⲥ ⲥⲉϫⲱ ⲙ̀ⲡⲓϩⲩⲙⲛⲟⲥ ⲛ̀ⲧⲉ ⲡⲓⲧ̀ⲣⲓⲥⲁ̀ⲅⲓⲟⲥ.\nⲞⲩⲟϩ ⲡⲓϫⲱⲧ ϥ̀ⲧⲟⲟⲩ ⲙ̀ⲡ̀ⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲥⲉϩⲉⲙⲥⲓ ϩⲓϫⲉⲛ ⲛⲟⲩⲑ̀ⲣⲟⲛⲟⲥ: ⲉ̀ⲣⲉ ϫⲱⲧ ϥ̀ⲧⲟⲟⲩ ⲛ̀ⲭ̀ⲗⲟⲙ ⲛ̀ⲛⲟⲩⲃ ϩⲓϫⲉⲛ ⲛⲟⲩⲁ̀ⲫⲏⲟⲩⲓ̀: ⲉ̀ⲣⲉ ϫⲱⲧ ϥ̀ⲧⲟⲟⲩ ⲙ̀ⲫⲩⲁ̀ⲗⲏ ⲛ̀ⲛⲟⲩⲃ ϧⲉⲛ ⲛⲟⲩϫⲓϫ ⲉⲩⲙⲉϩ ⲛ̀ⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ: ⲉ̀ⲧⲉ ⲛⲓⲡ̀ⲣⲟⲥⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲓⲁ̀ⲅⲓⲟⲥ: ⲟⲩⲟϩ ⲥⲉⲟⲩⲱϣⲧ ⲙ̀ⲡⲉⲙ̀ⲑⲟ ⲙ̀ⲫⲏⲉⲧⲟⲛϧ ϣⲁ ⲉ̀ⲛⲉϩ ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲛⲉϩ.\nⲞⲩⲟϩ ⲡⲓⲣ︦ⲙ︦ⲇ︦ (ⲡⲓϣⲉ ϩ̀ⲙⲉ ϥ̀ⲧⲟⲟⲩ ⲛ̀ϣⲟ) ⲛⲓⲡⲁⲣⲑⲉⲛⲟⲥ ⲛ̀ⲁⲧⲑⲱⲗⲉⲃ ⲥⲉϩⲱⲥ ⲉ̀Ⲡϭⲟⲓⲥ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ: ⲁ̀ⲙⲏⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.\nⲀⲛⲟⲛ ⲇⲉ ϩⲱⲛ ⲧⲉⲛⲟⲩⲱϣⲧ ⲛ̀Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲑⲟⲩⲁⲃ ⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲥ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ.\nϪⲉ ϥ̀ⲟⲩⲁⲃ ⲛ̀ϫⲉ Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: ⲁ̀ⲙⲏⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.\nϤ̀ⲟⲩⲁⲃ ⲛ̀ϫⲉ ⲡⲉϥⲙⲟⲛⲟⲅⲉⲛⲏⲥ: ⲛ̀Ϣⲏⲣⲓ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛϭⲟⲓⲥ: ⲁ̀ⲙⲏⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.\nϤⲟⲩⲁⲃ ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲁ̀ⲙⲏⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.\nⲤⲟⲩⲁⲃ ⲟⲩⲟϩ ⲥ̀ⲙⲉϩ ⲛ̀ⲱ̀ⲟⲩ ⲛ̀ϫⲉ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ ϯⲁ̀ⲅⲓⲁ Ⲙⲁⲣⲓⲁ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲁ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.\nⲤⲟⲩⲁⲃ ⲟⲩⲟϩ ⲥ̀ⲙⲉϩ ⲛ̀ⲱ̀ⲟⲩ ⲛ̀ϫⲉ ⲧⲁⲓⲑⲩⲥⲓⲁ: ⲑⲏⲉ̀ⲧⲁⲩϣⲁⲧⲥ ϧⲁ ⲡ̀ⲱⲛϧ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ: ⲁ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.\nⲈⲑⲃⲉ ⲫⲁⲓ ⲁ̀ ⲡⲉⲛⲥⲱⲧⲏⲣ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ ⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲡⲁⲥⲱⲙⲁ ⲟⲩϧ̀ⲣⲉ ⲙ̀ⲙⲏⲓ ⲧⲉ: ⲟⲩⲟϩ ⲡⲁⲥ̀ⲛⲟϥ ⲟⲩⲥⲱ ⲙ̀ⲙⲏⲓ ⲡⲉ.\nⲪⲏⲉⲑⲟⲩⲱⲙ ⲙ̀ⲡⲁⲥⲱⲙⲁ ⲟⲩⲟϩ ⲉⲧⲥⲱ ⲙ̀ⲡⲁⲥ̀ⲛⲟϥ ⲉϥⲉ̀ϣⲱⲡⲓ ⲛ̀ϧⲏⲧ: ⲟⲩⲟϩ ⲁ̀ⲛⲟⲕ ϩⲱ ⲉⲓⲉ̀ϣⲱⲡⲓ ⲛ̀ϧⲏⲧϥ.\nⲦⲉⲛϯϩⲟ ⲉ̀ⲣⲟⲕ ⲡⲉⲛⲛⲏⲃ ⲙⲁⲧⲟⲩⲃⲟ ⲛ̀ⲛⲉⲛⲯⲩⲭⲏ ⲛⲉⲙ ⲛⲉⲛⲥⲱⲙⲁ ⲛⲉⲙ ⲛⲉⲛⲡ̀ⲛⲉⲩⲙⲁ.\nϪⲉ ϩⲓⲛⲁ ϧⲉⲛ ⲟⲩϩⲏⲧ ⲉϥⲟⲩⲁⲃ: ⲛⲉⲙ ϩⲁⲛⲥ̀ⲫⲟⲧⲟⲩ ⲉⲩⲧⲟⲩⲃⲏⲟⲩⲧ: ⲛⲉⲙ ⲟⲩⲯⲩⲭⲏ ⲉ̀ⲁⲥϭⲓⲟⲩⲱⲓⲛⲓ: ⲛⲉⲙ ⲟⲩϩⲟ ⲛ̀ⲁⲧϭⲓϣⲓⲡⲓ: ⲛⲉⲙ ⲟⲩⲛⲁϩϯ ⲛ̀ⲁⲧⲙⲉⲧϣⲟⲃⲓ: ⲛⲉⲙ ⲟⲩⲥⲩⲛⲓⲇⲏⲥⲓⲥ ⲉⲥⲧⲟⲩⲃⲏⲟⲩⲧ: ⲛⲉⲙ ⲟⲩϩⲩⲡⲟⲙⲟⲛⲏ ⲉⲥϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲛⲉⲙ ⲟⲩϩⲉⲗⲡⲓⲥ ⲉⲥⲧⲁϫⲣⲏⲟⲩⲧ.\nⲚⲧⲉⲛⲉⲣⲧⲟⲗⲙⲁⲛ ϧⲉⲛ ⲟⲩⲡⲁⲣⲣⲏⲥⲓⲁ̀ ⲛ̀ⲁⲧⲉⲣϩⲟϯ ⲉ̀ⲧⲱⲃϩ ⲙ̀ⲙⲟⲕ: Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲟⲩⲟϩ ⲉ̀ϫⲟⲥ.",
+        "ar": "هوذا كائنٌ مَعَنا على هذه المائدةِ اليومَ عمانوئيلُ إلَهُنا، حَمَلُ اللهِ الذي يحملُ خطيةَ العالمَِ كلِّه.\nالجالسُ على كرسيِّ مجدِهِ.\nالذي تقفُ أمامَهُ جميعُ الطغماتِ السمائيةِ، الذي تُسَبِحُهُ الملائكةُ بأصواتِ البرَكةِ، ويَخُرُ ويسجُدُ لهُ رؤساءُ الملائكةِ.\nالأربعةُ الأحياءُ غيرُ المتجسدينَ يقولونَ تسبحةَ الثلاثَةِ التقديساتِ.\nوالأربعةُ والعشرونَ قسيساً جلوسٌ على كراسيهِم، وأربعةٌ وعشرون إكليلَ ذهبٍ على رؤوسِهِم، وأربعةٌ وعشرون جاماً من ذهبٍ في أيديهِم، مملوءةً بَخُوراً الذي هو صلواتُ القديسينَ، ويسجدونَ أمامَ الحيِّ إلى أبدِ الآبدينَ.\nوالمِِئةُ والأَربعةُ والأربعونَ ألفاً البتوليونَ غيرُ الدنسينَ يسبحونَ الربَّ قائلين: ”قدوسٌ. قدوسٌ. قدوسٌ. آمين. الليلويا.“\nونحنُ أيضاً نسجُدُ للثالوثِ القدوسِ، ونسبحُهُ قائلينَ:\n”قدوسٌ اللهُ الآبُ ضابطُ الكلِّ. آمين. الليلويا.\nقدوسٌ ابنُهُ الوحيدُُ يسوعُ المسيحُ ربُّنا. آمين. الليلويا.\nقدوسٌ الروحُ القدسُ الباراقليطُ. آمين. الليلويا.“\nمقدسةٌ ومملوءةٌ مجداً والدةُ الإلهِ الطاهرةُ القديسةُ مريمُ العذراءُ. آمين. الليلويا.\nمقدسةٌ ومملوءةٌ مجداً هذه الذبيحةُ التي ذُبِحَتْ عن حياةِ العالمَِ كلِّه. آمين. الليلويا.\nمن أجلِ هذا صَرَخَ مخلِّصُنا الصالِحُ قائلاً: ”إنَّ جسدي هو مأكلٌ حقٌ، ودمي هو مشربٌ حقٌ.\nمن يأكلْ جسدي ويشربْ دمي يكونُ فيَّ وأنا أيضاً أكونُ فيه.“\nنسألُكَ يا سيدَنا، طَهِّر نفوسَنا، وأجسادَنا، وأرواحَنا.\nلكي بقلبٍ طاهرٍ، وشفتينِ نقيتينِ، ونفسٍ مستنيرةٍ، ووجهٍ غيرِ مخزيٍّ، وإيمانٍ بلا رياءٍ، ونيةٍ نقيةٍ، وصبرٍ كاملٍ، ورجاءٍ ثابتٍ.\nنجسُرَ بدالةٍ بغيرِ خوفٍ، أن نطلبَ اليكَ يا اللهُ الآبُ القدوسُ الذي في السمواتِ، ونقولَ:",
+        "ph_en": "Hippe efki neman hijen tai-etrapeza emfoou enje Emmanouil Pennouti: pihiiv ente Efnouti fieto-li emefnovi empikosmos tirf.\nFiethemsi hijen pi-ethronos ente pef-ow-ou.\nFie-towo-hi e-ratou nahraf enje nitagma tirou enepouranion: fie-touhos e-rof enje niangelos khen ni-esmi ente pi-esmou: owoh evhitou evou-osht emmof enje niarkiangelos.\nPi-eftoou enzoon ena-somatos sego empihymnos ente pi-etrisa-gios.\nOwoh pigot eftoou emepresvyteros sehemsi hijen nou-ethronos: e-re got eftoou enklom ennouv hijen nowa-fiowi: e-re got eftoou emfya-li ennouv khen noujij evmeh enesthoinoufi: e-te ni-eprosevki ente nia-gios: owoh seou-osht empe-emtho emfietonkh sha e-neh ente pie-neh.\nOwoh pir︦m︦d︦ (pishe ehme eftoou ensho) niparthenos enattholev sehos e-Pshois evgo emmos: je a-gios a-gios a-gios: a-min: allilowia.\nAnon ze hon tenou-osht enTi-etrias ethowav enhos e-ros engo emmos.\nJe efowav enje Efnouti Fiot pipantokrator: a-min: allilowia.\nEfowav enje pefmonogenis: enShiri Iisous Pikhrestos Penchois: a-min: allilowia.\nFowav enje Pi-epnevma ethowav emparakliton: a-min: allilowia.\nSowav owoh esmeh en-ow-ou enje titheo-tokos ethowav tia-gia Maria tiparthenos: a-min allilowia.\nSowav owoh esmeh en-ow-ou enje taithysia: thie-tavshats kha eponkh empikosmos tirf: a-min allilowia.\nEthve fai a pensotir ena-gathos osh e-vol efgo emmos: je pasoma ou-ekhre emme te: owoh pa-esnof ouso emme pe.\nFiethou-om empasoma owoh etso empa-esnof efe-shopi enkhit: owoh a-nok ho ie-shopi enkhitf.\nTentiho e-rok penniv matouvo ennenepsishi nem nensoma nem nenepnevma.\nJe hina khen ouhit efowav: nem hanesfotou evtouviout: nem ouepsishi e-asshiou-oini: nem ouho enatshishipi: nem ounahti enatmetshovi: nem ousynidisis estouviout: nem ouhypomoni esjik e-vol: nem ouhelpis estajriout.\nNtenertolman khen ouparrisia enaterhoti e-tovh emmok: Efnouti Fiot ethowav etkhen nifiowi: owoh e-gos.",
+        "ph_ar": "هيببى إفكى نيمان هيجين تاياترابيزا إم اف وو إنجى يممانويل بين نوتي: بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إمبي كوسموس تيرف.\nفييتهيمسى هيجين بياثرونوس إنتى بيف إى وؤ.\nفي إى توو هى إى راتو ناهراف إنجى نيتاغما تيرو إنيبورانيون: في إى توهوس إى روف إنجى نيانجيلوس خين نياسمى إنتى بي اسمو: أووه يفهيتو يفووشت إمموف إنجى نياركيانجيلوس.\nبيافتوو إنزوون إن آ سوماتوس سيجو إمبي هيمنوس إنتى بياتريس آ غيوس.\nأووه بيجوت إفتوو إم اب ريسفيتيروس سيهيمسى هيجين نواثرونوس: إى رى جوت إفتوو إنكلوم إننوف هيجين نو آ فياوي: إى رى جوت إفتوو إم اف ي آ لى إننوف خين نوجيج يفميه إناسثوينوفى: إى تى نيابروسيفكى إنتى ني آ غيوس: أووه سيووشت إمبي امثو إم اف ييتونخ شا إى نيه إنتى بي إى نيه.\nأووه بير︦م︦د︦ (بيشى إهمى إفتوو إنشو) نيبارثينوس إناتثوليف سيهوس إى بشويس يفجو إمموس: جى آ غيوس آ غيوس آ غيوس: آ مين: الليلاويا.\nانون ذى هون تينووشت إنتياترياس يثواف ينهوس إى روس ينجو إمموس.\nجى إفواف إنجى إفنوتي فيوت بي بانتوكراتور: آ مين: الليلاويا.\nإفواف إنجى بيف مونوغينيس: إنشيرى ييسوس بي اخرستوس بين شويس: آ مين: الليلاويا.\nفواف إنجى بي ابنيفما يثواف إم اب اراكليتون: آ مين: الليلاويا.\nسواف أووه إسميه إن إى وؤ إنجى تيثيو توكوس يثواف تي آ غيا ماريا تيبارثينوس: آ مين الليلاويا.\nسواف أووه إسميه إن إى وؤ إنجى تايثيسيا: ثي إى تافشاتس خا إبونخ إمبي كوسموس تيرف: آ مين الليلاويا.\nيثفى فاى آ بين سوتير إن آ غاثوس وش إى فول إف جو إمموس: جى باسوما أواخرى إممى تى: أووه بااسنوف أوسو إممى بى.\nفييثووم إم اب اسوما أووه يتسو إم اب ااسنوف إف إى شوبى إنخيت: أووه آ نوك هو ي إى شوبى إنخيتف.\nتينتيهو إى روك بين نيف ماتوفو إننينبسيكى نيم نينسوما نيم نينابنيفما.\nجى هينا خين أوهيت إف واف: نيم هاناسفوتو يفتوفيوت: نيم أوبسيكى إى اسشيووينى: نيم أوهو إناتشيشيبى: نيم أوناهتي إناتميتشوفى: نيم أوسينيديسيس يستوفيوت: نيم أوهيبومونى يسجيك إى فول: نيم أوهيلبي س يستاجريوت.\nنتينيرتولمان خين أوبارريسي آ إناتيرهوتي إى توفه إمموك: إفنوتي فيوت يثواف يتخين نيفياوي: أووه إى جوس.",
+        "ph": "Hippe efki neman hijen tai-etrapeza emfoou enje Emmanouil Pennouti: pihiiv ente Efnouti fieto-li emefnovi empikosmos tirf.\nFiethemsi hijen pi-ethronos ente pef-ow-ou.\nFie-towo-hi e-ratou nahraf enje nitagma tirou enepouranion: fie-touhos e-rof enje niangelos khen ni-esmi ente pi-esmou: owoh evhitou evou-osht emmof enje niarkiangelos.\nPi-eftoou enzoon ena-somatos sego empihymnos ente pi-etrisa-gios.\nOwoh pigot eftoou emepresvyteros sehemsi hijen nou-ethronos: e-re got eftoou enklom ennouv hijen nowa-fiowi: e-re got eftoou emfya-li ennouv khen noujij evmeh enesthoinoufi: e-te ni-eprosevki ente nia-gios: owoh seou-osht empe-emtho emfietonkh sha e-neh ente pie-neh.\nOwoh pir︦m︦d︦ (pishe ehme eftoou ensho) niparthenos enattholev sehos e-Pshois evgo emmos: je a-gios a-gios a-gios: a-min: allilowia.\nAnon ze hon tenou-osht enTi-etrias ethowav enhos e-ros engo emmos.\nJe efowav enje Efnouti Fiot pipantokrator: a-min: allilowia.\nEfowav enje pefmonogenis: enShiri Iisous Pikhrestos Penchois: a-min: allilowia.\nFowav enje Pi-epnevma ethowav emparakliton: a-min: allilowia.\nSowav owoh esmeh en-ow-ou enje titheo-tokos ethowav tia-gia Maria tiparthenos: a-min allilowia.\nSowav owoh esmeh en-ow-ou enje taithysia: thie-tavshats kha eponkh empikosmos tirf: a-min allilowia.\nEthve fai a pensotir ena-gathos osh e-vol efgo emmos: je pasoma ou-ekhre emme te: owoh pa-esnof ouso emme pe.\nFiethou-om empasoma owoh etso empa-esnof efe-shopi enkhit: owoh a-nok ho ie-shopi enkhitf.\nTentiho e-rok penniv matouvo ennenepsishi nem nensoma nem nenepnevma.\nJe hina khen ouhit efowav: nem hanesfotou evtouviout: nem ouepsishi e-asshiou-oini: nem ouho enatshishipi: nem ounahti enatmetshovi: nem ousynidisis estouviout: nem ouhypomoni esjik e-vol: nem ouhelpis estajriout.\nNtenertolman khen ouparrisia enaterhoti e-tovh emmok: Efnouti Fiot ethowav etkhen nifiowi: owoh e-gos.\nهيببى إفكى نيمان هيجين تاياترابيزا إم اف وو إنجى يممانويل بين نوتي: بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إمبي كوسموس تيرف.\nفييتهيمسى هيجين بياثرونوس إنتى بيف إى وؤ.\nفي إى توو هى إى راتو ناهراف إنجى نيتاغما تيرو إنيبورانيون: في إى توهوس إى روف إنجى نيانجيلوس خين نياسمى إنتى بي اسمو: أووه يفهيتو يفووشت إمموف إنجى نياركيانجيلوس.\nبيافتوو إنزوون إن آ سوماتوس سيجو إمبي هيمنوس إنتى بياتريس آ غيوس.\nأووه بيجوت إفتوو إم اب ريسفيتيروس سيهيمسى هيجين نواثرونوس: إى رى جوت إفتوو إنكلوم إننوف هيجين نو آ فياوي: إى رى جوت إفتوو إم اف ي آ لى إننوف خين نوجيج يفميه إناسثوينوفى: إى تى نيابروسيفكى إنتى ني آ غيوس: أووه سيووشت إمبي امثو إم اف ييتونخ شا إى نيه إنتى بي إى نيه.\nأووه بير︦م︦د︦ (بيشى إهمى إفتوو إنشو) نيبارثينوس إناتثوليف سيهوس إى بشويس يفجو إمموس: جى آ غيوس آ غيوس آ غيوس: آ مين: الليلاويا.\nانون ذى هون تينووشت إنتياترياس يثواف ينهوس إى روس ينجو إمموس.\nجى إفواف إنجى إفنوتي فيوت بي بانتوكراتور: آ مين: الليلاويا.\nإفواف إنجى بيف مونوغينيس: إنشيرى ييسوس بي اخرستوس بين شويس: آ مين: الليلاويا.\nفواف إنجى بي ابنيفما يثواف إم اب اراكليتون: آ مين: الليلاويا.\nسواف أووه إسميه إن إى وؤ إنجى تيثيو توكوس يثواف تي آ غيا ماريا تيبارثينوس: آ مين الليلاويا.\nسواف أووه إسميه إن إى وؤ إنجى تايثيسيا: ثي إى تافشاتس خا إبونخ إمبي كوسموس تيرف: آ مين الليلاويا.\nيثفى فاى آ بين سوتير إن آ غاثوس وش إى فول إف جو إمموس: جى باسوما أواخرى إممى تى: أووه بااسنوف أوسو إممى بى.\nفييثووم إم اب اسوما أووه يتسو إم اب ااسنوف إف إى شوبى إنخيت: أووه آ نوك هو ي إى شوبى إنخيتف.\nتينتيهو إى روك بين نيف ماتوفو إننينبسيكى نيم نينسوما نيم نينابنيفما.\nجى هينا خين أوهيت إف واف: نيم هاناسفوتو يفتوفيوت: نيم أوبسيكى إى اسشيووينى: نيم أوهو إناتشيشيبى: نيم أوناهتي إناتميتشوفى: نيم أوسينيديسيس يستوفيوت: نيم أوهيبومونى يسجيك إى فول: نيم أوهيلبي س يستاجريوت.\nنتينيرتولمان خين أوبارريسي آ إناتيرهوتي إى توفه إمموك: إفنوتي فيوت يثواف يتخين نيفياوي: أووه إى جوس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "Behold, Immanuel our God, the Lamb of God who takes away the sin of the whole world, is with us today on this table;",
+            "cop": "Ϩⲏⲡⲡⲉ ϥ̀ⲭⲏ ⲛⲉⲙⲁⲛ ϩⲓϫⲉⲛ ⲧⲁⲓⲧ̀ⲣⲁⲡⲉⲍⲁ ⲙ̀ⲫⲟⲟⲩ ⲛ̀ϫⲉ Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ Ⲡⲉⲛⲛⲟⲩϯ: ⲡⲓϩⲓⲏⲃ ⲛ̀ⲧⲉ Ⲫⲛⲟⲩϯ ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ.",
+            "ar": "هوذا كائنٌ مَعَنا على هذه المائدةِ اليومَ عمانوئيلُ إلَهُنا، حَمَلُ اللهِ الذي يحملُ خطيةَ العالمَِ كلِّه.",
+            "ph_en": "Hippe efki neman hijen tai-etrapeza emfoou enje Emmanouil Pennouti: pihiiv ente Efnouti fieto-li emefnovi empikosmos tirf.",
+            "ph_ar": "هيببى إفكى نيمان هيجين تاياترابيزا إم اف وو إنجى يممانويل بين نوتي: بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إمبي كوسموس تيرف.",
+            "ph": "Hippe efki neman hijen tai-etrapeza emfoou enje Emmanouil Pennouti: pihiiv ente Efnouti fieto-li emefnovi empikosmos tirf.\nهيببى إفكى نيمان هيجين تاياترابيزا إم اف وو إنجى يممانويل بين نوتي: بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إمبي كوسموس تيرف."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "who is seated on the throne of His glory,",
+            "cop": "Ⲫⲏⲉⲧϩⲉⲙⲥⲓ ϩⲓϫⲉⲛ ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ ⲛ̀ⲧⲉ ⲡⲉϥⲱ̀ⲟⲩ.",
+            "ar": "الجالسُ على كرسيِّ مجدِهِ.",
+            "ph_en": "Fiethemsi hijen pi-ethronos ente pef-ow-ou.",
+            "ph_ar": "فييتهيمسى هيجين بياثرونوس إنتى بيف إى وؤ.",
+            "ph": "Fiethemsi hijen pi-ethronos ente pef-ow-ou.\nفييتهيمسى هيجين بياثرونوس إنتى بيف إى وؤ."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "and before whom stand all the heavenly orders; whom the angels praise with voices of blessing and before whom the archangels fall down and worship.",
+            "cop": "Ⲫⲏⲉ̀ⲧⲟⲩⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧⲟⲩ ⲛⲁϩⲣⲁϥ ⲛ̀ϫⲉ ⲛⲓⲧⲁⲅⲙⲁ ⲧⲏⲣⲟⲩ ⲛ̀ⲉⲡⲟⲩⲣⲁⲛⲓⲟⲛ: ⲫⲏⲉ̀ⲧⲟⲩϩⲱⲥ ⲉ̀ⲣⲟϥ ⲛ̀ϫⲉ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ ϧⲉⲛ ⲛⲓⲥ̀ⲙⲏ ⲛ̀ⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ: ⲟⲩⲟϩ ⲉⲩϩⲓⲧⲟⲩ ⲉⲩⲟⲩⲱϣⲧ ⲙ̀ⲙⲟϥ ⲛ̀ϫⲉ ⲛⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ.",
+            "ar": "الذي تقفُ أمامَهُ جميعُ الطغماتِ السمائيةِ، الذي تُسَبِحُهُ الملائكةُ بأصواتِ البرَكةِ، ويَخُرُ ويسجُدُ لهُ رؤساءُ الملائكةِ.",
+            "ph_en": "Fie-towo-hi e-ratou nahraf enje nitagma tirou enepouranion: fie-touhos e-rof enje niangelos khen ni-esmi ente pi-esmou: owoh evhitou evou-osht emmof enje niarkiangelos.",
+            "ph_ar": "في إى توو هى إى راتو ناهراف إنجى نيتاغما تيرو إنيبورانيون: في إى توهوس إى روف إنجى نيانجيلوس خين نياسمى إنتى بي اسمو: أووه يفهيتو يفووشت إمموف إنجى نياركيانجيلوس.",
+            "ph": "Fie-towo-hi e-ratou nahraf enje nitagma tirou enepouranion: fie-touhos e-rof enje niangelos khen ni-esmi ente pi-esmou: owoh evhitou evou-osht emmof enje niarkiangelos.\nفي إى توو هى إى راتو ناهراف إنجى نيتاغما تيرو إنيبورانيون: في إى توهوس إى روف إنجى نيانجيلوس خين نياسمى إنتى بي اسمو: أووه يفهيتو يفووشت إمموف إنجى نياركيانجيلوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "The four incorporeal living creatures sing the hymn of the Trisagion.",
+            "cop": "Ⲡⲓϥ̀ⲧⲟⲟⲩ ⲛ̀ⲍⲱⲟⲛ ⲛ̀ⲁ̀ⲥⲱⲙⲁⲧⲟⲥ ⲥⲉϫⲱ ⲙ̀ⲡⲓϩⲩⲙⲛⲟⲥ ⲛ̀ⲧⲉ ⲡⲓⲧ̀ⲣⲓⲥⲁ̀ⲅⲓⲟⲥ.",
+            "ar": "الأربعةُ الأحياءُ غيرُ المتجسدينَ يقولونَ تسبحةَ الثلاثَةِ التقديساتِ.",
+            "ph_en": "Pi-eftoou enzoon ena-somatos sego empihymnos ente pi-etrisa-gios.",
+            "ph_ar": "بيافتوو إنزوون إن آ سوماتوس سيجو إمبي هيمنوس إنتى بياتريس آ غيوس.",
+            "ph": "Pi-eftoou enzoon ena-somatos sego empihymnos ente pi-etrisa-gios.\nبيافتوو إنزوون إن آ سوماتوس سيجو إمبي هيمنوس إنتى بياتريس آ غيوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "And the twenty-four presbyters are seated on their thrones, with twenty-four golden crowns upon their heads and in their hands twenty-four golden bowls full of incense, which are the prayers of the saints. They fall down before Him who lives for ever and ever.",
+            "cop": "Ⲟⲩⲟϩ ⲡⲓϫⲱⲧ ϥ̀ⲧⲟⲟⲩ ⲙ̀ⲡ̀ⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ ⲥⲉϩⲉⲙⲥⲓ ϩⲓϫⲉⲛ ⲛⲟⲩⲑ̀ⲣⲟⲛⲟⲥ: ⲉ̀ⲣⲉ ϫⲱⲧ ϥ̀ⲧⲟⲟⲩ ⲛ̀ⲭ̀ⲗⲟⲙ ⲛ̀ⲛⲟⲩⲃ ϩⲓϫⲉⲛ ⲛⲟⲩⲁ̀ⲫⲏⲟⲩⲓ̀: ⲉ̀ⲣⲉ ϫⲱⲧ ϥ̀ⲧⲟⲟⲩ ⲙ̀ⲫⲩⲁ̀ⲗⲏ ⲛ̀ⲛⲟⲩⲃ ϧⲉⲛ ⲛⲟⲩϫⲓϫ ⲉⲩⲙⲉϩ ⲛ̀ⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ: ⲉ̀ⲧⲉ ⲛⲓⲡ̀ⲣⲟⲥⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲛⲓⲁ̀ⲅⲓⲟⲥ: ⲟⲩⲟϩ ⲥⲉⲟⲩⲱϣⲧ ⲙ̀ⲡⲉⲙ̀ⲑⲟ ⲙ̀ⲫⲏⲉⲧⲟⲛϧ ϣⲁ ⲉ̀ⲛⲉϩ ⲛ̀ⲧⲉ ⲡⲓⲉ̀ⲛⲉϩ.",
+            "ar": "والأربعةُ والعشرونَ قسيساً جلوسٌ على كراسيهِم، وأربعةٌ وعشرون إكليلَ ذهبٍ على رؤوسِهِم، وأربعةٌ وعشرون جاماً من ذهبٍ في أيديهِم، مملوءةً بَخُوراً الذي هو صلواتُ القديسينَ، ويسجدونَ أمامَ الحيِّ إلى أبدِ الآبدينَ.",
+            "ph_en": "Owoh pigot eftoou emepresvyteros sehemsi hijen nou-ethronos: e-re got eftoou enklom ennouv hijen nowa-fiowi: e-re got eftoou emfya-li ennouv khen noujij evmeh enesthoinoufi: e-te ni-eprosevki ente nia-gios: owoh seou-osht empe-emtho emfietonkh sha e-neh ente pie-neh.",
+            "ph_ar": "أووه بيجوت إفتوو إم اب ريسفيتيروس سيهيمسى هيجين نواثرونوس: إى رى جوت إفتوو إنكلوم إننوف هيجين نو آ فياوي: إى رى جوت إفتوو إم اف ي آ لى إننوف خين نوجيج يفميه إناسثوينوفى: إى تى نيابروسيفكى إنتى ني آ غيوس: أووه سيووشت إمبي امثو إم اف ييتونخ شا إى نيه إنتى بي إى نيه.",
+            "ph": "Owoh pigot eftoou emepresvyteros sehemsi hijen nou-ethronos: e-re got eftoou enklom ennouv hijen nowa-fiowi: e-re got eftoou emfya-li ennouv khen noujij evmeh enesthoinoufi: e-te ni-eprosevki ente nia-gios: owoh seou-osht empe-emtho emfietonkh sha e-neh ente pie-neh.\nأووه بيجوت إفتوو إم اب ريسفيتيروس سيهيمسى هيجين نواثرونوس: إى رى جوت إفتوو إنكلوم إننوف هيجين نو آ فياوي: إى رى جوت إفتوو إم اف ي آ لى إننوف خين نوجيج يفميه إناسثوينوفى: إى تى نيابروسيفكى إنتى ني آ غيوس: أووه سيووشت إمبي امثو إم اف ييتونخ شا إى نيه إنتى بي إى نيه."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "And the one hundred and forty-four thousand, the undefiled virgins, praise the Lord, saying, “Holy, holy, holy. Amen. Alleluia.”",
+            "cop": "Ⲟⲩⲟϩ ⲡⲓⲣ︦ⲙ︦ⲇ︦ (ⲡⲓϣⲉ ϩ̀ⲙⲉ ϥ̀ⲧⲟⲟⲩ ⲛ̀ϣⲟ) ⲛⲓⲡⲁⲣⲑⲉⲛⲟⲥ ⲛ̀ⲁⲧⲑⲱⲗⲉⲃ ⲥⲉϩⲱⲥ ⲉ̀Ⲡϭⲟⲓⲥ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ: ⲁ̀ⲙⲏⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar": "والمِِئةُ والأَربعةُ والأربعونَ ألفاً البتوليونَ غيرُ الدنسينَ يسبحونَ الربَّ قائلين: ”قدوسٌ. قدوسٌ. قدوسٌ. آمين. الليلويا.“",
+            "ph_en": "Owoh pir︦m︦d︦ (pishe ehme eftoou ensho) niparthenos enattholev sehos e-Pshois evgo emmos: je a-gios a-gios a-gios: a-min: allilowia.",
+            "ph_ar": "أووه بير︦م︦د︦ (بيشى إهمى إفتوو إنشو) نيبارثينوس إناتثوليف سيهوس إى بشويس يفجو إمموس: جى آ غيوس آ غيوس آ غيوس: آ مين: الليلاويا.",
+            "ph": "Owoh pir︦m︦d︦ (pishe ehme eftoou ensho) niparthenos enattholev sehos e-Pshois evgo emmos: je a-gios a-gios a-gios: a-min: allilowia.\nأووه بير︦م︦د︦ (بيشى إهمى إفتوو إنشو) نيبارثينوس إناتثوليف سيهوس إى بشويس يفجو إمموس: جى آ غيوس آ غيوس آ غيوس: آ مين: الليلاويا."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "And we also worship the Holy Trinity, praising Him, saying,",
+            "cop": "Ⲁⲛⲟⲛ ⲇⲉ ϩⲱⲛ ⲧⲉⲛⲟⲩⲱϣⲧ ⲛ̀Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲑⲟⲩⲁⲃ ⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲥ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ.",
+            "ar": "ونحنُ أيضاً نسجُدُ للثالوثِ القدوسِ، ونسبحُهُ قائلينَ:",
+            "ph_en": "Anon ze hon tenou-osht enTi-etrias ethowav enhos e-ros engo emmos.",
+            "ph_ar": "انون ذى هون تينووشت إنتياترياس يثواف ينهوس إى روس ينجو إمموس.",
+            "ph": "Anon ze hon tenou-osht enTi-etrias ethowav enhos e-ros engo emmos.\nانون ذى هون تينووشت إنتياترياس يثواف ينهوس إى روس ينجو إمموس."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "“Holy is God the Father, the Pantocrator. Amen. Alleluia.",
+            "cop": "Ϫⲉ ϥ̀ⲟⲩⲁⲃ ⲛ̀ϫⲉ Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: ⲁ̀ⲙⲏⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar": "”قدوسٌ اللهُ الآبُ ضابطُ الكلِّ. آمين. الليلويا.",
+            "ph_en": "Je efowav enje Efnouti Fiot pipantokrator: a-min: allilowia.",
+            "ph_ar": "جى إفواف إنجى إفنوتي فيوت بي بانتوكراتور: آ مين: الليلاويا.",
+            "ph": "Je efowav enje Efnouti Fiot pipantokrator: a-min: allilowia.\nجى إفواف إنجى إفنوتي فيوت بي بانتوكراتور: آ مين: الليلاويا."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "Holy is His only-begotten Son, Jesus Christ our Lord. Amen. Alleluia.",
+            "cop": "Ϥ̀ⲟⲩⲁⲃ ⲛ̀ϫⲉ ⲡⲉϥⲙⲟⲛⲟⲅⲉⲛⲏⲥ: ⲛ̀Ϣⲏⲣⲓ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛϭⲟⲓⲥ: ⲁ̀ⲙⲏⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar": "قدوسٌ ابنُهُ الوحيدُُ يسوعُ المسيحُ ربُّنا. آمين. الليلويا.",
+            "ph_en": "Efowav enje pefmonogenis: enShiri Iisous Pikhrestos Penchois: a-min: allilowia.",
+            "ph_ar": "إفواف إنجى بيف مونوغينيس: إنشيرى ييسوس بي اخرستوس بين شويس: آ مين: الليلاويا.",
+            "ph": "Efowav enje pefmonogenis: enShiri Iisous Pikhrestos Penchois: a-min: allilowia.\nإفواف إنجى بيف مونوغينيس: إنشيرى ييسوس بي اخرستوس بين شويس: آ مين: الليلاويا."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "Holy is the Holy Spirit, the Paraclete. Amen. Alleluia.”",
+            "cop": "Ϥⲟⲩⲁⲃ ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲁ̀ⲙⲏⲛ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar": "قدوسٌ الروحُ القدسُ الباراقليطُ. آمين. الليلويا.“",
+            "ph_en": "Fowav enje Pi-epnevma ethowav emparakliton: a-min: allilowia.",
+            "ph_ar": "فواف إنجى بي ابنيفما يثواف إم اب اراكليتون: آ مين: الليلاويا.",
+            "ph": "Fowav enje Pi-epnevma ethowav emparakliton: a-min: allilowia.\nفواف إنجى بي ابنيفما يثواف إم اب اراكليتون: آ مين: الليلاويا."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "Holy and full of glory is the holy Theotokos, Saint Mary, the Virgin. Amen. Alleluia.",
+            "cop": "Ⲥⲟⲩⲁⲃ ⲟⲩⲟϩ ⲥ̀ⲙⲉϩ ⲛ̀ⲱ̀ⲟⲩ ⲛ̀ϫⲉ ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ ϯⲁ̀ⲅⲓⲁ Ⲙⲁⲣⲓⲁ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲁ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar": "مقدسةٌ ومملوءةٌ مجداً والدةُ الإلهِ الطاهرةُ القديسةُ مريمُ العذراءُ. آمين. الليلويا.",
+            "ph_en": "Sowav owoh esmeh en-ow-ou enje titheo-tokos ethowav tia-gia Maria tiparthenos: a-min allilowia.",
+            "ph_ar": "سواف أووه إسميه إن إى وؤ إنجى تيثيو توكوس يثواف تي آ غيا ماريا تيبارثينوس: آ مين الليلاويا.",
+            "ph": "Sowav owoh esmeh en-ow-ou enje titheo-tokos ethowav tia-gia Maria tiparthenos: a-min allilowia.\nسواف أووه إسميه إن إى وؤ إنجى تيثيو توكوس يثواف تي آ غيا ماريا تيبارثينوس: آ مين الليلاويا."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "Holy and full of glory is this sacrifice, which has been slain for the life of the whole world. Amen. Alleluia.",
+            "cop": "Ⲥⲟⲩⲁⲃ ⲟⲩⲟϩ ⲥ̀ⲙⲉϩ ⲛ̀ⲱ̀ⲟⲩ ⲛ̀ϫⲉ ⲧⲁⲓⲑⲩⲥⲓⲁ: ⲑⲏⲉ̀ⲧⲁⲩϣⲁⲧⲥ ϧⲁ ⲡ̀ⲱⲛϧ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ: ⲁ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.",
+            "ar": "مقدسةٌ ومملوءةٌ مجداً هذه الذبيحةُ التي ذُبِحَتْ عن حياةِ العالمَِ كلِّه. آمين. الليلويا.",
+            "ph_en": "Sowav owoh esmeh en-ow-ou enje taithysia: thie-tavshats kha eponkh empikosmos tirf: a-min allilowia.",
+            "ph_ar": "سواف أووه إسميه إن إى وؤ إنجى تايثيسيا: ثي إى تافشاتس خا إبونخ إمبي كوسموس تيرف: آ مين الليلاويا.",
+            "ph": "Sowav owoh esmeh en-ow-ou enje taithysia: thie-tavshats kha eponkh empikosmos tirf: a-min allilowia.\nسواف أووه إسميه إن إى وؤ إنجى تايثيسيا: ثي إى تافشاتس خا إبونخ إمبي كوسموس تيرف: آ مين الليلاويا."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "Therefore, our good Savior proclaimed, saying, “My Body is food indeed and My Blood is drink indeed.",
+            "cop": "Ⲉⲑⲃⲉ ⲫⲁⲓ ⲁ̀ ⲡⲉⲛⲥⲱⲧⲏⲣ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ ⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲡⲁⲥⲱⲙⲁ ⲟⲩϧ̀ⲣⲉ ⲙ̀ⲙⲏⲓ ⲧⲉ: ⲟⲩⲟϩ ⲡⲁⲥ̀ⲛⲟϥ ⲟⲩⲥⲱ ⲙ̀ⲙⲏⲓ ⲡⲉ.",
+            "ar": "من أجلِ هذا صَرَخَ مخلِّصُنا الصالِحُ قائلاً: ”إنَّ جسدي هو مأكلٌ حقٌ، ودمي هو مشربٌ حقٌ.",
+            "ph_en": "Ethve fai a pensotir ena-gathos osh e-vol efgo emmos: je pasoma ou-ekhre emme te: owoh pa-esnof ouso emme pe.",
+            "ph_ar": "يثفى فاى آ بين سوتير إن آ غاثوس وش إى فول إف جو إمموس: جى باسوما أواخرى إممى تى: أووه بااسنوف أوسو إممى بى.",
+            "ph": "Ethve fai a pensotir ena-gathos osh e-vol efgo emmos: je pasoma ou-ekhre emme te: owoh pa-esnof ouso emme pe.\nيثفى فاى آ بين سوتير إن آ غاثوس وش إى فول إف جو إمموس: جى باسوما أواخرى إممى تى: أووه بااسنوف أوسو إممى بى."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "He who eats My Body and drinks My Blood dwells in Me, and I in him.”",
+            "cop": "Ⲫⲏⲉⲑⲟⲩⲱⲙ ⲙ̀ⲡⲁⲥⲱⲙⲁ ⲟⲩⲟϩ ⲉⲧⲥⲱ ⲙ̀ⲡⲁⲥ̀ⲛⲟϥ ⲉϥⲉ̀ϣⲱⲡⲓ ⲛ̀ϧⲏⲧ: ⲟⲩⲟϩ ⲁ̀ⲛⲟⲕ ϩⲱ ⲉⲓⲉ̀ϣⲱⲡⲓ ⲛ̀ϧⲏⲧϥ.",
+            "ar": "من يأكلْ جسدي ويشربْ دمي يكونُ فيَّ وأنا أيضاً أكونُ فيه.“",
+            "ph_en": "Fiethou-om empasoma owoh etso empa-esnof efe-shopi enkhit: owoh a-nok ho ie-shopi enkhitf.",
+            "ph_ar": "فييثووم إم اب اسوما أووه يتسو إم اب ااسنوف إف إى شوبى إنخيت: أووه آ نوك هو ي إى شوبى إنخيتف.",
+            "ph": "Fiethou-om empasoma owoh etso empa-esnof efe-shopi enkhit: owoh a-nok ho ie-shopi enkhitf.\nفييثووم إم اب اسوما أووه يتسو إم اب ااسنوف إف إى شوبى إنخيت: أووه آ نوك هو ي إى شوبى إنخيتف."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "We ask You, O our Master, purify our souls, bodies, and spirits,",
+            "cop": "Ⲧⲉⲛϯϩⲟ ⲉ̀ⲣⲟⲕ ⲡⲉⲛⲛⲏⲃ ⲙⲁⲧⲟⲩⲃⲟ ⲛ̀ⲛⲉⲛⲯⲩⲭⲏ ⲛⲉⲙ ⲛⲉⲛⲥⲱⲙⲁ ⲛⲉⲙ ⲛⲉⲛⲡ̀ⲛⲉⲩⲙⲁ.",
+            "ar": "نسألُكَ يا سيدَنا، طَهِّر نفوسَنا، وأجسادَنا، وأرواحَنا.",
+            "ph_en": "Tentiho e-rok penniv matouvo ennenepsishi nem nensoma nem nenepnevma.",
+            "ph_ar": "تينتيهو إى روك بين نيف ماتوفو إننينبسيكى نيم نينسوما نيم نينابنيفما.",
+            "ph": "Tentiho e-rok penniv matouvo ennenepsishi nem nensoma nem nenepnevma.\nتينتيهو إى روك بين نيف ماتوفو إننينبسيكى نيم نينسوما نيم نينابنيفما."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "so that with a pure heart, cleansed lips, an enlightened soul, an unashamed face, a faith unfeigned, a pure conscience, a perfect patience, and a firm hope,",
+            "cop": "Ϫⲉ ϩⲓⲛⲁ ϧⲉⲛ ⲟⲩϩⲏⲧ ⲉϥⲟⲩⲁⲃ: ⲛⲉⲙ ϩⲁⲛⲥ̀ⲫⲟⲧⲟⲩ ⲉⲩⲧⲟⲩⲃⲏⲟⲩⲧ: ⲛⲉⲙ ⲟⲩⲯⲩⲭⲏ ⲉ̀ⲁⲥϭⲓⲟⲩⲱⲓⲛⲓ: ⲛⲉⲙ ⲟⲩϩⲟ ⲛ̀ⲁⲧϭⲓϣⲓⲡⲓ: ⲛⲉⲙ ⲟⲩⲛⲁϩϯ ⲛ̀ⲁⲧⲙⲉⲧϣⲟⲃⲓ: ⲛⲉⲙ ⲟⲩⲥⲩⲛⲓⲇⲏⲥⲓⲥ ⲉⲥⲧⲟⲩⲃⲏⲟⲩⲧ: ⲛⲉⲙ ⲟⲩϩⲩⲡⲟⲙⲟⲛⲏ ⲉⲥϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲛⲉⲙ ⲟⲩϩⲉⲗⲡⲓⲥ ⲉⲥⲧⲁϫⲣⲏⲟⲩⲧ.",
+            "ar": "لكي بقلبٍ طاهرٍ، وشفتينِ نقيتينِ، ونفسٍ مستنيرةٍ، ووجهٍ غيرِ مخزيٍّ، وإيمانٍ بلا رياءٍ، ونيةٍ نقيةٍ، وصبرٍ كاملٍ، ورجاءٍ ثابتٍ.",
+            "ph_en": "Je hina khen ouhit efowav: nem hanesfotou evtouviout: nem ouepsishi e-asshiou-oini: nem ouho enatshishipi: nem ounahti enatmetshovi: nem ousynidisis estouviout: nem ouhypomoni esjik e-vol: nem ouhelpis estajriout.",
+            "ph_ar": "جى هينا خين أوهيت إف واف: نيم هاناسفوتو يفتوفيوت: نيم أوبسيكى إى اسشيووينى: نيم أوهو إناتشيشيبى: نيم أوناهتي إناتميتشوفى: نيم أوسينيديسيس يستوفيوت: نيم أوهيبومونى يسجيك إى فول: نيم أوهيلبي س يستاجريوت.",
+            "ph": "Je hina khen ouhit efowav: nem hanesfotou evtouviout: nem ouepsishi e-asshiou-oini: nem ouho enatshishipi: nem ounahti enatmetshovi: nem ousynidisis estouviout: nem ouhypomoni esjik e-vol: nem ouhelpis estajriout.\nجى هينا خين أوهيت إف واف: نيم هاناسفوتو يفتوفيوت: نيم أوبسيكى إى اسشيووينى: نيم أوهو إناتشيشيبى: نيم أوناهتي إناتميتشوفى: نيم أوسينيديسيس يستوفيوت: نيم أوهيبومونى يسجيك إى فول: نيم أوهيلبي س يستاجريوت."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feasts of the Virgin",
+            "ar": "قسمة أعياد العذراء"
+          },
+          "text": {
+            "en": "we may dare with boldness, without fear, to pray to You, O God, the holy Father who is in the heavens, and say,",
+            "cop": "Ⲛⲧⲉⲛⲉⲣⲧⲟⲗⲙⲁⲛ ϧⲉⲛ ⲟⲩⲡⲁⲣⲣⲏⲥⲓⲁ̀ ⲛ̀ⲁⲧⲉⲣϩⲟϯ ⲉ̀ⲧⲱⲃϩ ⲙ̀ⲙⲟⲕ: Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲟⲩⲟϩ ⲉ̀ϫⲟⲥ.",
+            "ar": "نجسُرَ بدالةٍ بغيرِ خوفٍ، أن نطلبَ اليكَ يا اللهُ الآبُ القدوسُ الذي في السمواتِ، ونقولَ:",
+            "ph_en": "Ntenertolman khen ouparrisia enaterhoti e-tovh emmok: Efnouti Fiot ethowav etkhen nifiowi: owoh e-gos.",
+            "ph_ar": "نتينيرتولمان خين أوبارريسي آ إناتيرهوتي إى توفه إمموك: إفنوتي فيوت يثواف يتخين نيفياوي: أووه إى جوس.",
+            "ph": "Ntenertolman khen ouparrisia enaterhoti e-tovh emmok: Efnouti Fiot ethowav etkhen nifiowi: owoh e-gos.\nنتينيرتولمان خين أوبارريسي آ إناتيرهوتي إى توفه إمموك: إفنوتي فيوت يثواف يتخين نيفياوي: أووه إى جوس."
+          }
+        }
+      ]
+    }
+  ]
+}

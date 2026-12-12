@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "id": "apostles",
+  "sequence": [
+    {
+      "id": "offering-of-the-lamb",
+      "name": "Offering of the Lamb",
+      "path": "/liturgy/data/common/offering-thanksgiving/offering-of-the-lamb.json",
+      "section": "offering-thanksgiving"
+    },
+    {
+      "id": "all-el-korban",
+      "name": "All El-Korban (Glory and Honor)",
+      "path": "/liturgy/data/common/offering-thanksgiving/all-el-korban.json",
+      "section": "offering-thanksgiving"
+    },
+    {
+      "id": "alleluia-blessing-of-the-lamb",
+      "name": "Alleluia & Blessing of the Lamb",
+      "path": "/liturgy/data/common/offering-thanksgiving/alleluia-blessing-of-the-lamb.json",
+      "section": "offering-thanksgiving"
+    },
+    {
+      "id": "doxology-psalm-117",
+      "name": "Doxology & Psalm 117",
+      "path": "/liturgy/data/common/offering-thanksgiving/doxology-psalm-117.json",
+      "section": "offering-thanksgiving"
+    },
+    {
+      "id": "prayer-of-thanksgiving",
+      "name": "Prayer of Thanksgiving",
+      "path": "/liturgy/data/common/offering-thanksgiving/prayer-of-thanksgiving.json",
+      "section": "offering-thanksgiving"
+    },
+    {
+      "id": "absolution-of-the-servants",
+      "name": "The Absolution of the Servants",
+      "path": "/liturgy/data/common/absolution-taishori/absolution-of-the-servants.json",
+      "section": "absolution-taishori"
+    },
+    {
+      "id": "sothis-amin",
+      "name": "Sothis Amin (Saved. Amen.)",
+      "path": "/liturgy/data/common/absolution-taishori/sothis-amin.json",
+      "section": "absolution-taishori"
+    },
+    {
+      "id": "tai-shori",
+      "name": "Tai Shori — The Censer of Gold",
+      "path": "/liturgy/data/common/absolution-taishori/tai-shori.json",
+      "section": "absolution-taishori"
+    },
+    {
+      "id": "hiteni-virgin-mary",
+      "name": "Hiteni — Virgin Mary, Mother of God",
+      "path": "/liturgy/data/common/hiteni-behmot/hiteni-virgin-mary.json",
+      "section": "hiteni-behmot"
+    },
+    {
+      "id": "hiteni-archangel-michael",
+      "name": "Hiteni — Archangel Michael",
+      "path": "/liturgy/data/common/hiteni-behmot/hiteni-archangel-michael.json",
+      "section": "hiteni-behmot"
+    },
+    {
+      "id": "hiteni-heavenly-orders",
+      "name": "Hiteni — Seven Archangels & Heavenly Orders",
+      "path": "/liturgy/data/common/hiteni-behmot/hiteni-heavenly-orders.json",
+      "section": "hiteni-behmot"
+    },
+    {
+      "id": "hiteni-apostles-saint-mark",
+      "name": "Hiteni — The Apostles & Saint Mark",
+      "path": "/liturgy/data/common/hiteni-behmot/hiteni-apostles-saint-mark.json",
+      "section": "hiteni-behmot"
+    },
+    {
+      "id": "hiteni-saint-stephen-martyrs",
+      "name": "Hiteni — Saint Stephen & The Martyrs",
+      "path": "/liturgy/data/common/hiteni-behmot/hiteni-saint-stephen-martyrs.json",
+      "section": "hiteni-behmot"
+    },
+    {
+      "id": "hiteni-patriarchs-martyrs",
+      "name": "Hiteni — Patriarchs, Martyrs of Egypt, St. Anthony & St. Verena",
+      "path": "/liturgy/data/common/hiteni-behmot/hiteni-patriarchs-martyrs.json",
+      "section": "hiteni-behmot"
+    },
+    {
+      "id": "hiteni-saints-pope-conclusion",
+      "name": "Hiteni — Saints of the Day, Pope Tawadros & Conclusion",
+      "path": "/liturgy/data/common/hiteni-behmot/hiteni-saints-pope-conclusion.json",
+      "section": "hiteni-behmot"
+    },
+    {
+      "id": "behmot-ghar",
+      "name": "Behmot Ghar (The Grace of our Lord)",
+      "path": "/liturgy/data/common/hiteni-behmot/behmot-ghar.json",
+      "section": "hiteni-behmot"
+    },
+    {
+      "id": "praxis-response",
+      "name": "Praxis Response — Annual & Apostles",
+      "path": "/liturgy/data/common/readings-gospel/praxis-response.json",
+      "section": "readings-gospel"
+    },
+    {
+      "id": "trisagion",
+      "name": "The Trisagion (Agioc o Qeoc)",
+      "path": "/liturgy/data/common/readings-gospel/trisagion.json",
+      "section": "readings-gospel"
+    },
+    {
+      "id": "prayer-for-the-gospel",
+      "name": "The Prayer for the Gospel to the Son",
+      "path": "/liturgy/data/common/readings-gospel/prayer-for-the-gospel.json",
+      "section": "readings-gospel"
+    },
+    {
+      "id": "gospel-psalm-response",
+      "name": "Gospel Psalm Response (Annual)",
+      "path": "/liturgy/data/common/readings-gospel/gospel-psalm-response.json",
+      "section": "readings-gospel"
+    },
+    {
+      "id": "apostles-feast-hymn",
+      "name": "Apostles' Feast Hymn — Kyrios Iesous",
+      "path": "/liturgy/data/occasions/apostles/apostles-feast-hymn.json",
+      "section": "readings-gospel"
+    },
+    {
+      "id": "introduction-to-the-creed",
+      "name": "Introduction to the Creed",
+      "path": "/liturgy/data/common/creed-reconciliation/introduction-to-the-creed.json",
+      "section": "creed-reconciliation"
+    },
+    {
+      "id": "the-orthodox-creed",
+      "name": "The Orthodox Creed",
+      "path": "/liturgy/data/common/creed-reconciliation/the-orthodox-creed.json",
+      "section": "creed-reconciliation"
+    },
+    {
+      "id": "prayer-of-reconciliation",
+      "name": "The Prayer of Reconciliation",
+      "path": "/liturgy/data/common/creed-reconciliation/prayer-of-reconciliation.json",
+      "section": "creed-reconciliation"
+    },
+    {
+      "id": "aspasmos-adam",
+      "name": "Aspasmos Adam — Rejoice, O Mary",
+      "path": "/liturgy/data/common/creed-reconciliation/aspasmos-adam.json",
+      "section": "creed-reconciliation"
+    },
+    {
+      "id": "greet-one-another",
+      "name": "Greet One Another & Hymn of Intercessions",
+      "path": "/liturgy/data/common/creed-reconciliation/greet-one-another.json",
+      "section": "creed-reconciliation"
+    },
+    {
+      "id": "anaphora-dialogue",
+      "name": "The Anaphora Dialogue",
+      "path": "/liturgy/data/common/anaphora/anaphora-dialogue.json",
+      "section": "anaphora"
+    },
+    {
+      "id": "meet-and-right-sanctus",
+      "name": "Meet and Right & The Sanctus",
+      "path": "/liturgy/data/common/anaphora/meet-and-right-sanctus.json",
+      "section": "anaphora"
+    },
+    {
+      "id": "salvation-history-incarnation",
+      "name": "Salvation History & Incarnation",
+      "path": "/liturgy/data/common/anaphora/salvation-history-incarnation.json",
+      "section": "anaphora"
+    },
+    {
+      "id": "institution-narrative",
+      "name": "The Institution Narrative (Bread & Cup)",
+      "path": "/liturgy/data/common/anaphora/institution-narrative.json",
+      "section": "anaphora"
+    },
+    {
+      "id": "anamnesis",
+      "name": "Anamnesis (Amen, Amen, Amen, Your Death O Lord)",
+      "path": "/liturgy/data/common/anaphora/anamnesis.json",
+      "section": "anaphora"
+    },
+    {
+      "id": "epiclesis",
+      "name": "The Epiclesis (Invocation of the Holy Spirit)",
+      "path": "/liturgy/data/common/anaphora/epiclesis.json",
+      "section": "anaphora"
+    },
+    {
+      "id": "litanies-peace-fathers-clergy",
+      "name": "Litanies of Peace, the Fathers, & the Clergy",
+      "path": "/liturgy/data/common/litanies-commemoration/litanies-peace-fathers-clergy.json",
+      "section": "litanies-commemoration"
+    },
+    {
+      "id": "litanies-place-season-oblations",
+      "name": "Litanies of the Place, Season, & Oblations",
+      "path": "/liturgy/data/common/litanies-commemoration/litanies-place-season-oblations.json",
+      "section": "litanies-commemoration"
+    },
+    {
+      "id": "commemoration-of-the-saints",
+      "name": "The Commemoration of the Saints",
+      "path": "/liturgy/data/common/litanies-commemoration/commemoration-of-the-saints.json",
+      "section": "litanies-commemoration"
+    },
+    {
+      "id": "response-diptych-repose",
+      "name": "Response after Commemoration & Diptych (Repose)",
+      "path": "/liturgy/data/common/litanies-commemoration/response-diptych-repose.json",
+      "section": "litanies-commemoration"
+    },
+    {
+      "id": "introduction-to-the-fraction",
+      "name": "Introduction to the Fraction",
+      "path": "/liturgy/data/common/fraction-confession/introduction-to-the-fraction.json",
+      "section": "fraction-confession"
+    },
+    {
+      "id": "fraction-apostles",
+      "name": "Fraction — Apostles' Feast",
+      "path": "/liturgy/data/occasions/apostles/fraction-apostles.json",
+      "section": "fraction-confession"
+    },
+    {
+      "id": "the-lords-prayer",
+      "name": "The Lord's Prayer (Je Penyot)",
+      "path": "/liturgy/data/common/fraction-confession/the-lords-prayer.json",
+      "section": "fraction-confession"
+    },
+    {
+      "id": "prayer-of-submission-absolution",
+      "name": "Prayer of Submission & Absolution to the Father",
+      "path": "/liturgy/data/common/fraction-confession/prayer-of-submission-absolution.json",
+      "section": "fraction-confession"
+    },
+    {
+      "id": "the-holies-for-the-holy",
+      "name": "The Holies for the Holy",
+      "path": "/liturgy/data/common/fraction-confession/the-holies-for-the-holy.json",
+      "section": "fraction-confession"
+    },
+    {
+      "id": "the-confession",
+      "name": "The Confession (Amen, Amen, Amen, I Believe)",
+      "path": "/liturgy/data/common/fraction-confession/the-confession.json",
+      "section": "fraction-confession"
+    },
+    {
+      "id": "prayer-before-communion",
+      "name": "The Prayer Before Communion",
+      "path": "/liturgy/data/common/communion-end/prayer-before-communion.json",
+      "section": "communion-end"
+    },
+    {
+      "id": "psalm-150",
+      "name": "Psalm 150",
+      "path": "/liturgy/data/common/communion-end/psalm-150.json",
+      "section": "communion-end"
+    },
+    {
+      "id": "end-of-service-hymn",
+      "name": "The End of Service Hymn",
+      "path": "/liturgy/data/common/communion-end/end-of-service-hymn.json",
+      "section": "communion-end"
+    }
+  ],
+  "slots": {
+    "fraction": {
+      "id": "fraction-apostles",
+      "name": "Fraction — Apostles' Feast",
+      "path": "/liturgy/data/occasions/apostles/fraction-apostles.json",
+      "section": "fraction-confession"
+    }
+  }
+}

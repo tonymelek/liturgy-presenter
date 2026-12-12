@@ -1,0 +1,99 @@
+{
+  "title": {
+    "en": "Gospel Response — Pentecost",
+    "ar": "مرد الإنجيل — العنصرة"
+  },
+  "season": "pentecost",
+  "slot": "gospel-response",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Pentecost",
+        "ar": "مرد الإنجيل — العنصرة",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "The Spirit of Comfort, came down upon the Apostles, on the feast of Pentecost, and they spoke in many tongues.\nHe ascended into the heaven, of heavens towards the east, to send to us the Paraclete, the Spirit of truth.\nAlleluia. (4) Christ is risen and has ascended; He sent to us the Paraclete.\nEgypt, land of Pharaoh, rejoiced By the entry of her true King Jesus Christ who granted her promise By destroying her idols and removing defiance.\nAlleluia (4) Jesus Christ, the Son of God, entered into the land of Egypt.",
+        "cop": "Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲫⲏⲉ̀ⲧⲁϥⲓ̀ ⲉ̀ϫⲉⲛ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ϧⲉⲛ ⲡ̀ϣⲁⲓ ⲛ̀Ϯⲡⲉⲛⲧⲏⲕⲟⲥⲧⲏ: ⲁⲩⲥⲁϫⲓ ϧⲉⲛ ϩⲁⲛⲙⲏϣ ⲛ̀ⲗⲁⲥ.\nⲀϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ⲧ̀ⲫⲉ: ⲛ̀ⲧⲉ ⲧ̀ⲫⲉ ⲥⲁⲛⲓⲙⲁⲛ̀ϣⲁⲓ: ϩⲓⲛⲁ ⲛ̀ⲧⲉϥⲟⲩⲱⲣⲡ ⲛⲁⲛ ⲙ̀ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ ϯⲙⲉⲑⲙⲏ.\nⲀⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ⲟⲩⲟϩ ⲁϥϣⲉⲛⲁϥ: ⲁϥⲟⲩⲱⲣⲡ ⲛⲁⲛ ⲙ̀ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ.\nⲀⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲁϥⲓ̀ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡ̀ⲕⲁϩⲓ ⲛ̀Ⲭⲏⲙⲓ.",
+        "ar": "الروح المعزي، حلَّ على الرسل، في عيد البنطيقسطي، فتكلَّموا بألسنة كثيرة.\nصعد إلى سماء السماء، ناحية المشارق، لكى يرسل لنا المعزي،روح الحق.\nالليلويا (4) المسيح قام ثم صعد، وارسل لنا البارقليط.\nفرحت مصر بلد فرعون: بدخول ملكها الحقيقى المكنون: يسوع المسيح حيث أعطاها العربون: بكسر أصنامها وزوال العصيان.\nالليلويا (4) يسوع المسيح ابن الله دخل إلي أرض مصر",
+        "ph_en": "Pi-epnevma emparakliton: fie-tafi e-jen nia-postolos: khen epshai enTipentikosti: avsaji khen hanmish enlas.\nAfshenaf e-epshoi e-etfe: ente etfe sanima-enshai: hina entefou-orp nan empiparakliton: pi-epnevma ente timethmi.\nAllilowia (d︦) Pikhrestos aftonf owoh afshenaf: afou-orp nan empiparakliton.\nAllilowia (d︦) Iisous Pikhrestos Pshiri emFti afi e-khoun e-epkahi enkimi.",
+        "ph_ar": "بي ابنيفما إم اب اراكليتون: في إى تاف إى إى جين ني آ بوستولوس: خين إبشاى إنتيبين تيكوستى: افساجى خين هانميش إنلاس.\nافشيناف إى ابشوى إى اتفى: إنتى إتفى سانيماانشاى: هينا إنتإف وورب نان إمبي باراكليتون: بي ابنيفما إنتى تيميثمى.\nالليلاويا (د︦) بي اخرستوس افتونف أووه افشيناف: افوورب نان إمبي باراكليتون.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي اف إى إى خون إى ابكاهى إنكيمى.",
+        "ph": "Pi-epnevma emparakliton: fie-tafi e-jen nia-postolos: khen epshai enTipentikosti: avsaji khen hanmish enlas.\nAfshenaf e-epshoi e-etfe: ente etfe sanima-enshai: hina entefou-orp nan empiparakliton: pi-epnevma ente timethmi.\nAllilowia (d︦) Pikhrestos aftonf owoh afshenaf: afou-orp nan empiparakliton.\nAllilowia (d︦) Iisous Pikhrestos Pshiri emFti afi e-khoun e-epkahi enkimi.\nبي ابنيفما إم اب اراكليتون: في إى تاف إى إى جين ني آ بوستولوس: خين إبشاى إنتيبين تيكوستى: افساجى خين هانميش إنلاس.\nافشيناف إى ابشوى إى اتفى: إنتى إتفى سانيماانشاى: هينا إنتإف وورب نان إمبي باراكليتون: بي ابنيفما إنتى تيميثمى.\nالليلاويا (د︦) بي اخرستوس افتونف أووه افشيناف: افوورب نان إمبي باراكليتون.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي اف إى إى خون إى ابكاهى إنكيمى."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Pentecost",
+            "ar": "مرد الإنجيل — العنصرة"
+          },
+          "text": {
+            "en": "The Spirit of Comfort, came down upon the Apostles, on the feast of Pentecost, and they spoke in many tongues.",
+            "cop": "Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲫⲏⲉ̀ⲧⲁϥⲓ̀ ⲉ̀ϫⲉⲛ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ϧⲉⲛ ⲡ̀ϣⲁⲓ ⲛ̀Ϯⲡⲉⲛⲧⲏⲕⲟⲥⲧⲏ: ⲁⲩⲥⲁϫⲓ ϧⲉⲛ ϩⲁⲛⲙⲏϣ ⲛ̀ⲗⲁⲥ.",
+            "ar": "الروح المعزي، حلَّ على الرسل، في عيد البنطيقسطي، فتكلَّموا بألسنة كثيرة.",
+            "ph_en": "Pi-epnevma emparakliton: fie-tafi e-jen nia-postolos: khen epshai enTipentikosti: avsaji khen hanmish enlas.",
+            "ph_ar": "بي ابنيفما إم اب اراكليتون: في إى تاف إى إى جين ني آ بوستولوس: خين إبشاى إنتيبين تيكوستى: افساجى خين هانميش إنلاس.",
+            "ph": "Pi-epnevma emparakliton: fie-tafi e-jen nia-postolos: khen epshai enTipentikosti: avsaji khen hanmish enlas.\nبي ابنيفما إم اب اراكليتون: في إى تاف إى إى جين ني آ بوستولوس: خين إبشاى إنتيبين تيكوستى: افساجى خين هانميش إنلاس."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Pentecost",
+            "ar": "مرد الإنجيل — العنصرة"
+          },
+          "text": {
+            "en": "He ascended into the heaven, of heavens towards the east, to send to us the Paraclete, the Spirit of truth.",
+            "cop": "Ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ ⲉ̀ⲧ̀ⲫⲉ: ⲛ̀ⲧⲉ ⲧ̀ⲫⲉ ⲥⲁⲛⲓⲙⲁⲛ̀ϣⲁⲓ: ϩⲓⲛⲁ ⲛ̀ⲧⲉϥⲟⲩⲱⲣⲡ ⲛⲁⲛ ⲙ̀ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲛ̀ⲧⲉ ϯⲙⲉⲑⲙⲏ.",
+            "ar": "صعد إلى سماء السماء، ناحية المشارق، لكى يرسل لنا المعزي،روح الحق.",
+            "ph_en": "Afshenaf e-epshoi e-etfe: ente etfe sanima-enshai: hina entefou-orp nan empiparakliton: pi-epnevma ente timethmi.",
+            "ph_ar": "افشيناف إى ابشوى إى اتفى: إنتى إتفى سانيماانشاى: هينا إنتإف وورب نان إمبي باراكليتون: بي ابنيفما إنتى تيميثمى.",
+            "ph": "Afshenaf e-epshoi e-etfe: ente etfe sanima-enshai: hina entefou-orp nan empiparakliton: pi-epnevma ente timethmi.\nافشيناف إى ابشوى إى اتفى: إنتى إتفى سانيماانشاى: هينا إنتإف وورب نان إمبي باراكليتون: بي ابنيفما إنتى تيميثمى."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Pentecost",
+            "ar": "مرد الإنجيل — العنصرة"
+          },
+          "text": {
+            "en": "Alleluia. (4) Christ is risen and has ascended; He sent to us the Paraclete.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ⲟⲩⲟϩ ⲁϥϣⲉⲛⲁϥ: ⲁϥⲟⲩⲱⲣⲡ ⲛⲁⲛ ⲙ̀ⲡⲓⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ.",
+            "ar": "الليلويا (4) المسيح قام ثم صعد، وارسل لنا البارقليط.",
+            "ph_en": "Allilowia (d︦) Pikhrestos aftonf owoh afshenaf: afou-orp nan empiparakliton.",
+            "ph_ar": "الليلاويا (د︦) بي اخرستوس افتونف أووه افشيناف: افوورب نان إمبي باراكليتون.",
+            "ph": "Allilowia (d︦) Pikhrestos aftonf owoh afshenaf: afou-orp nan empiparakliton.\nالليلاويا (د︦) بي اخرستوس افتونف أووه افشيناف: افوورب نان إمبي باراكليتون."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Pentecost",
+            "ar": "مرد الإنجيل — العنصرة"
+          },
+          "text": {
+            "en": "Egypt, land of Pharaoh, rejoiced By the entry of her true King Jesus Christ who granted her promise By destroying her idols and removing defiance.",
+            "ar": "فرحت مصر بلد فرعون: بدخول ملكها الحقيقى المكنون: يسوع المسيح حيث أعطاها العربون: بكسر أصنامها وزوال العصيان."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Pentecost",
+            "ar": "مرد الإنجيل — العنصرة"
+          },
+          "text": {
+            "en": "Alleluia (4) Jesus Christ, the Son of God, entered into the land of Egypt.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲁϥⲓ̀ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡ̀ⲕⲁϩⲓ ⲛ̀Ⲭⲏⲙⲓ.",
+            "ar": "الليلويا (4) يسوع المسيح ابن الله دخل إلي أرض مصر",
+            "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti afi e-khoun e-epkahi enkimi.",
+            "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي اف إى إى خون إى ابكاهى إنكيمى.",
+            "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti afi e-khoun e-epkahi enkimi.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي اف إى إى خون إى ابكاهى إنكيمى."
+          }
+        }
+      ]
+    }
+  ]
+}

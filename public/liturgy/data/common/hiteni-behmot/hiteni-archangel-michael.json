@@ -1,0 +1,29 @@
+{
+  "title": {
+    "en": "Hiteni — Archangel Michael",
+    "ar": "بشفاعات رئيس الملائكة ميخائيل"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Archangel Michael",
+        "ar": "بشفاعات رئيس الملائكة ميخائيل",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the intercessions of Michael the chief of the heavenly ones, O Lord, grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲉⲑ̅ⲩ̅ Ⲙⲓⲭⲁⲏⲗ ⲡ̀ⲁⲣⲭⲱⲛ ⲛ̀ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ̀, Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بشفاعات ميخائيل رئيس السمائيين يارب انعم لنا بمغفرة خطايانا.",
+        "ph": "Hiten ni-epresvia ente pi-arshi angelos ethowab Mikhaeel ep-arkhon en-na ni fi owi. Epchois...\nهيتين ني إبريسفيا إنتيه بي ارشي انجيلوس اثوواب : ميخائيل إب آرخون إن نا نيفيوؤى ابتشويس",
+        "ph_en": "Hiten ni-epresvia ente pi-arshi angelos ethowab Mikhaeel ep-arkhon en-na ni fi owi. Epchois...",
+        "ph_ar": "هيتين ني إبريسفيا إنتيه بي ارشي انجيلوس اثوواب : ميخائيل إب آرخون إن نا نيفيوؤى ابتشويس"
+      }
+    }
+  ]
+}

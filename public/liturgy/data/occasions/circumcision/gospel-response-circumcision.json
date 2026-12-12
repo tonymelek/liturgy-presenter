@@ -1,0 +1,55 @@
+{
+  "title": {
+    "en": "Gospel Response — Circumcision",
+    "ar": "مرد الإنجيل — الختان"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Circumcision",
+        "ar": "مرد الإنجيل — الختان",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "O You who have accepted to Yourself the circumcision On the eighth day of Your birth, O Judge Grant that we circumcise our hearts from transgression Keeping the commandments and the laws.\nAlleluia (4). Jesus Christ, the Son of God, accepted to Himself the circumcision.",
+        "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϣⲱⲡ ⲉ̀ⲣⲟϥ ⲙ̀ⲡⲓⲥⲉⲃⲓ.",
+        "ar": "يا من قبل اليه الختان: ثامن يوم ميلادك يا ديان: إعطى أن نختن قلوبنا من العصيان: محافظين على الوصايا والناموس.\nالليلويا (4) يسوع المسيح ابن الله قبل اليه الختان.",
+        "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshop e-rof empisevi.",
+        "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشوب إى روف إمبي سيفى.",
+        "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshop e-rof empisevi.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشوب إى روف إمبي سيفى."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Circumcision",
+            "ar": "مرد الإنجيل — الختان"
+          },
+          "text": {
+            "en": "O You who have accepted to Yourself the circumcision On the eighth day of Your birth, O Judge Grant that we circumcise our hearts from transgression Keeping the commandments and the laws.",
+            "ar": "يا من قبل اليه الختان: ثامن يوم ميلادك يا ديان: إعطى أن نختن قلوبنا من العصيان: محافظين على الوصايا والناموس."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Circumcision",
+            "ar": "مرد الإنجيل — الختان"
+          },
+          "text": {
+            "en": "Alleluia (4). Jesus Christ, the Son of God, accepted to Himself the circumcision.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϣⲱⲡ ⲉ̀ⲣⲟϥ ⲙ̀ⲡⲓⲥⲉⲃⲓ.",
+            "ar": "الليلويا (4) يسوع المسيح ابن الله قبل اليه الختان.",
+            "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshop e-rof empisevi.",
+            "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشوب إى روف إمبي سيفى.",
+            "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshop e-rof empisevi.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشوب إى روف إمبي سيفى."
+          }
+        }
+      ]
+    }
+  ]
+}

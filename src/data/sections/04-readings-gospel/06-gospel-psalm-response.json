@@ -3,6 +3,8 @@
     "en": "Gospel Psalm Response (Annual)",
     "ar": "مرد مزمور الإنجيل (السنوي)"
   },
+  "season": "annual",
+  "slot": "gospel-response",
   "blocks": [
     {
       "type": "speaker",

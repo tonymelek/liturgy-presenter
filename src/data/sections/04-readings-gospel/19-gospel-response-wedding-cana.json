@@ -1,0 +1,57 @@
+{
+  "title": {
+    "en": "Gospel Response — Wedding of Cana",
+    "ar": "مرد الإنجيل — عرس قانا"
+  },
+  "season": "wedding_of_cana",
+  "slot": "gospel-response",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Wedding of Cana",
+        "ar": "مرد الإنجيل — عرس قانا",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "O You who at the Wedding at Cana of Galilee Turned water into select wine Turn our hearts, O Immanuel From evil to what pleases You, O Holy One.\nAlleluia (4). Jesus Christ, the Son of God, blessed the waters, and made them wine.",
+        "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥⲥ̀ⲙⲟⲩ ⲉ̀ⲛⲓⲙⲱⲟⲩ ⲁϥⲁⲓⲧⲟⲩ ⲛ̀ⲏⲣⲡ.",
+        "ar": "يا من في عرس قانا الجليل: حولت الماء خمراً جميل: حول قلوبنا يا عمانوئيل: من الشر إلى ما يرضيك يا قدوس.\nالليلويا (4) يسوع المسيح ابن الله بارك المياه فصيرها خمرا.",
+        "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afesmou e-nimow-ou afaitou enirp.",
+        "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افاسمو إى نيموؤ افايتو إنيرب.",
+        "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afesmou e-nimow-ou afaitou enirp.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افاسمو إى نيموؤ افايتو إنيرب."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Wedding of Cana",
+            "ar": "مرد الإنجيل — عرس قانا"
+          },
+          "text": {
+            "en": "O You who at the Wedding at Cana of Galilee Turned water into select wine Turn our hearts, O Immanuel From evil to what pleases You, O Holy One.",
+            "ar": "يا من في عرس قانا الجليل: حولت الماء خمراً جميل: حول قلوبنا يا عمانوئيل: من الشر إلى ما يرضيك يا قدوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Wedding of Cana",
+            "ar": "مرد الإنجيل — عرس قانا"
+          },
+          "text": {
+            "en": "Alleluia (4). Jesus Christ, the Son of God, blessed the waters, and made them wine.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥⲥ̀ⲙⲟⲩ ⲉ̀ⲛⲓⲙⲱⲟⲩ ⲁϥⲁⲓⲧⲟⲩ ⲛ̀ⲏⲣⲡ.",
+            "ar": "الليلويا (4) يسوع المسيح ابن الله بارك المياه فصيرها خمرا.",
+            "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afesmou e-nimow-ou afaitou enirp.",
+            "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افاسمو إى نيموؤ افايتو إنيرب.",
+            "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afesmou e-nimow-ou afaitou enirp.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افاسمو إى نيموؤ افايتو إنيرب."
+          }
+        }
+      ]
+    }
+  ]
+}

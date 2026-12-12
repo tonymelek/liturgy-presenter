@@ -3,6 +3,8 @@
     "en": "Praxis Response — Annual & Apostles",
     "ar": "مرد الإبركسيس (السنوي والآباء الرسل)"
   },
+  "season": "annual",
+  "slot": "praxis-response",
   "blocks": [
     {
       "type": "speaker",

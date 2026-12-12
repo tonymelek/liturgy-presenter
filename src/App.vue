@@ -43,7 +43,7 @@ onMounted(() => {
 
             <div class="min-w-0">
               <p class="text-[11px] sm:text-xs text-stone-600 dark:text-stone-400 truncate">
-                <span class="font-medium text-red-800 dark:text-amber-200">Sunday Mass — Liturgy of Saint Basil (Annual / Apostles' Feast)</span>
+                <span class="font-medium text-red-800 dark:text-amber-200">Liturgy of Saint Basil — {{ store.seasonLabel.en }}</span>
               </p>
             </div>
           </div>

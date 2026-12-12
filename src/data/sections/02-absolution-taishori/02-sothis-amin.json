@@ -1,0 +1,45 @@
+{
+  "title": {
+    "en": "Sothis Amin (Saved. Amen.)",
+    "ar": "سوثيس آمين (خلصت حقاً)"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Sothis Amin (Saved. Amen.)",
+        "ar": "سوثيس آمين (خلصت حقاً)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Saved. Amen. And with your spirit.",
+        "cop": "Ⲥⲱⲑⲓⲥ ⲁ̀ⲙⲏⲛ: ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
+        "ar": "خَلُصْتَ حقاً. ولِرُوحِكَ.",
+        "ph_en": "Sothis a-min: ke to epnevmati sou.",
+        "ph_ar": "سوثيس آ مين: كى تو إبنيفماتى سو.",
+        "ph": "Sothis a-min: ke to epnevmati sou.\nسوثيس آ مين: كى تو إبنيفماتى سو."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Sothis Amin (Saved. Amen.)",
+            "ar": "سوثيس آمين (خلصت حقاً)"
+          },
+          "text": {
+            "en": "Saved. Amen. And with your spirit.",
+            "cop": "Ⲥⲱⲑⲓⲥ ⲁ̀ⲙⲏⲛ: ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
+            "ar": "خَلُصْتَ حقاً. ولِرُوحِكَ.",
+            "ph_en": "Sothis a-min: ke to epnevmati sou.",
+            "ph_ar": "سوثيس آ مين: كى تو إبنيفماتى سو.",
+            "ph": "Sothis a-min: ke to epnevmati sou.\nسوثيس آ مين: كى تو إبنيفماتى سو."
+          }
+        }
+      ]
+    }
+  ]
+}

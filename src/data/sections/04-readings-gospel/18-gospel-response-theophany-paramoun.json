@@ -1,0 +1,61 @@
+{
+  "title": {
+    "en": "Gospel Response — Theophany Paramoun",
+    "ar": "مرد الإنجيل — برمون الغطاس"
+  },
+  "season": "theophany_paramoun",
+  "slot": "gospel-response",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Theophany Paramoun",
+        "ar": "مرد الإنجيل — برمون الغطاس",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "John the Baptist testified: in the four Gospels: saying “I baptized my Savior: in the waters of the Jordan”\nBlessed be the Father and the Son and the Holy Spirit the perfect Trinity we worship Him and glorify Him.",
+        "cop": "Ⲁϥⲉⲣⲙⲉⲑⲣⲉ ⲛ̀ϫⲉ Ⲓⲱⲁⲛⲛⲏⲥ: ϧⲉⲛ ⲡⲓϥ̀ⲧⲟⲩ ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ: ϫⲉ ⲁⲓϯⲱⲙⲥ ⲙ̀Ⲡⲁⲥⲱⲧⲏⲣ: ϧⲉⲛ ⲛⲓⲙⲱⲟⲩ ⲛ̀ⲧⲉ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ:\nϪⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+        "ar": "شهد يوحنا فى الأربعة أناجيل إنى عمدت مخلصى فى مياه الأردن .\nلأنَّهُ مُبارَكٌ الآبُ والابنُ، والرُّوحُ القدُسُ، الثالوثُ الكامِلُ، نسجُدُ لهُ ونمجِّدُهُ.",
+        "ph_en": "Afermethre enje Ioannis: khen pi-eftou enevangelion: je aitioms emPasotir: khen nimow-ou ente Piiordanis:\nJe efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.",
+        "ph_ar": "افيرميثرى إنجى يواننيس: خين بيافتو إنيفانجيليون: جى ايتيومس إم اب اسوتير: خين نيموؤ إنتى بييوردانيس:\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس.",
+        "ph": "Afermethre enje Ioannis: khen pi-eftou enevangelion: je aitioms emPasotir: khen nimow-ou ente Piiordanis:\nJe efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.\nافيرميثرى إنجى يواننيس: خين بيافتو إنيفانجيليون: جى ايتيومس إم اب اسوتير: خين نيموؤ إنتى بييوردانيس:\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Theophany Paramoun",
+            "ar": "مرد الإنجيل — برمون الغطاس"
+          },
+          "text": {
+            "en": "John the Baptist testified: in the four Gospels: saying “I baptized my Savior: in the waters of the Jordan”",
+            "cop": "Ⲁϥⲉⲣⲙⲉⲑⲣⲉ ⲛ̀ϫⲉ Ⲓⲱⲁⲛⲛⲏⲥ: ϧⲉⲛ ⲡⲓϥ̀ⲧⲟⲩ ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ: ϫⲉ ⲁⲓϯⲱⲙⲥ ⲙ̀Ⲡⲁⲥⲱⲧⲏⲣ: ϧⲉⲛ ⲛⲓⲙⲱⲟⲩ ⲛ̀ⲧⲉ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ:",
+            "ar": "شهد يوحنا فى الأربعة أناجيل إنى عمدت مخلصى فى مياه الأردن .",
+            "ph_en": "Afermethre enje Ioannis: khen pi-eftou enevangelion: je aitioms emPasotir: khen nimow-ou ente Piiordanis:",
+            "ph_ar": "افيرميثرى إنجى يواننيس: خين بيافتو إنيفانجيليون: جى ايتيومس إم اب اسوتير: خين نيموؤ إنتى بييوردانيس:",
+            "ph": "Afermethre enje Ioannis: khen pi-eftou enevangelion: je aitioms emPasotir: khen nimow-ou ente Piiordanis:\nافيرميثرى إنجى يواننيس: خين بيافتو إنيفانجيليون: جى ايتيومس إم اب اسوتير: خين نيموؤ إنتى بييوردانيس:"
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Theophany Paramoun",
+            "ar": "مرد الإنجيل — برمون الغطاس"
+          },
+          "text": {
+            "en": "Blessed be the Father and the Son and the Holy Spirit the perfect Trinity we worship Him and glorify Him.",
+            "cop": "Ϫⲉ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲧϫⲏⲕ ⲉ̀ⲃⲟⲗ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁⲥ.",
+            "ar": "لأنَّهُ مُبارَكٌ الآبُ والابنُ، والرُّوحُ القدُسُ، الثالوثُ الكامِلُ، نسجُدُ لهُ ونمجِّدُهُ.",
+            "ph_en": "Je efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.",
+            "ph_ar": "جى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس.",
+            "ph": "Je efesmarow-out enje Fiot nem Pshiri: nem Pi-epnevma ethowav: Ti-etrias etjik e-vol: tenou-osht emmos tenti-ow-ou nas.\nجى إفإسماروؤت إنجى فيوت نيم بشيرى: نيم بي ابنيفما يثواف: تياترياس يتجيك إى فول: تينووشت إمموس تينتي إى وؤ ناس."
+          }
+        }
+      ]
+    }
+  ]
+}

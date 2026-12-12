@@ -1,15 +1,15 @@
 import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
 import type { LiturgicalBlock, LiturgySection } from '@/data/schema';
-import { liturgySections as importedSections } from '@/data/sections';
-import { DAILY_READINGS_SUBSECTION } from '@/lib/subsections';
-
+import type { SeasonContext } from '@/lib/season';
+import { detectSeasonContext } from '@/lib/season';
+import { loadLiturgySections } from '@/services/liturgyService';
+import { buildSlides } from '@/lib/slides';
 export const useLiturgyStore = defineStore('liturgy', () => {
   // State
   const activeSectionIndex = ref(0);
-  /** Slide index within the active section (kept in the store for drawer highlighting). */
   const currentSlideIndex = ref(0);
-  const fontScale = ref(1); // 0: Small, 1: Medium, 2: Large, 3: Projector/TV
+  const fontScale = ref(1);
   const theme = ref<'light' | 'dark'>('dark');
   const languages = ref({
     en: true,
@@ -19,16 +19,121 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     phAr: true,
   });
   const searchQuery = ref('');
+  const seasonContext = ref<SeasonContext>(detectSeasonContext());
+  const liturgyLoading = ref(false);
+  const liturgyError = ref<string | null>(null);
 
-  /** Set by jumpToSlide(); LiturgyView watches it to select a slide. */
   const jumpTarget = ref<{ sectionIndex: number; slideIndex: number; seq: number } | null>(null);
   let jumpSeq = 0;
 
-  // Data - clone the section wrappers so splicing in readings never mutates
-  // the imported module data (which is reused as the pristine base).
-  const liturgySections = ref<LiturgySection[]>(
-    importedSections.map((section) => ({ ...section }))
-  );
+  let cachedReadingGroups: {
+    beforePraxis: LiturgicalBlock[];
+    acts: LiturgicalBlock[];
+    afterGospelPrayer: LiturgicalBlock[];
+  } | null = null;
+  /** Pristine sections from the manifest loader (before readings splice). */
+  let baseSections: LiturgySection[] = [];
+
+  const liturgySections = ref<LiturgySection[]>([]);
+
+  function firstIndexOfSubsection(blocks: LiturgicalBlock[], idPrefix: string): number {
+    return blocks.findIndex((block) => block.subsection?.id?.startsWith(idPrefix));
+  }
+
+  function endIndexOfSubsection(blocks: LiturgicalBlock[], startIdx: number): number {
+    if (startIdx < 0) return -1;
+    const id = blocks[startIdx]?.subsection?.id;
+    if (!id) return startIdx;
+    let end = startIdx;
+    while (end + 1 < blocks.length && blocks[end + 1]?.subsection?.id === id) end += 1;
+    return end;
+  }
+
+  /**
+   * Insert katamaros readings into the Word section:
+   * Pauline / Catholic → praxis response → Acts → … → prayer for gospel
+   * → Psalm / Gospel → gospel response.
+   */
+  function applyReadingBlocks(groups: {
+    beforePraxis: LiturgicalBlock[];
+    acts: LiturgicalBlock[];
+    afterGospelPrayer: LiturgicalBlock[];
+  }) {
+    cachedReadingGroups = groups;
+    const READINGS_SECTION_ID = 'readings-gospel';
+    const index = liturgySections.value.findIndex((section) => section.id === READINGS_SECTION_ID);
+    const base = baseSections.find((section) => section.id === READINGS_SECTION_ID);
+    if (index < 0 || !base) return;
+
+    const blocks = [...base.blocks];
+    const praxisIdx = firstIndexOfSubsection(blocks, 'praxis-response');
+    const praxisEnd = endIndexOfSubsection(blocks, praxisIdx);
+
+    let next: LiturgicalBlock[];
+    if (praxisIdx >= 0) {
+      next = [
+        ...blocks.slice(0, praxisIdx),
+        ...groups.beforePraxis,
+        ...blocks.slice(praxisIdx, praxisEnd + 1),
+        ...groups.acts,
+        ...blocks.slice(praxisEnd + 1),
+      ];
+    } else {
+      next = [...groups.beforePraxis, ...groups.acts, ...blocks];
+    }
+
+    const prayerIdx = firstIndexOfSubsection(next, 'prayer-for-the-gospel');
+    const insertAfter =
+      prayerIdx >= 0
+        ? endIndexOfSubsection(next, prayerIdx) + 1
+        : firstIndexOfSubsection(next, 'gospel-response');
+
+    if (insertAfter >= 0) {
+      next = [
+        ...next.slice(0, insertAfter),
+        ...groups.afterGospelPrayer,
+        ...next.slice(insertAfter),
+      ];
+    } else {
+      next = [...next, ...groups.afterGospelPrayer];
+    }
+
+    liturgySections.value[index] = {
+      ...liturgySections.value[index],
+      blocks: next,
+    };
+  }
+
+  async function loadLiturgy(date: Date = new Date()) {
+    liturgyLoading.value = true;
+    liturgyError.value = null;
+    try {
+      const { context, sections } = await loadLiturgySections(date);
+      seasonContext.value = context;
+      baseSections = sections.map((section) => ({
+        ...section,
+        blocks: [...section.blocks],
+      }));
+      liturgySections.value = baseSections.map((section) => ({
+        ...section,
+        blocks: [...section.blocks],
+      }));
+
+      if (activeSectionIndex.value >= liturgySections.value.length) {
+        activeSectionIndex.value = Math.max(0, liturgySections.value.length - 1);
+      }
+      currentSlideIndex.value = 0;
+
+      if (cachedReadingGroups) {
+        applyReadingBlocks(cachedReadingGroups);
+      }
+    } catch (error) {
+      liturgyError.value = error instanceof Error ? error.message : 'Failed to load liturgy';
+      console.error(error);
+    } finally {
+      liturgyLoading.value = false;
+    }
+  }
 
   // Computed
   const activeSection = computed(() => liturgySections.value[activeSectionIndex.value]);
@@ -37,8 +142,9 @@ export const useLiturgyStore = defineStore('liturgy', () => {
   const hasNext = computed(() => activeSectionIndex.value < totalSections.value - 1);
   const prevSection = computed(() => liturgySections.value[activeSectionIndex.value - 1]);
   const nextSection = computed(() => liturgySections.value[activeSectionIndex.value + 1]);
+  const seasonLabel = computed(() => seasonContext.value.label);
+  const liturgySeason = computed(() => seasonContext.value.season);
 
-  // Active language columns for grid layout
   const activeLanguageColumns = computed(() => {
     const cols: Array<'en' | 'cop' | 'ar'> = [];
     if (languages.value.en) cols.push('en');
@@ -54,25 +160,19 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     return 'grid-cols-1';
   });
 
-  // Font classes matching original
-  // English, Coptic and Arabic share one size, driven by the auto-fit
-  // measurement in LiturgyView (`--slide-fs`); the size buttons set a
-  // fill ratio of the maximum fitted size.
   const FIT_TEXT = {
     body: 'text-[length:var(--slide-fs)]',
     cop: 'text-[length:var(--slide-fs)]',
     ar: 'text-[length:var(--slide-fs)]',
-    title: 'text-[length:calc(var(--slide-fs)*1.15)]'
+    title: 'text-[length:calc(var(--slide-fs)*1.15)]',
   };
   const FONT_CLASSES = [FIT_TEXT, FIT_TEXT, FIT_TEXT, FIT_TEXT];
-
   const fontConfig = computed(() => FONT_CLASSES[fontScale.value]);
 
-  // Actions
   function setActiveSection(index: number) {
     if (index >= 0 && index < totalSections.value) {
       activeSectionIndex.value = index;
-      searchQuery.value = ''; // Clear search when navigating
+      searchQuery.value = '';
     }
   }
 
@@ -83,7 +183,6 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     }
   }
 
-  /** Jump straight to a slide found by search. */
   function jumpToSlide(sectionIndex: number, slideIndex: number) {
     if (sectionIndex < 0 || sectionIndex >= totalSections.value) return;
     activeSectionIndex.value = sectionIndex;
@@ -94,8 +193,33 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     currentSlideIndex.value = Math.max(0, index);
   }
 
+  /** Move one slide forward/back within the active section; wrap into next/prev section. */
+  function navigateSlide(delta: number) {
+    const section = liturgySections.value[activeSectionIndex.value];
+    const count = buildSlides(section, activeSectionIndex.value).length;
+    if (count === 0) {
+      navigateSection(delta);
+      return;
+    }
+
+    const next = currentSlideIndex.value + delta;
+    if (next >= 0 && next < count) {
+      currentSlideIndex.value = next;
+      return;
+    }
+
+    if (delta > 0) {
+      navigateSection(1);
+      currentSlideIndex.value = 0;
+    } else {
+      navigateSection(-1);
+      const prevSection = liturgySections.value[activeSectionIndex.value];
+      const prevCount = buildSlides(prevSection, activeSectionIndex.value).length;
+      currentSlideIndex.value = Math.max(0, prevCount - 1);
+    }
+  }
+
   function toggleLanguage(lang: keyof typeof languages.value) {
-    // Keep at least one of the three text languages visible.
     if ((lang === 'en' || lang === 'cop' || lang === 'ar') && languages.value[lang]) {
       const activeTextLangs = (['en', 'cop', 'ar'] as const).filter((key) => languages.value[key]).length;
       if (activeTextLangs === 1) return;
@@ -129,7 +253,6 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     searchQuery.value = '';
   }
 
-  // Persistence
   function persistLanguages() {
     try {
       localStorage.setItem('coptic_mass_langs', JSON.stringify(languages.value));
@@ -166,7 +289,6 @@ export const useLiturgyStore = defineStore('liturgy', () => {
       const savedLangs = localStorage.getItem('coptic_mass_langs');
       if (savedLangs) {
         const parsed = JSON.parse(savedLangs) as Record<string, unknown>;
-        // Older saves used one `ph` flag for both phonetic lines.
         if (typeof parsed.ph === 'boolean' && parsed.phEn === undefined && parsed.phAr === undefined) {
           parsed.phEn = parsed.ph;
           parsed.phAr = parsed.ph;
@@ -179,72 +301,45 @@ export const useLiturgyStore = defineStore('liturgy', () => {
       const savedScale = localStorage.getItem('coptic_mass_scale');
       if (savedScale !== null) fontScale.value = parseInt(savedScale, 10);
 
-      // Single Coptic typeface now; drop the old local/alt preference.
+      localStorage.removeItem('coptic_mass_season');
+      localStorage.removeItem('coptic_mass_season_manual');
       localStorage.removeItem('coptic_mass_coptic_font');
     } catch {}
   }
 
-  // ------------------------------------------------------------------ //
-  // Readings: fetched for the current liturgical day and spliced into
-  // section 04, right after the readings-order rubric.
-  // ------------------------------------------------------------------ //
   const readingsLoading = ref(false);
-  const READINGS_SECTION_ID = 'readings-gospel';
-
-  function applyReadingBlocks(blocks: LiturgicalBlock[]) {
-    const index = liturgySections.value.findIndex((section) => section.id === READINGS_SECTION_ID);
-    const base = importedSections.find((section) => section.id === READINGS_SECTION_ID);
-    if (index < 0 || !base) return;
-
-    liturgySections.value[index] = {
-      ...liturgySections.value[index],
-      blocks: [...base.blocks.slice(0, 1), ...blocks, ...base.blocks.slice(1)],
-    };
-  }
 
   async function loadReadings(date: Date = new Date()) {
     if (readingsLoading.value) return;
     readingsLoading.value = true;
 
-    applyReadingBlocks([
-      {
-        type: 'reading',
-        title: { en: 'Liturgy Readings', ar: 'قراءات القداس' },
-        text: { en: 'Loading today’s readings…' },
-        subsection: DAILY_READINGS_SUBSECTION,
-      },
-    ]);
+    // Resolve liturgy sequence for this date first (slots / occasion).
+    await loadLiturgy(date);
 
     try {
-      // Lazy-loaded so the katamaros/bible assets stay out of the initial bundle.
       const { buildReadingSlides } = await import('@/lib/readings');
       applyReadingBlocks(await buildReadingSlides(date));
-    } catch {
-      applyReadingBlocks([
-        {
-          type: 'reading',
-          title: { en: 'Liturgy Readings', ar: 'قراءات القداس' },
-          text: { en: 'Could not load today’s readings.' },
-          subsection: DAILY_READINGS_SUBSECTION,
-        },
-      ]);
+    } catch (error) {
+      console.error('Failed to load liturgy readings', error);
+      applyReadingBlocks({ beforePraxis: [], acts: [], afterGospelPrayer: [] });
     } finally {
       readingsLoading.value = false;
     }
   }
 
   return {
-    // State
     activeSectionIndex,
     currentSlideIndex,
     fontScale,
     theme,
     languages,
     searchQuery,
+    seasonContext,
+    liturgySeason,
+    liturgyLoading,
+    liturgyError,
     jumpTarget,
-    // Data
     liturgySections,
-    // Computed
     activeSection,
     totalSections,
     hasPrev,
@@ -254,11 +349,12 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     activeLanguageColumns,
     gridColsClass,
     fontConfig,
-    // Actions
+    seasonLabel,
     setActiveSection,
     navigateSection,
     jumpToSlide,
     setCurrentSlide,
+    navigateSlide,
     toggleLanguage,
     setFontScale,
     toggleTheme,
@@ -266,6 +362,7 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     setSearchQuery,
     clearSearch,
     loadPreferences,
+    loadLiturgy,
     loadReadings,
   };
 });

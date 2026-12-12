@@ -30,21 +30,11 @@ function goToSlide(index: number) {
 }
 
 function nextSlide() {
-  if (currentSlide.value < totalSlides.value - 1) {
-    currentSlide.value++;
-  } else {
-    store.navigateSection(1);
-    currentSlide.value = 0;
-  }
+  store.navigateSlide(1);
 }
 
 function prevSlide() {
-  if (currentSlide.value > 0) {
-    currentSlide.value--;
-  } else {
-    store.navigateSection(-1);
-    currentSlide.value = totalSlides.value - 1;
-  }
+  store.navigateSlide(-1);
 }
 
 /* ------------------------------------------------------------------ *
@@ -269,17 +259,21 @@ onBeforeUnmount(() => {
           class="absolute inset-0 w-full h-full transition-opacity duration-300 ease-in-out"
         />
 
-        <!-- Transparent overlay split 50% for prev/next (z below drawers z-50) -->
+        <!-- Transparent overlay split 50% for prev/next (no focus ring — it drew an amber midline) -->
         <button
           v-if="totalSlides > 1"
+          type="button"
+          tabindex="-1"
           @click="prevSlide"
-          class="absolute inset-y-0 left-0 w-1/2 z-20 cursor-pointer"
+          class="absolute inset-y-0 left-0 w-1/2 z-20 cursor-pointer border-0 bg-transparent outline-none ring-0 focus:outline-none focus-visible:ring-0 focus-visible:outline-none"
           aria-label="Previous slide"
         />
         <button
           v-if="totalSlides > 1"
+          type="button"
+          tabindex="-1"
           @click="nextSlide"
-          class="absolute inset-y-0 right-0 w-1/2 z-20 cursor-pointer"
+          class="absolute inset-y-0 right-0 w-1/2 z-20 cursor-pointer border-0 bg-transparent outline-none ring-0 focus:outline-none focus-visible:ring-0 focus-visible:outline-none"
           aria-label="Next slide"
         />
       </div>

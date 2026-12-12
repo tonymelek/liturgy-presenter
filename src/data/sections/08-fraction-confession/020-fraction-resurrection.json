@@ -1,0 +1,155 @@
+{
+  "title": {
+    "en": "Fraction — Resurrection & Holy Fifty",
+    "ar": "قسمة القيامة والخمسين"
+  },
+  "season": [
+    "resurrection",
+    "pentecost"
+  ],
+  "slot": "fraction",
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "While breaking the holy Body, the priest says the following Fraction:",
+        "ar": "يقول الكاهن وهو يقسم الجسد المقدس:"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest",
+        "ar": "الكاهن"
+      },
+      "title": {
+        "en": "Fraction — Resurrection & Holy Fifty",
+        "ar": "قسمة القيامة والخمسين",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "O Master, Lord God the Pantocrator, the Father of our Lord, God, and Savior Jesus Christ,\nwho through His Cross descended to Hades and restored our father Adam and his children to Paradise.\nHe buried us with Himself, and through His death He abolished the power of death, and on the third day He rose from the dead.\nHe appeared to Mary Magdalene and spoke with her in this manner, saying, “Tell My brethren to go to Galilee, and there they will see Me.”\nThe archangel descended from heaven and rolled the stone from the door of the tomb, and proclaimed the glad tidings to the women carrying the spices, saying,\n“Christ is risen from the dead, trampling down death by death, and upon those in the tombs bestowing life.”\nHe breathed into the face of His saintly disciples and holy apostles, saying,\n“Receive the Holy Spirit. If you forgive the sins of any, they are forgiven; if you retain the sins of any, they are retained.”",
+        "cop": "Ⲫⲛⲏⲃ Ⲡϭⲟⲓⲥ Ⲫⲛⲟⲩϯ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: Ⲫⲓⲱⲧ ⲙ̀Ⲡⲉⲛϭⲟⲓⲥ ⲟⲩⲟϩ Ⲡⲉⲛⲛⲟⲩϯ ⲟⲩⲟϩ ⲡⲉⲛⲥⲱⲧⲏⲣ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.\nⲪⲏⲉ̀ⲧⲉ ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ ⲡⲉϥⲥ̀ⲧⲁⲩⲣⲟⲥ ⲁϥⲓ̀ ⲉ̀ⲡⲉⲥⲏⲧ ⲉ̀ⲁ̀ⲙⲉⲛϯ: ⲁϥⲧⲁⲥⲑⲟ ⲙ̀ⲡⲉⲛⲓⲱⲧ Ⲁⲇⲁⲙ ⲛⲉⲙ ⲛⲉϥϣⲏⲣⲓ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡⲓⲡⲁⲣⲁⲇⲓⲥⲟⲥ.\nⲀϥⲑⲟⲙⲥⲉⲛ ⲛⲉⲙⲁϥ: ϧⲉⲛ ⲡⲉϥⲙⲟⲩ ⲁϥⲕⲱⲣϥ ⲙ̀ⲡⲓⲁ̀ⲙⲁϩⲓ ⲙ̀ⲫ̀ⲙⲟⲩ: ⲟⲩⲟϩ ϧⲉⲛ ⲡⲓⲙⲁϩϣⲟⲙⲧ ⲛ̀ⲉ̀ϩⲟⲟⲩ ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ.\nⲀϥⲟⲩⲟⲛϩϥ ⲉ̀Ⲙⲁⲣⲓⲁ ϯⲙⲁⲅⲇⲁⲗⲓⲛⲏ: ⲁϥⲥⲁϫⲓ ⲛⲉⲙⲁⲥ ⲙ̀ⲡⲁⲓⲣⲏϯ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲙⲁⲧⲁⲙⲉ ⲛⲁⲥ̀ⲛⲏⲟⲩ ϩⲓⲛⲁ ⲛ̀ⲧⲟⲩϣⲉⲛⲱⲟⲩ ⲉ̀Ϯⲅⲁⲗⲓⲗⲉⲁ: ⲥⲉⲛⲁⲛⲁⲩ ⲉ̀ⲣⲟⲓ ⲙ̀ⲙⲁⲩ.\nⲠⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲁϥⲓ̀ ⲉ̀ⲡⲉⲥⲏⲧ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲧ̀ⲫⲉ: ⲁϥⲥ̀ⲕⲉⲣⲕⲉⲣ ⲙ̀ⲡⲓⲱ̀ⲛⲓ ⲉ̀ⲃⲟⲗ ϩⲓ ⲣⲱϥ ⲙ̀ⲡⲓⲙ̀ϩⲁⲩ ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ⲛⲓϩⲓⲟ̀ⲙⲓ ⲙ̀ϥⲁⲓⲥⲟϫⲉⲛ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ:\nϪⲉ Ⲭⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲉⲥⲧⲏ ⲉⲕ ⲛⲉⲕⲣⲱⲛ: ⲑⲁⲛⲁⲧⲱ ⲑⲁⲛⲁⲧⲟⲛ ⲡⲁⲧⲏⲥⲁⲥ: ⲕⲉ ⲧⲓⲥ ⲉⲛ ⲧⲓⲥ ⲙ̀ⲛⲏⲙⲁⲥⲓ ⲍⲱⲏⲛ ⲭⲁⲣⲓⲥⲁⲙⲉⲛⲟⲥ.\nⲀϥⲛⲓϥⲓ ⲉ̀ϧⲟⲩⲛ ϧⲉⲛ ⲡ̀ϩⲟ ⲛ̀ⲛⲉϥⲁ̀ⲅⲓⲟⲥ ⲙ̀ⲙⲁⲑⲏⲧⲏⲥ ⲟⲩⲟϩ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ:\nϪⲉ ϭⲓ ⲛⲱⲧⲉⲛ ⲛ̀Ⲟⲩⲡ̀ⲛⲉⲩⲙⲁ ⲉϥⲟⲩⲁⲃ: ⲛⲏⲉ̀ⲧⲉⲧⲉⲛⲛⲁⲭⲁ ⲛⲟⲩⲛⲟⲃⲓ ⲛⲱⲟⲩ ⲉ̀ⲃⲟⲗ ⲥⲉⲭⲏ ⲛⲱⲟⲩ ⲉ̀ⲃⲟⲗ: ⲟⲩⲟϩ ⲛⲏⲉ̀ⲧⲉⲧⲉⲛⲛⲁⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲙⲱⲟⲩ ⲥⲉⲛⲁⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲙⲱⲟⲩ.",
+        "ar": "أيها السيدُ الربُّ الإلهُ ضابطُ الكلِّ، أبو ربِّنا وإلهِنا ومخلِّصِنا يسوعَ المسيحِ.\nالذي من قِبَلِ صليبِه نَزَلَ إلى الجحيمِ، وردَّ أبانا آدَمَ وبنيهِ إلى الفردوسِ.\nودفَنَنا مَعَهُ، بموتِهِ أبطلَ عِزَّ الموتِ، وفي ثالثِ يومٍ قامَ من الأمواتِ.\nوظَهَرَ لمريمَ المجدليةِ وكلَّمَها هكذا قائلاً: ”أَعْلِمِي إخوتي أن يذهبُوا إلى الجليلِ، هناكَ يَرَوْنَنِي.“\nرئيسُ الملائكةِ نَزَلَ من السماءِ، ودحرَجَ الحجرَ عن فمِ القبرِ، وبَشَّرَ النسوةَ حاملاتِ الطيبِ قائلاً:\n”المسيحُ قامَ من الأمواتِ، بالموتِ داسَ الموتَ، والذينَ في القبورِ أنعمَ عليهِمْ بالحياةِ الأبديةِ.“\nونَفَخَ في وجهِ تلاميذِهِ القديسينَ، ورُسُلِهِ الأطهارِ قائلاً:\n”اقبلوا الروحَ القدسَ، مَنْ غفرتُم لهم خطاياهم غُفِرَتْ لَهُم، ومَنْ أمسكتموها عليهِمْ أُمسِكَت.“",
+        "ph_en": "Fniv Epshois Efnouti pipantokrator: Fiot emPenchois owoh Pennouti owoh pensotir Iisous Pikhrestos.\nFie-te e-volhiten pefestavros afi e-pesit e-a-menti: aftastho empeniot Adam nem nefshiri e-khoun e-piparadisos.\nAfthomsen nemaf: khen pefmou afkorf empia-mahi emefmou: owoh khen pimahshomt ene-hoou aftonf e-volkhen niethmow-out.\nAfowonhf e-Maria timagdalini: afsaji nemas empairiti efgo emmos: je matame na-esniou hina entoushenow-ou e-Tigalilea: senanav e-roi emmav.\nPiarkiangelos afi e-pesit e-volkhen etfe: afeskerker empio-ni e-vol hi rof empi-emhav afhishennoufi ennihiomi emfaisojen efgo emmos:\nJe Khrestos a-nesti ek nekron: thanato thanaton patisas: ke tis en tis emnimasi zoin karisamenos.\nAfnifi e-khoun khen epho ennefa-gios emmathitis owoh ena-postolos ethowav efgo emmos:\nJe shi noten enOu-epnevma efowav: nie-tetennaka nounovi now-ou e-vol seki now-ou e-vol: owoh nie-tetennaa-moni emmow-ou senaa-moni emmow-ou.",
+        "ph_ar": "فنيف إبشويس إفنوتي بي بانتوكراتور: فيوت إمبين شويس أووه بين نوتي أووه بين سوتير ييسوس بي اخرستوس.\nفي إى تى إى فولهيتين بيف إستافروس اف إى إى بيس يت إى آ مينتي: افتاسثو إمبين يوت ادام نيم نإف شيرى إى خون إى بي باراديسوس.\nافثومسين نيماف: خين بيف مو افكورف إمبي آ ماهى إم اف مو: أووه خين بيماهشومت إن إى هوو افتونف إى فولخين نييثموؤت.\nافوونهف إى ماريا تيماغدالينى: افساجى نيماس إم اب ايريتي إف جو إمموس: جى ماتامى نااسنيو هينا إنتوشينوؤ إى تيغاليليا: سيناناف إى روى إمماف.\nبياركيانجيلوس اف إى إى بيس يت إى فولخين إتفى: افاسكيركير إمبي و نى إى فول هى روف إمبي امهاف افهيشيننوفى إننيهيومى إمفايسوجين إف جو إمموس:\nجى اخرستوس آ نيستى يك نإك رون: ثاناتو ثاناتون باتيساس: كى تيس ين تيس إمنيماسى زوين كاريسامينوس.\nافنيفى إى خون خين إبهو إننإف آ غيوس إمماثيتيس أووه إن آ بوستولوس يثواف إف جو إمموس:\nجى شى نوتين إنوابنيفما إف واف: ني إى تيتينناكا نونوفى نوؤ إى فول سيكى نوؤ إى فول: أووه ني إى تيتيننا آ مونى إمموؤ سينا آ مونى إمموؤ.",
+        "ph": "Fniv Epshois Efnouti pipantokrator: Fiot emPenchois owoh Pennouti owoh pensotir Iisous Pikhrestos.\nFie-te e-volhiten pefestavros afi e-pesit e-a-menti: aftastho empeniot Adam nem nefshiri e-khoun e-piparadisos.\nAfthomsen nemaf: khen pefmou afkorf empia-mahi emefmou: owoh khen pimahshomt ene-hoou aftonf e-volkhen niethmow-out.\nAfowonhf e-Maria timagdalini: afsaji nemas empairiti efgo emmos: je matame na-esniou hina entoushenow-ou e-Tigalilea: senanav e-roi emmav.\nPiarkiangelos afi e-pesit e-volkhen etfe: afeskerker empio-ni e-vol hi rof empi-emhav afhishennoufi ennihiomi emfaisojen efgo emmos:\nJe Khrestos a-nesti ek nekron: thanato thanaton patisas: ke tis en tis emnimasi zoin karisamenos.\nAfnifi e-khoun khen epho ennefa-gios emmathitis owoh ena-postolos ethowav efgo emmos:\nJe shi noten enOu-epnevma efowav: nie-tetennaka nounovi now-ou e-vol seki now-ou e-vol: owoh nie-tetennaa-moni emmow-ou senaa-moni emmow-ou.\nفنيف إبشويس إفنوتي بي بانتوكراتور: فيوت إمبين شويس أووه بين نوتي أووه بين سوتير ييسوس بي اخرستوس.\nفي إى تى إى فولهيتين بيف إستافروس اف إى إى بيس يت إى آ مينتي: افتاسثو إمبين يوت ادام نيم نإف شيرى إى خون إى بي باراديسوس.\nافثومسين نيماف: خين بيف مو افكورف إمبي آ ماهى إم اف مو: أووه خين بيماهشومت إن إى هوو افتونف إى فولخين نييثموؤت.\nافوونهف إى ماريا تيماغدالينى: افساجى نيماس إم اب ايريتي إف جو إمموس: جى ماتامى نااسنيو هينا إنتوشينوؤ إى تيغاليليا: سيناناف إى روى إمماف.\nبياركيانجيلوس اف إى إى بيس يت إى فولخين إتفى: افاسكيركير إمبي و نى إى فول هى روف إمبي امهاف افهيشيننوفى إننيهيومى إمفايسوجين إف جو إمموس:\nجى اخرستوس آ نيستى يك نإك رون: ثاناتو ثاناتون باتيساس: كى تيس ين تيس إمنيماسى زوين كاريسامينوس.\nافنيفى إى خون خين إبهو إننإف آ غيوس إمماثيتيس أووه إن آ بوستولوس يثواف إف جو إمموس:\nجى شى نوتين إنوابنيفما إف واف: ني إى تيتينناكا نونوفى نوؤ إى فول سيكى نوؤ إى فول: أووه ني إى تيتيننا آ مونى إمموؤ سينا آ مونى إمموؤ."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Fraction — Resurrection & Holy Fifty",
+            "ar": "قسمة القيامة والخمسين"
+          },
+          "text": {
+            "en": "O Master, Lord God the Pantocrator, the Father of our Lord, God, and Savior Jesus Christ,",
+            "cop": "Ⲫⲛⲏⲃ Ⲡϭⲟⲓⲥ Ⲫⲛⲟⲩϯ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: Ⲫⲓⲱⲧ ⲙ̀Ⲡⲉⲛϭⲟⲓⲥ ⲟⲩⲟϩ Ⲡⲉⲛⲛⲟⲩϯ ⲟⲩⲟϩ ⲡⲉⲛⲥⲱⲧⲏⲣ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+            "ar": "أيها السيدُ الربُّ الإلهُ ضابطُ الكلِّ، أبو ربِّنا وإلهِنا ومخلِّصِنا يسوعَ المسيحِ.",
+            "ph_en": "Fniv Epshois Efnouti pipantokrator: Fiot emPenchois owoh Pennouti owoh pensotir Iisous Pikhrestos.",
+            "ph_ar": "فنيف إبشويس إفنوتي بي بانتوكراتور: فيوت إمبين شويس أووه بين نوتي أووه بين سوتير ييسوس بي اخرستوس.",
+            "ph": "Fniv Epshois Efnouti pipantokrator: Fiot emPenchois owoh Pennouti owoh pensotir Iisous Pikhrestos.\nفنيف إبشويس إفنوتي بي بانتوكراتور: فيوت إمبين شويس أووه بين نوتي أووه بين سوتير ييسوس بي اخرستوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Resurrection & Holy Fifty",
+            "ar": "قسمة القيامة والخمسين"
+          },
+          "text": {
+            "en": "who through His Cross descended to Hades and restored our father Adam and his children to Paradise.",
+            "cop": "Ⲫⲏⲉ̀ⲧⲉ ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ ⲡⲉϥⲥ̀ⲧⲁⲩⲣⲟⲥ ⲁϥⲓ̀ ⲉ̀ⲡⲉⲥⲏⲧ ⲉ̀ⲁ̀ⲙⲉⲛϯ: ⲁϥⲧⲁⲥⲑⲟ ⲙ̀ⲡⲉⲛⲓⲱⲧ Ⲁⲇⲁⲙ ⲛⲉⲙ ⲛⲉϥϣⲏⲣⲓ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡⲓⲡⲁⲣⲁⲇⲓⲥⲟⲥ.",
+            "ar": "الذي من قِبَلِ صليبِه نَزَلَ إلى الجحيمِ، وردَّ أبانا آدَمَ وبنيهِ إلى الفردوسِ.",
+            "ph_en": "Fie-te e-volhiten pefestavros afi e-pesit e-a-menti: aftastho empeniot Adam nem nefshiri e-khoun e-piparadisos.",
+            "ph_ar": "في إى تى إى فولهيتين بيف إستافروس اف إى إى بيس يت إى آ مينتي: افتاسثو إمبين يوت ادام نيم نإف شيرى إى خون إى بي باراديسوس.",
+            "ph": "Fie-te e-volhiten pefestavros afi e-pesit e-a-menti: aftastho empeniot Adam nem nefshiri e-khoun e-piparadisos.\nفي إى تى إى فولهيتين بيف إستافروس اف إى إى بيس يت إى آ مينتي: افتاسثو إمبين يوت ادام نيم نإف شيرى إى خون إى بي باراديسوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Resurrection & Holy Fifty",
+            "ar": "قسمة القيامة والخمسين"
+          },
+          "text": {
+            "en": "He buried us with Himself, and through His death He abolished the power of death, and on the third day He rose from the dead.",
+            "cop": "Ⲁϥⲑⲟⲙⲥⲉⲛ ⲛⲉⲙⲁϥ: ϧⲉⲛ ⲡⲉϥⲙⲟⲩ ⲁϥⲕⲱⲣϥ ⲙ̀ⲡⲓⲁ̀ⲙⲁϩⲓ ⲙ̀ⲫ̀ⲙⲟⲩ: ⲟⲩⲟϩ ϧⲉⲛ ⲡⲓⲙⲁϩϣⲟⲙⲧ ⲛ̀ⲉ̀ϩⲟⲟⲩ ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ.",
+            "ar": "ودفَنَنا مَعَهُ، بموتِهِ أبطلَ عِزَّ الموتِ، وفي ثالثِ يومٍ قامَ من الأمواتِ.",
+            "ph_en": "Afthomsen nemaf: khen pefmou afkorf empia-mahi emefmou: owoh khen pimahshomt ene-hoou aftonf e-volkhen niethmow-out.",
+            "ph_ar": "افثومسين نيماف: خين بيف مو افكورف إمبي آ ماهى إم اف مو: أووه خين بيماهشومت إن إى هوو افتونف إى فولخين نييثموؤت.",
+            "ph": "Afthomsen nemaf: khen pefmou afkorf empia-mahi emefmou: owoh khen pimahshomt ene-hoou aftonf e-volkhen niethmow-out.\nافثومسين نيماف: خين بيف مو افكورف إمبي آ ماهى إم اف مو: أووه خين بيماهشومت إن إى هوو افتونف إى فولخين نييثموؤت."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Resurrection & Holy Fifty",
+            "ar": "قسمة القيامة والخمسين"
+          },
+          "text": {
+            "en": "He appeared to Mary Magdalene and spoke with her in this manner, saying, “Tell My brethren to go to Galilee, and there they will see Me.”",
+            "cop": "Ⲁϥⲟⲩⲟⲛϩϥ ⲉ̀Ⲙⲁⲣⲓⲁ ϯⲙⲁⲅⲇⲁⲗⲓⲛⲏ: ⲁϥⲥⲁϫⲓ ⲛⲉⲙⲁⲥ ⲙ̀ⲡⲁⲓⲣⲏϯ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲙⲁⲧⲁⲙⲉ ⲛⲁⲥ̀ⲛⲏⲟⲩ ϩⲓⲛⲁ ⲛ̀ⲧⲟⲩϣⲉⲛⲱⲟⲩ ⲉ̀Ϯⲅⲁⲗⲓⲗⲉⲁ: ⲥⲉⲛⲁⲛⲁⲩ ⲉ̀ⲣⲟⲓ ⲙ̀ⲙⲁⲩ.",
+            "ar": "وظَهَرَ لمريمَ المجدليةِ وكلَّمَها هكذا قائلاً: ”أَعْلِمِي إخوتي أن يذهبُوا إلى الجليلِ، هناكَ يَرَوْنَنِي.“",
+            "ph_en": "Afowonhf e-Maria timagdalini: afsaji nemas empairiti efgo emmos: je matame na-esniou hina entoushenow-ou e-Tigalilea: senanav e-roi emmav.",
+            "ph_ar": "افوونهف إى ماريا تيماغدالينى: افساجى نيماس إم اب ايريتي إف جو إمموس: جى ماتامى نااسنيو هينا إنتوشينوؤ إى تيغاليليا: سيناناف إى روى إمماف.",
+            "ph": "Afowonhf e-Maria timagdalini: afsaji nemas empairiti efgo emmos: je matame na-esniou hina entoushenow-ou e-Tigalilea: senanav e-roi emmav.\nافوونهف إى ماريا تيماغدالينى: افساجى نيماس إم اب ايريتي إف جو إمموس: جى ماتامى نااسنيو هينا إنتوشينوؤ إى تيغاليليا: سيناناف إى روى إمماف."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Resurrection & Holy Fifty",
+            "ar": "قسمة القيامة والخمسين"
+          },
+          "text": {
+            "en": "The archangel descended from heaven and rolled the stone from the door of the tomb, and proclaimed the glad tidings to the women carrying the spices, saying,",
+            "cop": "Ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲁϥⲓ̀ ⲉ̀ⲡⲉⲥⲏⲧ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲧ̀ⲫⲉ: ⲁϥⲥ̀ⲕⲉⲣⲕⲉⲣ ⲙ̀ⲡⲓⲱ̀ⲛⲓ ⲉ̀ⲃⲟⲗ ϩⲓ ⲣⲱϥ ⲙ̀ⲡⲓⲙ̀ϩⲁⲩ ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ⲛⲓϩⲓⲟ̀ⲙⲓ ⲙ̀ϥⲁⲓⲥⲟϫⲉⲛ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ:",
+            "ar": "رئيسُ الملائكةِ نَزَلَ من السماءِ، ودحرَجَ الحجرَ عن فمِ القبرِ، وبَشَّرَ النسوةَ حاملاتِ الطيبِ قائلاً:",
+            "ph_en": "Piarkiangelos afi e-pesit e-volkhen etfe: afeskerker empio-ni e-vol hi rof empi-emhav afhishennoufi ennihiomi emfaisojen efgo emmos:",
+            "ph_ar": "بياركيانجيلوس اف إى إى بيس يت إى فولخين إتفى: افاسكيركير إمبي و نى إى فول هى روف إمبي امهاف افهيشيننوفى إننيهيومى إمفايسوجين إف جو إمموس:",
+            "ph": "Piarkiangelos afi e-pesit e-volkhen etfe: afeskerker empio-ni e-vol hi rof empi-emhav afhishennoufi ennihiomi emfaisojen efgo emmos:\nبياركيانجيلوس اف إى إى بيس يت إى فولخين إتفى: افاسكيركير إمبي و نى إى فول هى روف إمبي امهاف افهيشيننوفى إننيهيومى إمفايسوجين إف جو إمموس:"
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Resurrection & Holy Fifty",
+            "ar": "قسمة القيامة والخمسين"
+          },
+          "text": {
+            "en": "“Christ is risen from the dead, trampling down death by death, and upon those in the tombs bestowing life.”",
+            "cop": "Ϫⲉ Ⲭⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲉⲥⲧⲏ ⲉⲕ ⲛⲉⲕⲣⲱⲛ: ⲑⲁⲛⲁⲧⲱ ⲑⲁⲛⲁⲧⲟⲛ ⲡⲁⲧⲏⲥⲁⲥ: ⲕⲉ ⲧⲓⲥ ⲉⲛ ⲧⲓⲥ ⲙ̀ⲛⲏⲙⲁⲥⲓ ⲍⲱⲏⲛ ⲭⲁⲣⲓⲥⲁⲙⲉⲛⲟⲥ.",
+            "ar": "”المسيحُ قامَ من الأمواتِ، بالموتِ داسَ الموتَ، والذينَ في القبورِ أنعمَ عليهِمْ بالحياةِ الأبديةِ.“",
+            "ph_en": "Je Khrestos a-nesti ek nekron: thanato thanaton patisas: ke tis en tis emnimasi zoin karisamenos.",
+            "ph_ar": "جى اخرستوس آ نيستى يك نإك رون: ثاناتو ثاناتون باتيساس: كى تيس ين تيس إمنيماسى زوين كاريسامينوس.",
+            "ph": "Je Khrestos a-nesti ek nekron: thanato thanaton patisas: ke tis en tis emnimasi zoin karisamenos.\nجى اخرستوس آ نيستى يك نإك رون: ثاناتو ثاناتون باتيساس: كى تيس ين تيس إمنيماسى زوين كاريسامينوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Resurrection & Holy Fifty",
+            "ar": "قسمة القيامة والخمسين"
+          },
+          "text": {
+            "en": "He breathed into the face of His saintly disciples and holy apostles, saying,",
+            "cop": "Ⲁϥⲛⲓϥⲓ ⲉ̀ϧⲟⲩⲛ ϧⲉⲛ ⲡ̀ϩⲟ ⲛ̀ⲛⲉϥⲁ̀ⲅⲓⲟⲥ ⲙ̀ⲙⲁⲑⲏⲧⲏⲥ ⲟⲩⲟϩ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ:",
+            "ar": "ونَفَخَ في وجهِ تلاميذِهِ القديسينَ، ورُسُلِهِ الأطهارِ قائلاً:",
+            "ph_en": "Afnifi e-khoun khen epho ennefa-gios emmathitis owoh ena-postolos ethowav efgo emmos:",
+            "ph_ar": "افنيفى إى خون خين إبهو إننإف آ غيوس إمماثيتيس أووه إن آ بوستولوس يثواف إف جو إمموس:",
+            "ph": "Afnifi e-khoun khen epho ennefa-gios emmathitis owoh ena-postolos ethowav efgo emmos:\nافنيفى إى خون خين إبهو إننإف آ غيوس إمماثيتيس أووه إن آ بوستولوس يثواف إف جو إمموس:"
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Resurrection & Holy Fifty",
+            "ar": "قسمة القيامة والخمسين"
+          },
+          "text": {
+            "en": "“Receive the Holy Spirit. If you forgive the sins of any, they are forgiven; if you retain the sins of any, they are retained.”",
+            "cop": "Ϫⲉ ϭⲓ ⲛⲱⲧⲉⲛ ⲛ̀Ⲟⲩⲡ̀ⲛⲉⲩⲙⲁ ⲉϥⲟⲩⲁⲃ: ⲛⲏⲉ̀ⲧⲉⲧⲉⲛⲛⲁⲭⲁ ⲛⲟⲩⲛⲟⲃⲓ ⲛⲱⲟⲩ ⲉ̀ⲃⲟⲗ ⲥⲉⲭⲏ ⲛⲱⲟⲩ ⲉ̀ⲃⲟⲗ: ⲟⲩⲟϩ ⲛⲏⲉ̀ⲧⲉⲧⲉⲛⲛⲁⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲙⲱⲟⲩ ⲥⲉⲛⲁⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲙⲱⲟⲩ.",
+            "ar": "”اقبلوا الروحَ القدسَ، مَنْ غفرتُم لهم خطاياهم غُفِرَتْ لَهُم، ومَنْ أمسكتموها عليهِمْ أُمسِكَت.“",
+            "ph_en": "Je shi noten enOu-epnevma efowav: nie-tetennaka nounovi now-ou e-vol seki now-ou e-vol: owoh nie-tetennaa-moni emmow-ou senaa-moni emmow-ou.",
+            "ph_ar": "جى شى نوتين إنوابنيفما إف واف: ني إى تيتينناكا نونوفى نوؤ إى فول سيكى نوؤ إى فول: أووه ني إى تيتيننا آ مونى إمموؤ سينا آ مونى إمموؤ.",
+            "ph": "Je shi noten enOu-epnevma efowav: nie-tetennaka nounovi now-ou e-vol seki now-ou e-vol: owoh nie-tetennaa-moni emmow-ou senaa-moni emmow-ou.\nجى شى نوتين إنوابنيفما إف واف: ني إى تيتينناكا نونوفى نوؤ إى فول سيكى نوؤ إى فول: أووه ني إى تيتيننا آ مونى إمموؤ سينا آ مونى إمموؤ."
+          }
+        }
+      ]
+    }
+  ]
+}

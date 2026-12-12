@@ -1,0 +1,100 @@
+{
+  "title": {
+    "en": "Alleluia & Blessing of the Lamb",
+    "ar": "هلليلويا ورشومات الحمل"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Deacon",
+        "ar": "الشماس"
+      },
+      "title": {
+        "en": "Deacon Response",
+        "ar": "مرد الشماس",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Pray for these Holy and Precious gifts, our sacrifices, and those who bring them. Lord have mercy.",
+        "cop": "Ⲡⲣⲟⲥⲉⲩⲝⲁⲥⲑⲉ ⲩ̀ⲡⲉⲣ ⲧⲱⲛ ⲁ̀ⲅⲓⲱⲛ ⲧⲓⲙⲓⲱⲛ ⲇⲱⲣⲱⲛ ⲧⲟⲩⲧⲱⲛ ⲕⲉ ⲑⲩⲥⲓⲱⲛ ⲏ̀ⲙⲱⲛ ⲕⲉ ⲡ̀ⲣⲟⲥⲫⲉⲣⲟⲛⲧⲱⲛ. Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ.",
+        "ar": "صلوا من أجل هذه القرابين المقدسة الكريمة وضحايانا والذين قدموها. يارب ارحم.",
+        "ph": "Epros-evxasthe hiper ton agion timion doron toton ke thision imon ke prosferonton. Kyrie eleison."
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Alleluia: This is the Day (Annual)",
+        "ar": "هلليلويا: هذا هو اليوم (السنوي)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Alleluia. This is the day, which the Lord has made; let us rejoice and be glad in it. O Lord, save us. O Lord straighten our ways. Blessed is He who comes in the name of the Lord. Alleluia.",
+        "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀: ⲫⲁⲓ ⲡⲉ ⲡⲓⲉ̀ϩⲟⲟⲩ ⲉ̀ⲧⲁ Ⲡϭⲟⲓⲥ ⲑⲁⲙⲓⲟϥ: ⲙⲁⲣⲉⲛⲑⲉⲗⲏⲗ ⲛ̀ⲧⲉⲛⲟⲩⲛⲟϥ ⲙ̀ⲙⲟⲛ ⲛ̀ϧⲏⲧϥ: ⲱ̀ Ⲡϭⲟⲓⲥ ⲉⲕⲉ̀ⲛⲁϩⲙⲉⲛ ⲱ̀ Ⲡϭⲟⲓⲥ ⲉⲕⲉ̀ⲥⲟⲩⲧⲉⲛ ⲛⲉⲛⲙⲱⲓⲧ: ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲫⲏⲉⲑⲛⲏⲟⲩ ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡ̅ϭ̅ⲥ̅. Ⲁⲗ̅.",
+        "ar": "هلليلويا، هذا هو اليوم الذي صنعه الرب فلنفرح ونبتهج فيه، يارب خلصنا يارب سهل سبلنا. مبارك الآتي باسم الرب. هلليلويا.",
+        "ph": "Alleluia: fai pe pi eho-oo eta Epchois thamiof: maren thelil enten oonof emmon enkhi-tf. O Epchois ek-e nahmen, O Epchois ek-e soten nen moit. Ef-esmaro-oot enje fi ethnioo khen efran em Epchois. Alleluia.\nالليلويا : فاى با بى إيهوؤو إيطا إبشويس صاميوف : مارين ثاليل إنتين أنوف إممون إنخيتف : أو إبشويس آك إي ناهمين : أو إبشويس آك إى سوتين أنين مويت : أف أزماروؤت أنجى فى إثنيو خين إفران إم إبشويس آ الليلويا",
+        "ph_en": "Alleluia: fai pe pi eho-oo eta Epchois thamiof: maren thelil enten oonof emmon enkhi-tf. O Epchois ek-e nahmen, O Epchois ek-e soten nen moit. Ef-esmaro-oot enje fi ethnioo khen efran em Epchois. Alleluia.",
+        "ph_ar": "الليلويا : فاى با بى إيهوؤو إيطا إبشويس صاميوف : مارين ثاليل إنتين أنوف إممون إنخيتف : أو إبشويس آك إي ناهمين : أو إبشويس آك إى سوتين أنين مويت : أف أزماروؤت أنجى فى إثنيو خين إفران إم إبشويس آ الليلويا"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest",
+        "ar": "الكاهن"
+      },
+      "title": {
+        "en": "Blessing of the Lamb",
+        "ar": "رشومات الحمل",
+        "cop": ""
+      },
+      "text": {
+        "en": "In the name of the Father and the Son and the Holy Spirit, one God. Blessed be God the Father, the Pantocrator. Amen.\n[Congregation: Amen]\nBlessed be His Only-Begotten Son, Jesus Christ our Lord. Amen.\n[Congregation: Amen]\nBlessed be the Holy Spirit, the Paraclete. Amen.\n[Congregation: Amen]",
+        "cop": "Ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲟⲩⲛⲟⲩϯ ⲛ̀ⲟⲩⲱⲧ. Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫϯ Ⲫⲓⲱⲧ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)\nϤⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡⲉϥⲙⲟⲛⲟⲅⲉⲛⲏⲥ ⲛ̀Ϣⲏⲣⲓ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛϭⲟⲓⲥ. ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)\nϤⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
+        "ar": "باسم الآب والابن والروح القدس إله واحد. مبارك الله الآب ضابط الكل. آمين. (آمين)\nمبارك ابنه الوحيد يسوع المسيح ربنا. آمين. (آمين)\nمبارك الروح القدس المعزى. آمين. (آمين)"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Blessing of the Lamb ",
+            "ar": "رشومات الحمل "
+          },
+          "text": {
+            "en": "In the name of the Father and the Son and the Holy Spirit, one God. Blessed be God the Father, the Pantocrator. Amen.\n[Congregation: Amen]",
+            "cop": "Ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲟⲩⲛⲟⲩϯ ⲛ̀ⲟⲩⲱⲧ. Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫϯ Ⲫⲓⲱⲧ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
+            "ar": "باسم الآب والابن والروح القدس إله واحد. مبارك الله الآب ضابط الكل. آمين. (آمين)"
+          }
+        },
+        {
+          "title": {
+            "en": "Blessing of the Lamb ",
+            "ar": "رشومات الحمل "
+          },
+          "text": {
+            "en": "Blessed be His Only-Begotten Son, Jesus Christ our Lord. Amen.\n[Congregation: Amen]",
+            "cop": "Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡⲉϥⲙⲟⲛⲟⲅⲉⲛⲏⲥ ⲛ̀Ϣⲏⲣⲓ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛϭⲟⲓⲥ. ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
+            "ar": "مبارك ابنه الوحيد يسوع المسيح ربنا. آمين. (آمين)"
+          }
+        },
+        {
+          "title": {
+            "en": "Blessing of the Lamb ",
+            "ar": "رشومات الحمل "
+          },
+          "text": {
+            "en": "Blessed be the Holy Spirit, the Paraclete. Amen.\n[Congregation: Amen]",
+            "cop": "Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
+            "ar": "مبارك الروح القدس المعزى. آمين. (آمين)"
+          }
+        }
+      ]
+    }
+  ]
+}

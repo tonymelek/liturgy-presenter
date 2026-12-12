@@ -1,0 +1,61 @@
+{
+  "title": {
+    "en": "Gospel Response — Theophany",
+    "ar": "مرد الإنجيل — الغطاس"
+  },
+  "season": "theophany",
+  "slot": "gospel-response",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Theophany",
+        "ar": "مرد الإنجيل — الغطاس",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "This is the Lamb of God who takes away the sin of the world who brought a horn of salvation in order to save His people.\nAlleluia (4), Jesus Christ, the Son of God, was baptized in the Jordan.",
+        "cop": "Ⲫⲁⲓ ⲡⲉ ⲡⲓϩⲓⲏⲃ ⲛ̀ⲧⲉ Ⲫϯ: ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲫⲏⲉ̀ⲧⲁϥⲓⲛⲓ ⲛ̀ⲟⲩⲧⲁⲡ ⲛ̀ⲥⲱϯ: ⲉⲑⲣⲉϥⲛⲟϩⲉⲙ ⲙ̀ⲡⲉϥⲗⲁⲟⲥ.\nⲀⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ.",
+        "ar": "هذا هو حمل الله حامل خطية العالم الذي جاء بقرن خلاص ليخلص شعبه\nالليلويا (4) يسوع المسيح ابن الله اعتمد في الأردن.",
+        "ph_en": "Fai pe pihiiv ente Efnouti: fieto-li emefnovi empikosmos: fie-tafini enoutap ensoti: ethrefnohem empeflaos.\nAllilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshioms khen Piiordanis.",
+        "ph_ar": "فاى بى بيهييف إنتى إفنوتي: فييتو لى إم اف نوفى إمبي كوسموس: في إى تافينى إنوتاب إنسوتي: يثرإف نوهيم إمبيف لاوس.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشيومس خين بييوردانيس.",
+        "ph": "Fai pe pihiiv ente Efnouti: fieto-li emefnovi empikosmos: fie-tafini enoutap ensoti: ethrefnohem empeflaos.\nAllilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshioms khen Piiordanis.\nفاى بى بيهييف إنتى إفنوتي: فييتو لى إم اف نوفى إمبي كوسموس: في إى تافينى إنوتاب إنسوتي: يثرإف نوهيم إمبيف لاوس.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشيومس خين بييوردانيس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Theophany",
+            "ar": "مرد الإنجيل — الغطاس"
+          },
+          "text": {
+            "en": "This is the Lamb of God who takes away the sin of the world who brought a horn of salvation in order to save His people.",
+            "cop": "Ⲫⲁⲓ ⲡⲉ ⲡⲓϩⲓⲏⲃ ⲛ̀ⲧⲉ Ⲫϯ: ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲫⲏⲉ̀ⲧⲁϥⲓⲛⲓ ⲛ̀ⲟⲩⲧⲁⲡ ⲛ̀ⲥⲱϯ: ⲉⲑⲣⲉϥⲛⲟϩⲉⲙ ⲙ̀ⲡⲉϥⲗⲁⲟⲥ.",
+            "ar": "هذا هو حمل الله حامل خطية العالم الذي جاء بقرن خلاص ليخلص شعبه",
+            "ph_en": "Fai pe pihiiv ente Efnouti: fieto-li emefnovi empikosmos: fie-tafini enoutap ensoti: ethrefnohem empeflaos.",
+            "ph_ar": "فاى بى بيهييف إنتى إفنوتي: فييتو لى إم اف نوفى إمبي كوسموس: في إى تافينى إنوتاب إنسوتي: يثرإف نوهيم إمبيف لاوس.",
+            "ph": "Fai pe pihiiv ente Efnouti: fieto-li emefnovi empikosmos: fie-tafini enoutap ensoti: ethrefnohem empeflaos.\nفاى بى بيهييف إنتى إفنوتي: فييتو لى إم اف نوفى إمبي كوسموس: في إى تافينى إنوتاب إنسوتي: يثرإف نوهيم إمبيف لاوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Theophany",
+            "ar": "مرد الإنجيل — الغطاس"
+          },
+          "text": {
+            "en": "Alleluia (4), Jesus Christ, the Son of God, was baptized in the Jordan.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϭⲓⲱⲙⲥ ϧⲉⲛ Ⲡⲓⲓⲟⲣⲇⲁⲛⲏⲥ.",
+            "ar": "الليلويا (4) يسوع المسيح ابن الله اعتمد في الأردن.",
+            "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshioms khen Piiordanis.",
+            "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشيومس خين بييوردانيس.",
+            "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshioms khen Piiordanis.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشيومس خين بييوردانيس."
+          }
+        }
+      ]
+    }
+  ]
+}

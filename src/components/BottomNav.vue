@@ -31,7 +31,7 @@ function navigate(delta: number) {
     </button>
 
     <div class="text-center text-[11px] text-stone-500 hidden md:block">
-      Tip: Use <kbd class="px-1.5 py-0.5 rounded bg-stone-200 dark:bg-stone-800 font-mono text-[10px]">&larr;</kbd> and <kbd class="px-1.5 py-0.5 rounded bg-stone-200 dark:bg-stone-800 font-mono text-[10px]">&rarr;</kbd> arrow keys to switch sections
+      Tip: <kbd class="px-1.5 py-0.5 rounded bg-stone-200 dark:bg-stone-800 font-mono text-[10px]">&larr;</kbd>/<kbd class="px-1.5 py-0.5 rounded bg-stone-200 dark:bg-stone-800 font-mono text-[10px]">&rarr;</kbd> slides · <kbd class="px-1.5 py-0.5 rounded bg-stone-200 dark:bg-stone-800 font-mono text-[10px]">&uarr;</kbd>/<kbd class="px-1.5 py-0.5 rounded bg-stone-200 dark:bg-stone-800 font-mono text-[10px]">&darr;</kbd> sections
     </div>
 
     <button

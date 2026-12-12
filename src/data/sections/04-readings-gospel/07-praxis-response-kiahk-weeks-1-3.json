@@ -1,0 +1,65 @@
+{
+  "title": {
+    "en": "Praxis Response — Kiahk (Weeks 1 & 3)",
+    "ar": "مرد الإبركسيس — كيهك (الأسبوع 1 و 3)"
+  },
+  "season": "kiahk",
+  "slot": "praxis-response",
+  "weeks": [
+    1,
+    3
+  ],
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Praxis Response — Kiahk (Weeks 1 & 3)",
+        "ar": "مرد الإبركسيس — كيهك (الأسبوع 1 و 3)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Hail to you O Mary, the fair dove, who has borne to us, God the Logos.\nBlessed are You indeed, with Your good Father, and the Holy Spirit, for You have risen and saved us. Have mercy on us.",
+        "cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ: ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ: ⲙ̀Ⲫⲛⲟⲩϯ ⲡⲓⲗⲟⲅⲟⲥ.\nⲔⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ ⲁⲕⲧⲱⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+        "ar": "السلام لك يا مريم الحمامة الحسنة التي ولدت لنا الله الكلمة.\nمبارك أنت بالحقيقة مع أبيك الصالح والروح القدس لأنك قمت وخلصتنا. [إرحمنا]",
+        "ph_en": "Shere ne Maria: tichrompi ethnesos: thie-tasmisi nan: emFnouti pilogos.\nKesmarow-out a-lithos: nem Pekiot ena-gathos: nem Pi-epnevma ethowav: je aktonk aksoti emmon nai nan.",
+        "ph_ar": "شيرى نى ماريا: تيتشرومبى يثنيسوس: ثي إى تاسميسى نان: إم اف نوتي بيلوغوس.\nكإسماروؤت آ ليثوس: نيم بيك يوت إن آ غاثوس: نيم بي ابنيفما يثواف: جى اكتونك اكسوتي إممون ناى نان.",
+        "ph": "Shere ne Maria: tichrompi ethnesos: thie-tasmisi nan: emFnouti pilogos.\nKesmarow-out a-lithos: nem Pekiot ena-gathos: nem Pi-epnevma ethowav: je aktonk aksoti emmon nai nan.\nشيرى نى ماريا: تيتشرومبى يثنيسوس: ثي إى تاسميسى نان: إم اف نوتي بيلوغوس.\nكإسماروؤت آ ليثوس: نيم بيك يوت إن آ غاثوس: نيم بي ابنيفما يثواف: جى اكتونك اكسوتي إممون ناى نان."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Praxis Response — Kiahk (Weeks 1 & 3)",
+            "ar": "مرد الإبركسيس — كيهك (الأسبوع 1 و 3)"
+          },
+          "text": {
+            "en": "Hail to you O Mary, the fair dove, who has borne to us, God the Logos.",
+            "cop": "Ⲭⲉⲣⲉ ⲛⲉ Ⲙⲁⲣⲓⲁ: ϯϭⲣⲟⲙⲡⲓ ⲉⲑⲛⲉⲥⲱⲥ: ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲛⲁⲛ: ⲙ̀Ⲫⲛⲟⲩϯ ⲡⲓⲗⲟⲅⲟⲥ.",
+            "ar": "السلام لك يا مريم الحمامة الحسنة التي ولدت لنا الله الكلمة.",
+            "ph_en": "Shere ne Maria: tichrompi ethnesos: thie-tasmisi nan: emFnouti pilogos.",
+            "ph_ar": "شيرى نى ماريا: تيتشرومبى يثنيسوس: ثي إى تاسميسى نان: إم اف نوتي بيلوغوس.",
+            "ph": "Shere ne Maria: tichrompi ethnesos: thie-tasmisi nan: emFnouti pilogos.\nشيرى نى ماريا: تيتشرومبى يثنيسوس: ثي إى تاسميسى نان: إم اف نوتي بيلوغوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Praxis Response — Kiahk (Weeks 1 & 3)",
+            "ar": "مرد الإبركسيس — كيهك (الأسبوع 1 و 3)"
+          },
+          "text": {
+            "en": "Blessed are You indeed, with Your good Father, and the Holy Spirit, for You have risen and saved us. Have mercy on us.",
+            "cop": "Ⲕⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ϫⲉ ⲁⲕⲧⲱⲛⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar": "مبارك أنت بالحقيقة مع أبيك الصالح والروح القدس لأنك قمت وخلصتنا. [إرحمنا]",
+            "ph_en": "Kesmarow-out a-lithos: nem Pekiot ena-gathos: nem Pi-epnevma ethowav: je aktonk aksoti emmon nai nan.",
+            "ph_ar": "كإسماروؤت آ ليثوس: نيم بيك يوت إن آ غاثوس: نيم بي ابنيفما يثواف: جى اكتونك اكسوتي إممون ناى نان.",
+            "ph": "Kesmarow-out a-lithos: nem Pekiot ena-gathos: nem Pi-epnevma ethowav: je aktonk aksoti emmon nai nan.\nكإسماروؤت آ ليثوس: نيم بيك يوت إن آ غاثوس: نيم بي ابنيفما يثواف: جى اكتونك اكسوتي إممون ناى نان."
+          }
+        }
+      ]
+    }
+  ]
+}

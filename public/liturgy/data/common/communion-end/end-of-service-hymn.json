@@ -1,0 +1,59 @@
+{
+  "title": {
+    "en": "The End of Service Hymn",
+    "ar": "ختام الصلاة (قانون ختام الصلوات)"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "The End of Service Hymn (The Conclusion for the Prayers)",
+        "ar": "ختام الصلاة (قانون ختام الصلوات)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Jesus Christ the Son of God, hear us and have mercy upon us.\nAmen, alleluia. Glory be to the Father and to the Son and to the Holy Spirit, now, and forever, and to the age of ages. Amen. We proclaim and say, “O our Lord, Jesus Christ...”",
+        "cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.\nⲀ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀, ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ Ⲡⲛⲉⲩⲙⲁⲧⲓ, ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ, ⲁ̀ⲙⲏⲛ. Ⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ, ϫⲉ ⲱ̀ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ...",
+        "ar": "يسوع المسيح ابن الله اسمعنا وارحمنا.\nآمين. هلليلويا. المجد للآب والابن والروح القدس، الآن وكل أوان والى دهر الدهور آمين. نصرخ قائلين ياربنا يسوع المسيح...",
+        "ph": "Isos Pekhristos epshiri em Efnoti sotem eron owoh nainan.\nAmeen alleluia: Zoxa Patri ke Iyo ke Agio Epnevmati. Ke nin ke a-i ke istos e-onas ton e-onon Ameen. Tenosh evol engo emmos je O Penshois Isos Pekhristos...\nايسوس بخرستوس ابشيري ام افنوتي سوتيم ايرون اووه ناي نان\nأمين الليلويا ذكصابترى كى إيو كى اجيو بنفماتى: كى نين كى آإ كى إستوس إيون استون إي إونون أمين. تين أوش إيفول إنجو إمموس : جى أوبنشويس إيسوس بخرستوس :",
+        "ph_en": "Isos Pekhristos epshiri em Efnoti sotem eron owoh nainan.",
+        "ph_ar": "Ameen alleluia: Zoxa Patri ke Iyo ke Agio Epnevmati. Ke nin ke a-i ke istos e-onas ton e-onon Ameen. Tenosh evol engo emmos je O Penshois Isos Pekhristos... ايسوس بخرستوس ابشيري ام افنوتي سوتيم ايرون اووه ناي نان أمين الليلويا ذكصابترى كى إيو كى اجيو بنفماتى: كى نين كى آإ كى إستوس إيون استون إي إونون أمين. تين أوش إيفول إنجو إمموس : جى أوبنشويس إيسوس بخرستوس :"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "The End of Service Hymn (The Conclusion for the Prayers) ",
+            "ar": "ختام الصلاة (قانون ختام الصلوات) "
+          },
+          "text": {
+            "en": "Jesus Christ the Son of God, hear us and have mercy upon us.",
+            "cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲥⲱⲧⲉⲙ ⲉ̀ⲣⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar": "يسوع المسيح ابن الله اسمعنا وارحمنا.",
+            "ph": "Isos Pekhristos epshiri em Efnoti sotem eron owoh nainan.\nايسوس بخرستوس ابشيري ام افنوتي سوتيم ايرون اووه ناي نان",
+            "ph_en": "Isos Pekhristos epshiri em Efnoti sotem eron owoh nainan.",
+            "ph_ar": "ايسوس بخرستوس ابشيري ام افنوتي سوتيم ايرون اووه ناي نان"
+          }
+        },
+        {
+          "title": {
+            "en": "The End of Service Hymn (The Conclusion for the Prayers) ",
+            "ar": "ختام الصلاة (قانون ختام الصلوات) "
+          },
+          "text": {
+            "en": "Amen, alleluia. Glory be to the Father and to the Son and to the Holy Spirit, now, and forever, and to the age of ages. Amen. We proclaim and say, “O our Lord, Jesus Christ...”",
+            "cop": "Ⲁ̀ⲙⲏⲛ ⲁⲗⲗⲏⲗⲟⲩⲓⲁ̀, ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲉ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ Ⲡⲛⲉⲩⲙⲁⲧⲓ, ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ, ⲁ̀ⲙⲏⲛ. Ⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ, ϫⲉ ⲱ̀ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ...",
+            "ar": "آمين. هلليلويا. المجد للآب والابن والروح القدس، الآن وكل أوان والى دهر الدهور آمين. نصرخ قائلين ياربنا يسوع المسيح...",
+            "ph": "Ameen alleluia: Zoxa Patri ke Iyo ke Agio Epnevmati. Ke nin ke a-i ke istos e-onas ton e-onon Ameen. Tenosh evol engo emmos je O Penshois Isos Pekhristos...\nأمين الليلويا ذكصابترى كى إيو كى اجيو بنفماتى: كى نين كى آإ كى إستوس إيون استون إي إونون أمين. تين أوش إيفول إنجو إمموس : جى أوبنشويس إيسوس بخرستوس :",
+            "ph_en": "Ameen alleluia: Zoxa Patri ke Iyo ke Agio Epnevmati. Ke nin ke a-i ke istos e-onas ton e-onon Ameen. Tenosh evol engo emmos je O Penshois Isos Pekhristos...",
+            "ph_ar": "أمين الليلويا ذكصابترى كى إيو كى اجيو بنفماتى: كى نين كى آإ كى إستوس إيون استون إي إونون أمين. تين أوش إيفول إنجو إمموس : جى أوبنشويس إيسوس بخرستوس :"
+          }
+        }
+      ]
+    }
+  ]
+}

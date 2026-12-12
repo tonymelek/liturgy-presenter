@@ -1,0 +1,110 @@
+{
+  "title": {
+    "en": "Fraction — Hosanna Sunday",
+    "ar": "قسمة أحد الشعانين"
+  },
+  "season": "hosanna",
+  "slot": "fraction",
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "While breaking the holy Body, the priest says the following Fraction:",
+        "ar": "يقول الكاهن وهو يقسم الجسد المقدس:"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest",
+        "ar": "الكاهن"
+      },
+      "title": {
+        "en": "Fraction — Hosanna Sunday",
+        "ar": "قسمة أحد الشعانين",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "O Lord, our Lord, how wondrous has become Your name in all the earth,\nfor the greatness of Your beauty is exalted above the heavens.\nOut of the mouth of babes and nursing infants, You have prepared praise.\nPrepare also, O Lord, our souls for praising You, hymning You, blessing You, serving You, worshiping You, glorifying You, giving thanks to You, every day and every hour,\nthat we may confess to You and cry out to You, O holy Father, who is in the heavens, and say,",
+        "cop": "Ⲡϭⲟⲓⲥ Ⲡⲉⲛϭⲟⲓⲥ ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩϣ̀ⲫⲏⲣⲓ ⲁϥϣⲱⲡⲓ ⲛ̀ϫⲉ ⲡⲉⲕⲣⲁⲛ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ ⲧⲏⲣϥ.\nϪⲉ ⲁⲥϭⲓⲥⲓ ⲛ̀ϫⲉ ⲑ̀ⲙⲉⲧⲛⲓϣϯ ⲛ̀ⲧⲉ ⲧⲉⲕⲙⲉⲧⲥⲁⲓⲉ̀ ⲥⲁⲡ̀ϣⲱⲓ ⲛ̀ⲛⲓⲫⲏⲟⲩⲓ.\nⲈⲃⲟⲗϧⲉⲛ ⲣⲱⲟⲩ ⲛ̀ϩⲁⲛⲕⲟⲩϫⲓ ⲛ̀ⲁ̀ⲗⲱⲟⲩⲓ̀ ⲛⲉⲙ ⲛⲏⲉⲑⲟⲩⲉⲙϭⲓ ⲁⲕⲥⲉⲃⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ.\nⲤⲟⲃϯ ⲇⲉ ⲟⲛ Ⲡϭⲟⲓⲥ ⲛ̀ⲛⲏⲉ̀ⲧⲉ ⲛⲟⲩⲛ ⲙ̀ⲯⲩⲭⲏ: ⲉ̀ⲡ̀ϫⲓⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ ⲉ̀ⲉⲣϩⲩⲙⲛⲟⲥ ⲉ̀ⲣⲟⲕ: ⲉ̀ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ: ⲉ̀ϣⲉⲙϣⲓ ⲙ̀ⲙⲟⲕ: ⲉ̀ⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ: ⲉ̀ϯⲱ̀ⲟⲩ ⲛⲁⲕ: ⲉ̀ϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟⲧⲕ: ⲕⲁⲧⲁ ⲉ̀ϩⲟⲟⲩ ⲛⲓⲃⲉⲛ ⲛⲉⲙ ⲕⲁⲧⲁ ⲟⲩⲛⲟⲩ ⲛⲓⲃⲉⲛ.\nϨⲱⲥⲧⲉ ⲛ̀ⲧⲉⲛⲟⲩⲱⲛϩ ⲛⲁⲕ ⲉ̀ⲃⲟⲗ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛⲱϣ ⲉ̀ⲡ̀ϣⲱⲓ ϩⲁⲣⲟⲕ: Ⲫⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛϫⲟⲥ.",
+        "ar": "أيها الربُّ ربُّنا، مثلَ عجبٍ صارَ إسمُكَ على الأرضِ كلِّها.\nلأنه قد ارتَفَعَ عِظَمُ بهائِكَ فوقَ السمواتِ.\nمِنْ أفواهِ الأطفالِ والرُضْعَانِ هيَّأْتَ سُبحاً.\nفَهَيِّئْ أيضاً ياربُّ نفوسَنا لنسبِّحَكَ، ونرتلَ لكَ، ونباركَكَ، ونخدُمَكَ، ونسجُدَ لكَ، ونمجدَكَ، ونشكرَكَ كلَّ يومٍ وكلَّ ساعةٍ.\nلكي نعترفَ لكَ، ونصرُخَ نحوَكَ أيها الآبُ القدوسُ الذي في السمواتِ، ونقولَ:",
+        "ph_en": "Epshois Penchois emefriti enou-eshfiri afshopi enje pekran hijen pikahi tirf.\nJe asshisi enje ethmetnishti ente tekmetsaie sa-epshoi ennifiowi.\nEvolkhen row-ou enhankouji ena-low-oui nem niethouemshi aksevte pi-esmou.\nSovti ze on Epshois ennie-te noun emepsishi: e-epjinhos e-rok e-erhymnos e-rok: e-esmou e-rok: e-shemshi emmok: e-ou-osht emmok: e-ti-ow-ou nak: e-shepehmot entotk: kata e-hoou niven nem kata ounou niven.\nHoste entenou-onh nak e-vol: owoh entenosh e-epshoi harok: Fiot ethowav etkhen nifiowi: owoh entengos.",
+        "ph_ar": "إبشويس بين شويس إم اف ريتي إنواشفيرى افشوبى إنجى بيك ران هيجين بيكاهى تيرف.\nجى اسشيسى إنجى إثميتنيشتي إنتى تإك ميتساي إى ساابشوى إننيفياوي.\nيفولخين روؤ إنهانكوجى إن آ لوؤ إى نيم نييثويمشى اكسيفتى بي اسمو.\nسوفتي ذى ون إبشويس إنني إى تى نون إمبسيكى: إى ابجينهوس إى روك إى يرهيمنوس إى روك: إى اسمو إى روك: إى شيمشى إمموك: إى ووشت إمموك: إى تي إى وؤ ناك: إى شيباهموت إنتوتك: كاتا إى هوو نيفين نيم كاتا أونو نيفين.\nهوستى إنتينوونه ناك إى فول: أووه إنتينوش إى ابشوى هاروك: فيوت يثواف يتخين نيفياوي: أووه إنتينجوس.",
+        "ph": "Epshois Penchois emefriti enou-eshfiri afshopi enje pekran hijen pikahi tirf.\nJe asshisi enje ethmetnishti ente tekmetsaie sa-epshoi ennifiowi.\nEvolkhen row-ou enhankouji ena-low-oui nem niethouemshi aksevte pi-esmou.\nSovti ze on Epshois ennie-te noun emepsishi: e-epjinhos e-rok e-erhymnos e-rok: e-esmou e-rok: e-shemshi emmok: e-ou-osht emmok: e-ti-ow-ou nak: e-shepehmot entotk: kata e-hoou niven nem kata ounou niven.\nHoste entenou-onh nak e-vol: owoh entenosh e-epshoi harok: Fiot ethowav etkhen nifiowi: owoh entengos.\nإبشويس بين شويس إم اف ريتي إنواشفيرى افشوبى إنجى بيك ران هيجين بيكاهى تيرف.\nجى اسشيسى إنجى إثميتنيشتي إنتى تإك ميتساي إى ساابشوى إننيفياوي.\nيفولخين روؤ إنهانكوجى إن آ لوؤ إى نيم نييثويمشى اكسيفتى بي اسمو.\nسوفتي ذى ون إبشويس إنني إى تى نون إمبسيكى: إى ابجينهوس إى روك إى يرهيمنوس إى روك: إى اسمو إى روك: إى شيمشى إمموك: إى ووشت إمموك: إى تي إى وؤ ناك: إى شيباهموت إنتوتك: كاتا إى هوو نيفين نيم كاتا أونو نيفين.\nهوستى إنتينوونه ناك إى فول: أووه إنتينوش إى ابشوى هاروك: فيوت يثواف يتخين نيفياوي: أووه إنتينجوس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Fraction — Hosanna Sunday",
+            "ar": "قسمة أحد الشعانين"
+          },
+          "text": {
+            "en": "O Lord, our Lord, how wondrous has become Your name in all the earth,",
+            "cop": "Ⲡϭⲟⲓⲥ Ⲡⲉⲛϭⲟⲓⲥ ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩϣ̀ⲫⲏⲣⲓ ⲁϥϣⲱⲡⲓ ⲛ̀ϫⲉ ⲡⲉⲕⲣⲁⲛ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ ⲧⲏⲣϥ.",
+            "ar": "أيها الربُّ ربُّنا، مثلَ عجبٍ صارَ إسمُكَ على الأرضِ كلِّها.",
+            "ph_en": "Epshois Penchois emefriti enou-eshfiri afshopi enje pekran hijen pikahi tirf.",
+            "ph_ar": "إبشويس بين شويس إم اف ريتي إنواشفيرى افشوبى إنجى بيك ران هيجين بيكاهى تيرف.",
+            "ph": "Epshois Penchois emefriti enou-eshfiri afshopi enje pekran hijen pikahi tirf.\nإبشويس بين شويس إم اف ريتي إنواشفيرى افشوبى إنجى بيك ران هيجين بيكاهى تيرف."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Hosanna Sunday",
+            "ar": "قسمة أحد الشعانين"
+          },
+          "text": {
+            "en": "for the greatness of Your beauty is exalted above the heavens.",
+            "cop": "Ϫⲉ ⲁⲥϭⲓⲥⲓ ⲛ̀ϫⲉ ⲑ̀ⲙⲉⲧⲛⲓϣϯ ⲛ̀ⲧⲉ ⲧⲉⲕⲙⲉⲧⲥⲁⲓⲉ̀ ⲥⲁⲡ̀ϣⲱⲓ ⲛ̀ⲛⲓⲫⲏⲟⲩⲓ.",
+            "ar": "لأنه قد ارتَفَعَ عِظَمُ بهائِكَ فوقَ السمواتِ.",
+            "ph_en": "Je asshisi enje ethmetnishti ente tekmetsaie sa-epshoi ennifiowi.",
+            "ph_ar": "جى اسشيسى إنجى إثميتنيشتي إنتى تإك ميتساي إى ساابشوى إننيفياوي.",
+            "ph": "Je asshisi enje ethmetnishti ente tekmetsaie sa-epshoi ennifiowi.\nجى اسشيسى إنجى إثميتنيشتي إنتى تإك ميتساي إى ساابشوى إننيفياوي."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Hosanna Sunday",
+            "ar": "قسمة أحد الشعانين"
+          },
+          "text": {
+            "en": "Out of the mouth of babes and nursing infants, You have prepared praise.",
+            "cop": "Ⲉⲃⲟⲗϧⲉⲛ ⲣⲱⲟⲩ ⲛ̀ϩⲁⲛⲕⲟⲩϫⲓ ⲛ̀ⲁ̀ⲗⲱⲟⲩⲓ̀ ⲛⲉⲙ ⲛⲏⲉⲑⲟⲩⲉⲙϭⲓ ⲁⲕⲥⲉⲃⲧⲉ ⲡⲓⲥ̀ⲙⲟⲩ.",
+            "ar": "مِنْ أفواهِ الأطفالِ والرُضْعَانِ هيَّأْتَ سُبحاً.",
+            "ph_en": "Evolkhen row-ou enhankouji ena-low-oui nem niethouemshi aksevte pi-esmou.",
+            "ph_ar": "يفولخين روؤ إنهانكوجى إن آ لوؤ إى نيم نييثويمشى اكسيفتى بي اسمو.",
+            "ph": "Evolkhen row-ou enhankouji ena-low-oui nem niethouemshi aksevte pi-esmou.\nيفولخين روؤ إنهانكوجى إن آ لوؤ إى نيم نييثويمشى اكسيفتى بي اسمو."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Hosanna Sunday",
+            "ar": "قسمة أحد الشعانين"
+          },
+          "text": {
+            "en": "Prepare also, O Lord, our souls for praising You, hymning You, blessing You, serving You, worshiping You, glorifying You, giving thanks to You, every day and every hour,",
+            "cop": "Ⲥⲟⲃϯ ⲇⲉ ⲟⲛ Ⲡϭⲟⲓⲥ ⲛ̀ⲛⲏⲉ̀ⲧⲉ ⲛⲟⲩⲛ ⲙ̀ⲯⲩⲭⲏ: ⲉ̀ⲡ̀ϫⲓⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ ⲉ̀ⲉⲣϩⲩⲙⲛⲟⲥ ⲉ̀ⲣⲟⲕ: ⲉ̀ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ: ⲉ̀ϣⲉⲙϣⲓ ⲙ̀ⲙⲟⲕ: ⲉ̀ⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ: ⲉ̀ϯⲱ̀ⲟⲩ ⲛⲁⲕ: ⲉ̀ϣⲉⲡϩ̀ⲙⲟⲧ ⲛ̀ⲧⲟⲧⲕ: ⲕⲁⲧⲁ ⲉ̀ϩⲟⲟⲩ ⲛⲓⲃⲉⲛ ⲛⲉⲙ ⲕⲁⲧⲁ ⲟⲩⲛⲟⲩ ⲛⲓⲃⲉⲛ.",
+            "ar": "فَهَيِّئْ أيضاً ياربُّ نفوسَنا لنسبِّحَكَ، ونرتلَ لكَ، ونباركَكَ، ونخدُمَكَ، ونسجُدَ لكَ، ونمجدَكَ، ونشكرَكَ كلَّ يومٍ وكلَّ ساعةٍ.",
+            "ph_en": "Sovti ze on Epshois ennie-te noun emepsishi: e-epjinhos e-rok e-erhymnos e-rok: e-esmou e-rok: e-shemshi emmok: e-ou-osht emmok: e-ti-ow-ou nak: e-shepehmot entotk: kata e-hoou niven nem kata ounou niven.",
+            "ph_ar": "سوفتي ذى ون إبشويس إنني إى تى نون إمبسيكى: إى ابجينهوس إى روك إى يرهيمنوس إى روك: إى اسمو إى روك: إى شيمشى إمموك: إى ووشت إمموك: إى تي إى وؤ ناك: إى شيباهموت إنتوتك: كاتا إى هوو نيفين نيم كاتا أونو نيفين.",
+            "ph": "Sovti ze on Epshois ennie-te noun emepsishi: e-epjinhos e-rok e-erhymnos e-rok: e-esmou e-rok: e-shemshi emmok: e-ou-osht emmok: e-ti-ow-ou nak: e-shepehmot entotk: kata e-hoou niven nem kata ounou niven.\nسوفتي ذى ون إبشويس إنني إى تى نون إمبسيكى: إى ابجينهوس إى روك إى يرهيمنوس إى روك: إى اسمو إى روك: إى شيمشى إمموك: إى ووشت إمموك: إى تي إى وؤ ناك: إى شيباهموت إنتوتك: كاتا إى هوو نيفين نيم كاتا أونو نيفين."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Hosanna Sunday",
+            "ar": "قسمة أحد الشعانين"
+          },
+          "text": {
+            "en": "that we may confess to You and cry out to You, O holy Father, who is in the heavens, and say,",
+            "cop": "Ϩⲱⲥⲧⲉ ⲛ̀ⲧⲉⲛⲟⲩⲱⲛϩ ⲛⲁⲕ ⲉ̀ⲃⲟⲗ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛⲱϣ ⲉ̀ⲡ̀ϣⲱⲓ ϩⲁⲣⲟⲕ: Ⲫⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛϫⲟⲥ.",
+            "ar": "لكي نعترفَ لكَ، ونصرُخَ نحوَكَ أيها الآبُ القدوسُ الذي في السمواتِ، ونقولَ:",
+            "ph_en": "Hoste entenou-onh nak e-vol: owoh entenosh e-epshoi harok: Fiot ethowav etkhen nifiowi: owoh entengos.",
+            "ph_ar": "هوستى إنتينوونه ناك إى فول: أووه إنتينوش إى ابشوى هاروك: فيوت يثواف يتخين نيفياوي: أووه إنتينجوس.",
+            "ph": "Hoste entenou-onh nak e-vol: owoh entenosh e-epshoi harok: Fiot ethowav etkhen nifiowi: owoh entengos.\nهوستى إنتينوونه ناك إى فول: أووه إنتينوش إى ابشوى هاروك: فيوت يثواف يتخين نيفياوي: أووه إنتينجوس."
+          }
+        }
+      ]
+    }
+  ]
+}

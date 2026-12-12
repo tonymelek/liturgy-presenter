@@ -1,0 +1,379 @@
+{
+  "title": {
+    "en": "Fraction — Feast of the Cross",
+    "ar": "قسمة عيد الصليب"
+  },
+  "season": [
+    "cross_1",
+    "cross_2"
+  ],
+  "slot": "fraction",
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "While breaking the holy Body, the priest says the following Fraction:",
+        "ar": "يقول الكاهن وهو يقسم الجسد المقدس:"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest",
+        "ar": "الكاهن"
+      },
+      "title": {
+        "en": "Fraction — Feast of the Cross",
+        "ar": "قسمة عيد الصليب",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Thus truly the Logos of God suffered in the flesh, was slain, bowed on the Cross, and His soul parted from His body,\neven though His divinity never parted, either from His soul or from His body.\nHe was pierced with the spear in His side, out of which flowed blood and water for the forgiveness of the whole world; His body was smeared in them, and His soul came and was reunited with His body.\nIn place of sins which engulf the world, the Son died on the Cross and turned us from the way-of-life on the left to that on the right.\nHe made peace through the blood of His Cross, uniting and reconciling the heavenly with the earthly, the people with the peoples, and the soul with the body.\nAnd on the third day He rose from the tomb.\nOne is Immanuel, who is indivisible after the union, and undivided into two natures. Thus we believe, thus we confess, and thus we affirm that this Body belongs to this Blood, and this Blood belongs to this Body.\nYou are Christ our God, who was pierced in His side on Golgotha at Jerusalem for our sake.\nYou are the Lamb of God who takes away the sin of the world. Forgive our trespasses, and remit our sins, and make us stand at Your right-hand side.\nO God, the Father of our Lord Jesus Christ, who is blessed by the cherubim, hallowed by the seraphim, and exalted by thousands of thousands and ten thousand times ten thousand of rational servants;\nwho sanctifies and completes the gifts and the fruits that have been brought to You as a sweet savor; sanctify also all of our bodies, souls, and spirits,\nso that with a pure heart and an unashamed face, we may call upon You, O God, the Father who is in the heavens, and pray, saying,\nThus truly the Logos of God suffered in the flesh, was slain, bowed on the Cross, and His soul parted from His body,\neven though His divinity never parted, either from His soul or from His body.\nHe was pierced with the spear in His side, out of which flowed blood and water for the forgiveness of the whole world; His body was smeared in them, and His soul came and was reunited with His body.\nIn place of sins which engulf the world, the Son died on the Cross and turned us from the way-of-life on the left to that on the right.\nHe made peace through the blood of His Cross, uniting and reconciling the heavenly with the earthly, the people with the peoples, and the soul with the body.\nAnd on the third day He rose from the tomb.\nOne is Immanuel, who is indivisible after the union, and undivided into two natures. Thus we believe, thus we confess, and thus we affirm that this Body belongs to this Blood, and this Blood belongs to this Body.\nYou are Christ our God, who was pierced in His side on Golgotha at Jerusalem for our sake.\nYou are the Lamb of God who takes away the sin of the world. Forgive our trespasses, and remit our sins, and make us stand at Your right-hand side.\nO God, the Father of our Lord Jesus Christ, who is blessed by the cherubim, hallowed by the seraphim, and exalted by thousands of thousands and ten thousand times ten thousand of rational servants;\nwho sanctifies and completes the gifts and the fruits that have been brought to You as a sweet savor; sanctify also all of our bodies, souls, and spirits,\nso that with a pure heart and an unashamed face, we may call upon You, O God, the Father who is in the heavens, and pray, saying,",
+        "cop": "Ⲡⲁⲓⲣⲏϯ ⲁ̀ⲗⲏⲑⲱⲥ ⲁϥϣⲉⲡⲙ̀ⲕⲁϩ ⲛ̀ϫⲉ Ⲡⲥⲁϫⲓ ⲙ̀Ⲫⲛⲟⲩϯ ϧⲉⲛ ⲧ̀ⲥⲁⲣⲝ ⲟⲩⲟϩ ⲁⲩϧⲉⲗϧⲱⲗϥ: ⲁϥⲣⲉⲕ ϫⲱϥ ϩⲓϫⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁⲥⲫⲱⲣϫ ⲉ̀ⲃⲟⲗ ⲛ̀ϫⲉ ⲧⲉϥⲯⲩⲭⲏ ⲉ̀ⲡⲉϥⲥⲱⲙⲁ:\nⲈⲣⲉ ⲧⲉϥⲙⲉⲑⲛⲟⲩϯ ⲫⲱⲣϫ ⲉ̀ⲃⲟⲗ ⲁⲛ ⲉ̀ⲛⲉϩ ⲉ̀ⲧⲉϥⲯⲩⲭⲏ ⲟⲩⲇⲉ ⲡⲉϥⲥⲱⲙⲁ.\nⲀⲩⲑⲟⲕⲥϥ ϧⲉⲛ ⲡⲉϥⲥ̀ⲫⲓⲣ ϧⲉⲛ ϯⲗⲟⲅⲭⲏ: ⲟⲩⲟϩ ⲁⲩϧⲁϯ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧϥ ⲛ̀ϫⲉ ⲟⲩⲥ̀ⲛⲟϥ ⲛⲉⲙ ⲟⲩⲙⲱⲟⲩ: ⲉ̀ⲟⲩⲭⲱ ⲉ̀ⲃⲟⲗ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ: ⲟⲩⲟϩ ⲁⲩⲥⲉⲡ ⲡⲉϥⲥⲱⲙⲁ ⲛ̀ϧⲏⲧⲟⲩ: ⲟⲩⲟϩ ⲁⲥⲓ̀ ⲛ̀ϫⲉ ⲧⲉϥⲯⲩⲭⲏ ⲁⲥⲉⲣⲟⲩⲁⲓ ⲛⲉⲙ ⲡⲉϥⲥⲱⲙⲁ.\nⲚⲧ̀ϣⲉⲃⲓⲱ ⲇⲉ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲉⲧⲕⲱϯ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲁϥⲙⲟⲩ ⲛ̀ϫⲉ Ⲡϣⲏⲣⲓ ϩⲓⲧⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁϥⲧⲁⲥⲑⲟⲛ ⲉ̀ⲃⲟⲗ ϩⲁ ϯⲟⲓⲕⲟⲛⲟⲙⲓⲁ ⲑⲁ ϫⲁϭⲏ ⲉ̀ⲑⲁ ⲟⲩⲓ̀ⲛⲁⲙ.\nⲞⲩⲟϩ ⲁϥⲉⲣϩⲓⲣⲏⲛⲏ ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ ⲡⲓⲥ̀ⲛⲟϥ ⲛ̀ⲧⲉ ⲡⲉϥⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁϥⲉⲣ ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ ⲛ̀ⲟⲩⲁⲓ ⲛⲉⲙ ⲛⲁ ⲡ̀ⲕⲁϩⲓ: ⲟⲩⲟϩ ⲁϥϩⲟⲧⲡⲟⲩ ⲡⲓⲗⲁⲟⲥ ⲇⲉ ⲟⲛ ⲛⲉⲙ ⲛⲓⲗⲁⲟⲥ: ϯⲯⲩⲭⲏ ⲇⲉ ⲛⲉⲙ ⲡⲓⲥⲱⲙⲁ.\nⲞⲩⲟϩ ϧⲉⲛ ⲡⲓⲙⲁϩϣⲟⲙⲧ ⲛ̀ⲉ̀ϩⲟⲟⲩ ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲡⲓⲙ̀ϩⲁⲩ.\nⲞⲩⲁⲓ ⲡⲉ Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ: ⲟⲩⲟϩ ϥ̀ⲟⲓ ⲛ̀ⲁⲧⲫⲱⲣϫ ⲙⲉⲛⲉⲛⲥⲁ ϯⲙⲉⲧⲟⲩⲁⲓ: ⲟⲩⲟϩ ϥ̀ⲟⲓ ⲛ̀ⲁⲧⲫⲱϣ ⲉ̀ⲫⲩⲥⲓⲥ ⲥ̀ⲛⲟⲩϯ: ⲡⲁⲓⲣⲏϯ ⲧⲉⲛⲛⲁϩϯ ⲡⲁⲓⲣⲏϯ ⲧⲉⲛⲉⲣⲟ̀ⲙⲟⲗⲟⲅⲓⲛ: ⲕⲉ ⲡⲁⲗⲓⲛ ⲧⲉⲛⲛⲁϩϯ ϫⲉ ⲡⲁⲓⲥⲱⲙⲁ ⲫⲁ ⲡⲁⲓⲥ̀ⲛⲟϥ ⲡⲉ: ⲟⲩⲟϩ ⲡⲁⲓⲥ̀ⲛⲟϥ ⲫⲁ ⲡⲁⲓⲥⲱⲙⲁ ⲡⲉ.\nⲚⲑⲟⲕ ⲡⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ ⲉ̀ⲧⲁⲩⲑⲟⲕⲥϥ ϧⲉⲛ ⲡⲉϥⲥ̀ⲫⲓⲣ ⲥⲁⲡ̀ϣⲱⲓ ⲛ̀Ϯⲅⲟⲗⲅⲟⲑⲁ ϧⲉⲛ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ ⲉⲑⲃⲏⲧⲉⲛ.\nⲚⲑⲟⲕ ⲡⲉ ⲡⲓϩⲓⲏⲃ ⲛ̀ⲧⲉ Ⲫⲛⲟⲩϯ ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲛ̀ⲧⲉ ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲁ̀ⲣⲓⲥⲩⲛⲭⲱⲣⲓⲛ ⲛ̀ⲛⲉⲛⲡⲁⲣⲁⲡⲧⲱⲙⲁ ⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲉⲛⲛⲟⲃⲓ: ⲟⲩⲟϩ ⲙⲁⲧⲁϩⲟⲛ ⲉ̀ⲣⲁⲧⲉⲛ ⲥⲁⲟⲩⲓⲛⲁⲙ ⲙ̀ⲙⲟⲕ.\nⲪⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲙ̀Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲫⲏⲉ̀ⲧⲉ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ ⲥⲉⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ: ⲟⲩⲟϩ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲥⲉⲣⲁⲫⲓⲙ ⲥⲉⲉⲣⲁ̀ⲅⲓⲁⲍⲓⲛ ⲙ̀ⲙⲟϥ: ⲟⲩⲟϩ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲁ̀ⲛⲁⲛϣⲟ ⲛ̀ϣⲟ ⲛⲉⲙ ⲛⲓⲁⲛⲁⲛⲑ̀ⲃⲁ ⲛ̀ⲑ̀ⲃⲁ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥϣⲉⲙϣⲓ ⲛ̀ⲗⲟⲅⲓⲕⲟⲛ ⲥⲉϭⲁⲥϥ.\nⲪⲏⲉ̀ⲧⲉⲣⲁ̀ⲅⲓⲁⲍⲓⲛ ⲟⲩⲟϩ ⲉⲧϫⲱⲕ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲓⲇⲱⲣⲟⲛ ⲛⲉⲙ ⲛⲓⲕⲁⲣⲡⲟⲥ ⲉⲧⲁⲩⲉ̀ⲛⲟⲩ ⲛⲁⲕ: ⲉ̀ⲟⲩⲥ̀ⲑⲟⲓ ⲛ̀ⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ: ⲁ̀ⲣⲓⲁ̀ⲅⲓⲁⲍⲓⲛ ⲟⲛ ⲛ̀ⲛⲉⲛⲥⲱⲙⲁ ⲛⲉⲙ ⲛⲉⲛⲯⲩⲭⲏ ⲛⲉⲙ ⲛⲉⲛⲡ̀ⲛⲉⲩⲙⲁ ⲧⲏⲣⲉⲛ.\nϨⲓⲛⲁ ϧⲉⲛ ⲟⲩϩⲏⲧ ⲉϥⲟⲩⲁⲃ: ⲛⲉⲙ ⲟⲩϩⲟ ⲛ̀ⲁⲧϭⲓϣⲓⲡⲓ: ⲛ̀ⲧⲉⲛⲙⲟⲩϯ ⲉ̀ⲣⲟⲕ Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛⲉⲣⲡ̀ⲣⲟⲥⲉⲩⲭⲉⲥⲑⲉ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ:\nⲠⲁⲓⲣⲏϯ ⲁ̀ⲗⲏⲑⲱⲥ ⲁϥϣⲉⲡⲙ̀ⲕⲁϩ ⲛ̀ϫⲉ Ⲡⲥⲁϫⲓ ⲙ̀Ⲫⲛⲟⲩϯ ϧⲉⲛ ⲧ̀ⲥⲁⲣⲝ ⲟⲩⲟϩ ⲁⲩϧⲉⲗϧⲱⲗϥ: ⲁϥⲣⲉⲕ ϫⲱϥ ϩⲓϫⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁⲥⲫⲱⲣϫ ⲉ̀ⲃⲟⲗ ⲛ̀ϫⲉ ⲧⲉϥⲯⲩⲭⲏ ⲉ̀ⲡⲉϥⲥⲱⲙⲁ:\nⲈⲣⲉ ⲧⲉϥⲙⲉⲑⲛⲟⲩϯ ⲫⲱⲣϫ ⲉ̀ⲃⲟⲗ ⲁⲛ ⲉ̀ⲛⲉϩ ⲉ̀ⲧⲉϥⲯⲩⲭⲏ ⲟⲩⲇⲉ ⲡⲉϥⲥⲱⲙⲁ.\nⲀⲩⲑⲟⲕⲥϥ ϧⲉⲛ ⲡⲉϥⲥ̀ⲫⲓⲣ ϧⲉⲛ ϯⲗⲟⲅⲭⲏ: ⲟⲩⲟϩ ⲁⲩϧⲁϯ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧϥ ⲛ̀ϫⲉ ⲟⲩⲥ̀ⲛⲟϥ ⲛⲉⲙ ⲟⲩⲙⲱⲟⲩ: ⲉ̀ⲟⲩⲭⲱ ⲉ̀ⲃⲟⲗ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ: ⲟⲩⲟϩ ⲁⲩⲥⲉⲡ ⲡⲉϥⲥⲱⲙⲁ ⲛ̀ϧⲏⲧⲟⲩ: ⲟⲩⲟϩ ⲁⲥⲓ̀ ⲛ̀ϫⲉ ⲧⲉϥⲯⲩⲭⲏ ⲁⲥⲉⲣⲟⲩⲁⲓ ⲛⲉⲙ ⲡⲉϥⲥⲱⲙⲁ.\nⲚⲧ̀ϣⲉⲃⲓⲱ ⲇⲉ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲉⲧⲕⲱϯ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲁϥⲙⲟⲩ ⲛ̀ϫⲉ Ⲡϣⲏⲣⲓ ϩⲓⲧⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁϥⲧⲁⲥⲑⲟⲛ ⲉ̀ⲃⲟⲗ ϩⲁ ϯⲟⲓⲕⲟⲛⲟⲙⲓⲁ ⲑⲁ ϫⲁϭⲏ ⲉ̀ⲑⲁ ⲟⲩⲓ̀ⲛⲁⲙ.\nⲞⲩⲟϩ ⲁϥⲉⲣϩⲓⲣⲏⲛⲏ ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ ⲡⲓⲥ̀ⲛⲟϥ ⲛ̀ⲧⲉ ⲡⲉϥⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁϥⲉⲣ ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ ⲛ̀ⲟⲩⲁⲓ ⲛⲉⲙ ⲛⲁ ⲡ̀ⲕⲁϩⲓ: ⲟⲩⲟϩ ⲁϥϩⲟⲧⲡⲟⲩ ⲡⲓⲗⲁⲟⲥ ⲇⲉ ⲟⲛ ⲛⲉⲙ ⲛⲓⲗⲁⲟⲥ: ϯⲯⲩⲭⲏ ⲇⲉ ⲛⲉⲙ ⲡⲓⲥⲱⲙⲁ.\nⲞⲩⲟϩ ϧⲉⲛ ⲡⲓⲙⲁϩϣⲟⲙⲧ ⲛ̀ⲉ̀ϩⲟⲟⲩ ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲡⲓⲙ̀ϩⲁⲩ.\nⲞⲩⲁⲓ ⲡⲉ Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ: ⲟⲩⲟϩ ϥ̀ⲟⲓ ⲛ̀ⲁⲧⲫⲱⲣϫ ⲙⲉⲛⲉⲛⲥⲁ ϯⲙⲉⲧⲟⲩⲁⲓ: ⲟⲩⲟϩ ϥ̀ⲟⲓ ⲛ̀ⲁⲧⲫⲱϣ ⲉ̀ⲫⲩⲥⲓⲥ ⲥ̀ⲛⲟⲩϯ: ⲡⲁⲓⲣⲏϯ ⲧⲉⲛⲛⲁϩϯ ⲡⲁⲓⲣⲏϯ ⲧⲉⲛⲉⲣⲟ̀ⲙⲟⲗⲟⲅⲓⲛ: ⲕⲉ ⲡⲁⲗⲓⲛ ⲧⲉⲛⲛⲁϩϯ ϫⲉ ⲡⲁⲓⲥⲱⲙⲁ ⲫⲁ ⲡⲁⲓⲥ̀ⲛⲟϥ ⲡⲉ: ⲟⲩⲟϩ ⲡⲁⲓⲥ̀ⲛⲟϥ ⲫⲁ ⲡⲁⲓⲥⲱⲙⲁ ⲡⲉ.\nⲚⲑⲟⲕ ⲡⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ ⲉ̀ⲧⲁⲩⲑⲟⲕⲥϥ ϧⲉⲛ ⲡⲉϥⲥ̀ⲫⲓⲣ ⲥⲁⲡ̀ϣⲱⲓ ⲛ̀Ϯⲅⲟⲗⲅⲟⲑⲁ ϧⲉⲛ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ ⲉⲑⲃⲏⲧⲉⲛ.\nⲚⲑⲟⲕ ⲡⲉ ⲡⲓϩⲓⲏⲃ ⲛ̀ⲧⲉ Ⲫⲛⲟⲩϯ ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲛ̀ⲧⲉ ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲁ̀ⲣⲓⲥⲩⲛⲭⲱⲣⲓⲛ ⲛ̀ⲛⲉⲛⲡⲁⲣⲁⲡⲧⲱⲙⲁ ⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲉⲛⲛⲟⲃⲓ: ⲟⲩⲟϩ ⲙⲁⲧⲁϩⲟⲛ ⲉ̀ⲣⲁⲧⲉⲛ ⲥⲁⲟⲩⲓⲛⲁⲙ ⲙ̀ⲙⲟⲕ.\nⲪⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲙ̀Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲫⲏⲉ̀ⲧⲉ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ ⲥⲉⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ: ⲟⲩⲟϩ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲥⲉⲣⲁⲫⲓⲙ ⲥⲉⲉⲣⲁ̀ⲅⲓⲁⲍⲓⲛ ⲙ̀ⲙⲟϥ: ⲟⲩⲟϩ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲁ̀ⲛⲁⲛϣⲟ ⲛ̀ϣⲟ ⲛⲉⲙ ⲛⲓⲁⲛⲁⲛⲑ̀ⲃⲁ ⲛ̀ⲑ̀ⲃⲁ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥϣⲉⲙϣⲓ ⲛ̀ⲗⲟⲅⲓⲕⲟⲛ ⲥⲉϭⲁⲥϥ.\nⲪⲏⲉ̀ⲧⲉⲣⲁ̀ⲅⲓⲁⲍⲓⲛ ⲟⲩⲟϩ ⲉⲧϫⲱⲕ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲓⲇⲱⲣⲟⲛ ⲛⲉⲙ ⲛⲓⲕⲁⲣⲡⲟⲥ ⲉⲧⲁⲩⲉ̀ⲛⲟⲩ ⲛⲁⲕ: ⲉ̀ⲟⲩⲥ̀ⲑⲟⲓ ⲛ̀ⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ: ⲁ̀ⲣⲓⲁ̀ⲅⲓⲁⲍⲓⲛ ⲟⲛ ⲛ̀ⲛⲉⲛⲥⲱⲙⲁ ⲛⲉⲙ ⲛⲉⲛⲯⲩⲭⲏ ⲛⲉⲙ ⲛⲉⲛⲡ̀ⲛⲉⲩⲙⲁ ⲧⲏⲣⲉⲛ.\nϨⲓⲛⲁ ϧⲉⲛ ⲟⲩϩⲏⲧ ⲉϥⲟⲩⲁⲃ: ⲛⲉⲙ ⲟⲩϩⲟ ⲛ̀ⲁⲧϭⲓϣⲓⲡⲓ: ⲛ̀ⲧⲉⲛⲙⲟⲩϯ ⲉ̀ⲣⲟⲕ Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛⲉⲣⲡ̀ⲣⲟⲥⲉⲩⲭⲉⲥⲑⲉ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ:",
+        "ar": "هكذا بالحقيقةِ تألم كلمةُ اللهِ بالجسدِ وذُبِحَ وانحنَى بالصليبِ وانفَصَلَتْ نفسُهُ مِن جسدِهِ،\nإذ لاهوتُهُ لم يَنفَصلْ قَطُّ لا من نفسِهِ ولا من جَسَدِهِ.\nوطُعِنَ في جَنبِهِ بالحربَةِ، وجَرَى مِنهُ دمٌ وماءٌ غفراناً لكلِّ العالمِ. وتخَضَّبَ بهِما جسدُهُ، وأتَتْ نفسُهُ واتَّحَدَتْ بجسدِهِ.\nوعِوَضَ الخطيةِ المحيطةِ بالعالمِ، ماتَ الابنُ بالصليبِ. ورَدَّنا مِن التدبيرِ الشماليِّ إلى اليمينيِّ.\nوأمَّنَ بدمِ صليبِهِ ووَحَّدَ وألَّفَ السمائيينَ معَ الأرضيينَ، والشعبَ مع الشعوبِ، والنفسَ مع الجسدِ.\nوفي اليومِ الثالثِ قامَ من القبرِ.\nواحدٌ هو عمانوئيلُ، وغيرُ مفترِقٍ مِن بعدِ الاتحادِ، وغيرُ منقسِمٍ إلى طبيعتينِ، هكذا نؤمِنُ، وهكذا نعترِفُ، وهكذا نصدِّقُ، أن هذا الجسدَ لهذا الدمِ وهذا الدمَ لهذا الجسدِ.\nأنتَ هو المسيحُ إلهُنا الذي طُعِنَ في جنبِهِ فوق الجلجلَةِ بأورشليمَ لأجلِنا.\nأنتَ هو حملُ اللهِ الحاملُ خطيةِ العالمِ. اغفِرْ ذنوبَنا واترُكْ خطايانا، وأَقِمْنا عن جانِبِكَ اليمينِ.\nيا اللهُ أبا ربِّنا يسوعَ المسيحِ الذي من الكاروبيمِ يتبارَكُ، ومن السارافيمِ يتقدَّسُ، ومن ألوفِ ألوفِ وربواتِ ربواتِ الخدامِ الناطقين يتعظمُ.\nالذي يقدسُ ويكملُ القرابينَ والأثمارِ التي قُدِّمَتْ لكَ رائحةً لذيذةً، قدِّس أيضاً أجسَادَنا وأنفسَنا وأرواحَنا كُلَّنا.\nلكي بقلبٍ طاهرٍ ووجهٍ غيرِ مخزيٍّ ندعوكَ يا اللهُ الآبُ السماويُّ، ونُصَلِّي قائلين:\nهكذا بالحقيقةِ تألم كلمةُ اللهِ بالجسدِ وذُبِحَ وانحنَى بالصليبِ وانفَصَلَتْ نفسُهُ مِن جسدِهِ،\nإذ لاهوتُهُ لم يَنفَصلْ قَطُّ لا من نفسِهِ ولا من جَسَدِهِ.\nوطُعِنَ في جَنبِهِ بالحربَةِ، وجَرَى مِنهُ دمٌ وماءٌ غفراناً لكلِّ العالمِ. وتخَضَّبَ بهِما جسدُهُ، وأتَتْ نفسُهُ واتَّحَدَتْ بجسدِهِ.\nوعِوَضَ الخطيةِ المحيطةِ بالعالمِ، ماتَ الابنُ بالصليبِ. ورَدَّنا مِن التدبيرِ الشماليِّ إلى اليمينيِّ.\nوأمَّنَ بدمِ صليبِهِ ووَحَّدَ وألَّفَ السمائيينَ معَ الأرضيينَ، والشعبَ مع الشعوبِ، والنفسَ مع الجسدِ.\nوفي اليومِ الثالثِ قامَ من القبرِ.\nواحدٌ هو عمانوئيلُ، وغيرُ مفترِقٍ مِن بعدِ الاتحادِ، وغيرُ منقسِمٍ إلى طبيعتينِ، هكذا نؤمِنُ، وهكذا نعترِفُ، وهكذا نصدِّقُ، أن هذا الجسدَ لهذا الدمِ وهذا الدمَ لهذا الجسدِ.\nأنتَ هو المسيحُ إلهُنا الذي طُعِنَ في جنبِهِ فوق الجلجلَةِ بأورشليمَ لأجلِنا.\nأنتَ هو حملُ اللهِ الحاملُ خطيةِ العالمِ. اغفِرْ ذنوبَنا واترُكْ خطايانا، وأَقِمْنا عن جانِبِكَ اليمينِ.\nيا اللهُ أبا ربِّنا يسوعَ المسيحِ الذي من الكاروبيمِ يتبارَكُ، ومن السارافيمِ يتقدَّسُ، ومن ألوفِ ألوفِ وربواتِ ربواتِ الخدامِ الناطقين يتعظمُ.\nالذي يقدسُ ويكملُ القرابينَ والأثمارِ التي قُدِّمَتْ لكَ رائحةً لذيذةً، قدِّس أيضاً أجسَادَنا وأنفسَنا وأرواحَنا كُلَّنا.\nلكي بقلبٍ طاهرٍ ووجهٍ غيرِ مخزيٍّ ندعوكَ يا اللهُ الآبُ السماويُّ، ونُصَلِّي قائلين:",
+        "ph_en": "Pairiti a-lithos afshepemkah enje Psaji emFnouti khen etsarks owoh avkhelkholf: afrek gof hijen pi-estavros: owoh asforj e-vol enje tefepsishi e-pefsoma:\nEre tefmethnouti forj e-vol an e-neh e-tefepsishi ouze pefsoma.\nAvthoksf khen pefesfir khen tilogki: owoh avkhati e-vol enkhitf enje ou-esnof nem oumow-ou: e-ouko e-vol empikosmos tirf: owoh avsep pefsoma enkhitou: owoh asi enje tefepsishi aserowai nem pefsoma.\nNetshevio ze emefnovi etkoti empikosmos afmou enje Pshiri hiten pi-estavros: owoh aftasthon e-vol ha tioikonomia tha gachi e-tha owinam.\nOwoh aferhirini e-volhiten pi-esnof ente pefestavros: owoh afer na nifiowi enowai nem na epkahi: owoh afhotpou pilaos ze on nem nilaos: tiepsishi ze nem pisoma.\nOwoh khen pimahshomt ene-hoou aftonf e-volkhen pi-emhav.\nOwai pe Emmanouil: owoh efoi enatforj menensa timetowai: owoh efoi enatfosh e-fysis esnouti: pairiti tennahti pairiti tenero-mologin: ke palin tennahti je paisoma fa pai-esnof pe: owoh pai-esnof fa paisoma pe.\nNthok pe Pikhrestos Pennouti e-tavthoksf khen pefesfir sa-epshoi enTigolgotha khen Ierousalim ethviten.\nNthok pe pihiiv ente Efnouti fieto-li emefnovi ente pikosmos: a-risynkorin ennenparaptoma ko e-vol ennennovi: owoh matahon e-raten saowinam emmok.\nEfnouti Fiot emPenchois Iisous Pikhrestos: fie-te e-vol hiten nikerouvim se-esmou e-rof: owoh e-vol hiten niserafim seera-giazin emmof: owoh e-vol hiten nia-nansho ensho nem niananethva enethva ente nirefshemshi enlogikon setshasf.\nFie-tera-giazin owoh etgok e-vol ennidoron nem nikarpos etave-nou nak: e-ou-esthoi enesthoinoufi: a-ria-giazin on ennensoma nem nenepsishi nem nenepnevma tiren.\nHina khen ouhit efowav: nem ouho enatshishipi: entenmouti e-rok Efnouti Fiot etkhen nifiowi: owoh entenereprosevkesthe engo emmos:\nPairiti a-lithos afshepemkah enje Psaji emFnouti khen etsarks owoh avkhelkholf: afrek gof hijen pi-estavros: owoh asforj e-vol enje tefepsishi e-pefsoma:\nEre tefmethnouti forj e-vol an e-neh e-tefepsishi ouze pefsoma.\nAvthoksf khen pefesfir khen tilogki: owoh avkhati e-vol enkhitf enje ou-esnof nem oumow-ou: e-ouko e-vol empikosmos tirf: owoh avsep pefsoma enkhitou: owoh asi enje tefepsishi aserowai nem pefsoma.\nNetshevio ze emefnovi etkoti empikosmos afmou enje Pshiri hiten pi-estavros: owoh aftasthon e-vol ha tioikonomia tha gachi e-tha owinam.\nOwoh aferhirini e-volhiten pi-esnof ente pefestavros: owoh afer na nifiowi enowai nem na epkahi: owoh afhotpou pilaos ze on nem nilaos: tiepsishi ze nem pisoma.\nOwoh khen pimahshomt ene-hoou aftonf e-volkhen pi-emhav.\nOwai pe Emmanouil: owoh efoi enatforj menensa timetowai: owoh efoi enatfosh e-fysis esnouti: pairiti tennahti pairiti tenero-mologin: ke palin tennahti je paisoma fa pai-esnof pe: owoh pai-esnof fa paisoma pe.\nNthok pe Pikhrestos Pennouti e-tavthoksf khen pefesfir sa-epshoi enTigolgotha khen Ierousalim ethviten.\nNthok pe pihiiv ente Efnouti fieto-li emefnovi ente pikosmos: a-risynkorin ennenparaptoma ko e-vol ennennovi: owoh matahon e-raten saowinam emmok.\nEfnouti Fiot emPenchois Iisous Pikhrestos: fie-te e-vol hiten nikerouvim se-esmou e-rof: owoh e-vol hiten niserafim seera-giazin emmof: owoh e-vol hiten nia-nansho ensho nem niananethva enethva ente nirefshemshi enlogikon setshasf.\nFie-tera-giazin owoh etgok e-vol ennidoron nem nikarpos etave-nou nak: e-ou-esthoi enesthoinoufi: a-ria-giazin on ennensoma nem nenepsishi nem nenepnevma tiren.\nHina khen ouhit efowav: nem ouho enatshishipi: entenmouti e-rok Efnouti Fiot etkhen nifiowi: owoh entenereprosevkesthe engo emmos:",
+        "ph_ar": "بايريتي آ ليثوس افشيبامكاه إنجى بساجى إم اف نوتي خين إتساركس أووه افخيلخولف: افريك جوف هيجين بي إستافروس: أووه اسفورج إى فول إنجى تإف بسيكى إى بيف سوما:\nيرى تإف ميثنوتي فورج إى فول ان إى نيه إى تإف بسيكى أوذى بيف سوما.\nافثوكسف خين بيف اسفير خين تيلوغكى: أووه افخاتي إى فول إنخيتف إنجى أواسنوف نيم أوموؤ: إى وكو إى فول إمبي كوسموس تيرف: أووه افسيب بيف سوما إنخيتو: أووه اس إى إنجى تإف بسيكى اسيرواى نيم بيف سوما.\nناتشيفيو ذى إم اف نوفى يتكوتي إمبي كوسموس افمو إنجى بشيرى هيتين بي إستافروس: أووه افتاسثون إى فول ها تيويكونوميا ثا جاتشى إى ثا اوينام.\nأووه افيرهيرينى إى فولهيتين بي اسنوف إنتى بيف إستافروس: أووه افير نا نيفياوي إنواى نيم نا إبكاهى: أووه افهوتبو بيلاوس ذى ون نيم نيلاوس: تيبسيكى ذى نيم بي سوما.\nأووه خين بيماهشومت إن إى هوو افتونف إى فولخين بيامهاف.\nأواى بى يممانويل: أووه إفوى إناتفورج مينينسا تيميتواى: أووه إفوى إناتفوش إى فيسيس إسنوتي: بايريتي تينناهتي بايريتي تينيرو مولوغين: كى بالين تينناهتي جى بايسوما فا باياسنوف بى: أووه باياسنوف فا بايسوما بى.\nنثوك بى بي اخرستوس بين نوتي إى تافثوكسف خين بيف اسفير ساابشوى إنتيغولغوثا خين ييروساليم يثفيتين.\nنثوك بى بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إنتى بيكوسموس: آ ريسينكورين إننينبارابتوما كو إى فول إننيننوفى: أووه ماتاهون إى راتين سااوينام إمموك.\nإفنوتي فيوت إمبين شويس ييسوس بي اخرستوس: في إى تى إى فول هيتين نيكيروفيم سياسمو إى روف: أووه إى فول هيتين نيسيرافيم سيير آ غيازين إمموف: أووه إى فول هيتين ني آ نانشو إنشو نيم نياناناثفا إناثفا إنتى نيرإف شيمشى إنلوغيكون سيتشاسف.\nفي إى تير آ غيازين أووه يتجوك إى فول إننيدورون نيم نيكاربوس يتاف إى نو ناك: إى واسثوى إناسثوينوفى: آ ري آ غيازين ون إننينسوما نيم نينبسيكى نيم نينابنيفما تيرين.\nهينا خين أوهيت إف واف: نيم أوهو إناتشيشيبى: إنتينموتي إى روك إفنوتي فيوت يتخين نيفياوي: أووه إنتينيرابروسيفكيسثى ينجو إمموس:\nبايريتي آ ليثوس افشيبامكاه إنجى بساجى إم اف نوتي خين إتساركس أووه افخيلخولف: افريك جوف هيجين بي إستافروس: أووه اسفورج إى فول إنجى تإف بسيكى إى بيف سوما:\nيرى تإف ميثنوتي فورج إى فول ان إى نيه إى تإف بسيكى أوذى بيف سوما.\nافثوكسف خين بيف اسفير خين تيلوغكى: أووه افخاتي إى فول إنخيتف إنجى أواسنوف نيم أوموؤ: إى وكو إى فول إمبي كوسموس تيرف: أووه افسيب بيف سوما إنخيتو: أووه اس إى إنجى تإف بسيكى اسيرواى نيم بيف سوما.\nناتشيفيو ذى إم اف نوفى يتكوتي إمبي كوسموس افمو إنجى بشيرى هيتين بي إستافروس: أووه افتاسثون إى فول ها تيويكونوميا ثا جاتشى إى ثا اوينام.\nأووه افيرهيرينى إى فولهيتين بي اسنوف إنتى بيف إستافروس: أووه افير نا نيفياوي إنواى نيم نا إبكاهى: أووه افهوتبو بيلاوس ذى ون نيم نيلاوس: تيبسيكى ذى نيم بي سوما.\nأووه خين بيماهشومت إن إى هوو افتونف إى فولخين بيامهاف.\nأواى بى يممانويل: أووه إفوى إناتفورج مينينسا تيميتواى: أووه إفوى إناتفوش إى فيسيس إسنوتي: بايريتي تينناهتي بايريتي تينيرو مولوغين: كى بالين تينناهتي جى بايسوما فا باياسنوف بى: أووه باياسنوف فا بايسوما بى.\nنثوك بى بي اخرستوس بين نوتي إى تافثوكسف خين بيف اسفير ساابشوى إنتيغولغوثا خين ييروساليم يثفيتين.\nنثوك بى بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إنتى بيكوسموس: آ ريسينكورين إننينبارابتوما كو إى فول إننيننوفى: أووه ماتاهون إى راتين سااوينام إمموك.\nإفنوتي فيوت إمبين شويس ييسوس بي اخرستوس: في إى تى إى فول هيتين نيكيروفيم سياسمو إى روف: أووه إى فول هيتين نيسيرافيم سيير آ غيازين إمموف: أووه إى فول هيتين ني آ نانشو إنشو نيم نياناناثفا إناثفا إنتى نيرإف شيمشى إنلوغيكون سيتشاسف.\nفي إى تير آ غيازين أووه يتجوك إى فول إننيدورون نيم نيكاربوس يتاف إى نو ناك: إى واسثوى إناسثوينوفى: آ ري آ غيازين ون إننينسوما نيم نينبسيكى نيم نينابنيفما تيرين.\nهينا خين أوهيت إف واف: نيم أوهو إناتشيشيبى: إنتينموتي إى روك إفنوتي فيوت يتخين نيفياوي: أووه إنتينيرابروسيفكيسثى ينجو إمموس:",
+        "ph": "Pairiti a-lithos afshepemkah enje Psaji emFnouti khen etsarks owoh avkhelkholf: afrek gof hijen pi-estavros: owoh asforj e-vol enje tefepsishi e-pefsoma:\nEre tefmethnouti forj e-vol an e-neh e-tefepsishi ouze pefsoma.\nAvthoksf khen pefesfir khen tilogki: owoh avkhati e-vol enkhitf enje ou-esnof nem oumow-ou: e-ouko e-vol empikosmos tirf: owoh avsep pefsoma enkhitou: owoh asi enje tefepsishi aserowai nem pefsoma.\nNetshevio ze emefnovi etkoti empikosmos afmou enje Pshiri hiten pi-estavros: owoh aftasthon e-vol ha tioikonomia tha gachi e-tha owinam.\nOwoh aferhirini e-volhiten pi-esnof ente pefestavros: owoh afer na nifiowi enowai nem na epkahi: owoh afhotpou pilaos ze on nem nilaos: tiepsishi ze nem pisoma.\nOwoh khen pimahshomt ene-hoou aftonf e-volkhen pi-emhav.\nOwai pe Emmanouil: owoh efoi enatforj menensa timetowai: owoh efoi enatfosh e-fysis esnouti: pairiti tennahti pairiti tenero-mologin: ke palin tennahti je paisoma fa pai-esnof pe: owoh pai-esnof fa paisoma pe.\nNthok pe Pikhrestos Pennouti e-tavthoksf khen pefesfir sa-epshoi enTigolgotha khen Ierousalim ethviten.\nNthok pe pihiiv ente Efnouti fieto-li emefnovi ente pikosmos: a-risynkorin ennenparaptoma ko e-vol ennennovi: owoh matahon e-raten saowinam emmok.\nEfnouti Fiot emPenchois Iisous Pikhrestos: fie-te e-vol hiten nikerouvim se-esmou e-rof: owoh e-vol hiten niserafim seera-giazin emmof: owoh e-vol hiten nia-nansho ensho nem niananethva enethva ente nirefshemshi enlogikon setshasf.\nFie-tera-giazin owoh etgok e-vol ennidoron nem nikarpos etave-nou nak: e-ou-esthoi enesthoinoufi: a-ria-giazin on ennensoma nem nenepsishi nem nenepnevma tiren.\nHina khen ouhit efowav: nem ouho enatshishipi: entenmouti e-rok Efnouti Fiot etkhen nifiowi: owoh entenereprosevkesthe engo emmos:\nPairiti a-lithos afshepemkah enje Psaji emFnouti khen etsarks owoh avkhelkholf: afrek gof hijen pi-estavros: owoh asforj e-vol enje tefepsishi e-pefsoma:\nEre tefmethnouti forj e-vol an e-neh e-tefepsishi ouze pefsoma.\nAvthoksf khen pefesfir khen tilogki: owoh avkhati e-vol enkhitf enje ou-esnof nem oumow-ou: e-ouko e-vol empikosmos tirf: owoh avsep pefsoma enkhitou: owoh asi enje tefepsishi aserowai nem pefsoma.\nNetshevio ze emefnovi etkoti empikosmos afmou enje Pshiri hiten pi-estavros: owoh aftasthon e-vol ha tioikonomia tha gachi e-tha owinam.\nOwoh aferhirini e-volhiten pi-esnof ente pefestavros: owoh afer na nifiowi enowai nem na epkahi: owoh afhotpou pilaos ze on nem nilaos: tiepsishi ze nem pisoma.\nOwoh khen pimahshomt ene-hoou aftonf e-volkhen pi-emhav.\nOwai pe Emmanouil: owoh efoi enatforj menensa timetowai: owoh efoi enatfosh e-fysis esnouti: pairiti tennahti pairiti tenero-mologin: ke palin tennahti je paisoma fa pai-esnof pe: owoh pai-esnof fa paisoma pe.\nNthok pe Pikhrestos Pennouti e-tavthoksf khen pefesfir sa-epshoi enTigolgotha khen Ierousalim ethviten.\nNthok pe pihiiv ente Efnouti fieto-li emefnovi ente pikosmos: a-risynkorin ennenparaptoma ko e-vol ennennovi: owoh matahon e-raten saowinam emmok.\nEfnouti Fiot emPenchois Iisous Pikhrestos: fie-te e-vol hiten nikerouvim se-esmou e-rof: owoh e-vol hiten niserafim seera-giazin emmof: owoh e-vol hiten nia-nansho ensho nem niananethva enethva ente nirefshemshi enlogikon setshasf.\nFie-tera-giazin owoh etgok e-vol ennidoron nem nikarpos etave-nou nak: e-ou-esthoi enesthoinoufi: a-ria-giazin on ennensoma nem nenepsishi nem nenepnevma tiren.\nHina khen ouhit efowav: nem ouho enatshishipi: entenmouti e-rok Efnouti Fiot etkhen nifiowi: owoh entenereprosevkesthe engo emmos:\nبايريتي آ ليثوس افشيبامكاه إنجى بساجى إم اف نوتي خين إتساركس أووه افخيلخولف: افريك جوف هيجين بي إستافروس: أووه اسفورج إى فول إنجى تإف بسيكى إى بيف سوما:\nيرى تإف ميثنوتي فورج إى فول ان إى نيه إى تإف بسيكى أوذى بيف سوما.\nافثوكسف خين بيف اسفير خين تيلوغكى: أووه افخاتي إى فول إنخيتف إنجى أواسنوف نيم أوموؤ: إى وكو إى فول إمبي كوسموس تيرف: أووه افسيب بيف سوما إنخيتو: أووه اس إى إنجى تإف بسيكى اسيرواى نيم بيف سوما.\nناتشيفيو ذى إم اف نوفى يتكوتي إمبي كوسموس افمو إنجى بشيرى هيتين بي إستافروس: أووه افتاسثون إى فول ها تيويكونوميا ثا جاتشى إى ثا اوينام.\nأووه افيرهيرينى إى فولهيتين بي اسنوف إنتى بيف إستافروس: أووه افير نا نيفياوي إنواى نيم نا إبكاهى: أووه افهوتبو بيلاوس ذى ون نيم نيلاوس: تيبسيكى ذى نيم بي سوما.\nأووه خين بيماهشومت إن إى هوو افتونف إى فولخين بيامهاف.\nأواى بى يممانويل: أووه إفوى إناتفورج مينينسا تيميتواى: أووه إفوى إناتفوش إى فيسيس إسنوتي: بايريتي تينناهتي بايريتي تينيرو مولوغين: كى بالين تينناهتي جى بايسوما فا باياسنوف بى: أووه باياسنوف فا بايسوما بى.\nنثوك بى بي اخرستوس بين نوتي إى تافثوكسف خين بيف اسفير ساابشوى إنتيغولغوثا خين ييروساليم يثفيتين.\nنثوك بى بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إنتى بيكوسموس: آ ريسينكورين إننينبارابتوما كو إى فول إننيننوفى: أووه ماتاهون إى راتين سااوينام إمموك.\nإفنوتي فيوت إمبين شويس ييسوس بي اخرستوس: في إى تى إى فول هيتين نيكيروفيم سياسمو إى روف: أووه إى فول هيتين نيسيرافيم سيير آ غيازين إمموف: أووه إى فول هيتين ني آ نانشو إنشو نيم نياناناثفا إناثفا إنتى نيرإف شيمشى إنلوغيكون سيتشاسف.\nفي إى تير آ غيازين أووه يتجوك إى فول إننيدورون نيم نيكاربوس يتاف إى نو ناك: إى واسثوى إناسثوينوفى: آ ري آ غيازين ون إننينسوما نيم نينبسيكى نيم نينابنيفما تيرين.\nهينا خين أوهيت إف واف: نيم أوهو إناتشيشيبى: إنتينموتي إى روك إفنوتي فيوت يتخين نيفياوي: أووه إنتينيرابروسيفكيسثى ينجو إمموس:\nبايريتي آ ليثوس افشيبامكاه إنجى بساجى إم اف نوتي خين إتساركس أووه افخيلخولف: افريك جوف هيجين بي إستافروس: أووه اسفورج إى فول إنجى تإف بسيكى إى بيف سوما:\nيرى تإف ميثنوتي فورج إى فول ان إى نيه إى تإف بسيكى أوذى بيف سوما.\nافثوكسف خين بيف اسفير خين تيلوغكى: أووه افخاتي إى فول إنخيتف إنجى أواسنوف نيم أوموؤ: إى وكو إى فول إمبي كوسموس تيرف: أووه افسيب بيف سوما إنخيتو: أووه اس إى إنجى تإف بسيكى اسيرواى نيم بيف سوما.\nناتشيفيو ذى إم اف نوفى يتكوتي إمبي كوسموس افمو إنجى بشيرى هيتين بي إستافروس: أووه افتاسثون إى فول ها تيويكونوميا ثا جاتشى إى ثا اوينام.\nأووه افيرهيرينى إى فولهيتين بي اسنوف إنتى بيف إستافروس: أووه افير نا نيفياوي إنواى نيم نا إبكاهى: أووه افهوتبو بيلاوس ذى ون نيم نيلاوس: تيبسيكى ذى نيم بي سوما.\nأووه خين بيماهشومت إن إى هوو افتونف إى فولخين بيامهاف.\nأواى بى يممانويل: أووه إفوى إناتفورج مينينسا تيميتواى: أووه إفوى إناتفوش إى فيسيس إسنوتي: بايريتي تينناهتي بايريتي تينيرو مولوغين: كى بالين تينناهتي جى بايسوما فا باياسنوف بى: أووه باياسنوف فا بايسوما بى.\nنثوك بى بي اخرستوس بين نوتي إى تافثوكسف خين بيف اسفير ساابشوى إنتيغولغوثا خين ييروساليم يثفيتين.\nنثوك بى بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إنتى بيكوسموس: آ ريسينكورين إننينبارابتوما كو إى فول إننيننوفى: أووه ماتاهون إى راتين سااوينام إمموك.\nإفنوتي فيوت إمبين شويس ييسوس بي اخرستوس: في إى تى إى فول هيتين نيكيروفيم سياسمو إى روف: أووه إى فول هيتين نيسيرافيم سيير آ غيازين إمموف: أووه إى فول هيتين ني آ نانشو إنشو نيم نياناناثفا إناثفا إنتى نيرإف شيمشى إنلوغيكون سيتشاسف.\nفي إى تير آ غيازين أووه يتجوك إى فول إننيدورون نيم نيكاربوس يتاف إى نو ناك: إى واسثوى إناسثوينوفى: آ ري آ غيازين ون إننينسوما نيم نينبسيكى نيم نينابنيفما تيرين.\nهينا خين أوهيت إف واف: نيم أوهو إناتشيشيبى: إنتينموتي إى روك إفنوتي فيوت يتخين نيفياوي: أووه إنتينيرابروسيفكيسثى ينجو إمموس:"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "Thus truly the Logos of God suffered in the flesh, was slain, bowed on the Cross, and His soul parted from His body,",
+            "cop": "Ⲡⲁⲓⲣⲏϯ ⲁ̀ⲗⲏⲑⲱⲥ ⲁϥϣⲉⲡⲙ̀ⲕⲁϩ ⲛ̀ϫⲉ Ⲡⲥⲁϫⲓ ⲙ̀Ⲫⲛⲟⲩϯ ϧⲉⲛ ⲧ̀ⲥⲁⲣⲝ ⲟⲩⲟϩ ⲁⲩϧⲉⲗϧⲱⲗϥ: ⲁϥⲣⲉⲕ ϫⲱϥ ϩⲓϫⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁⲥⲫⲱⲣϫ ⲉ̀ⲃⲟⲗ ⲛ̀ϫⲉ ⲧⲉϥⲯⲩⲭⲏ ⲉ̀ⲡⲉϥⲥⲱⲙⲁ:",
+            "ar": "هكذا بالحقيقةِ تألم كلمةُ اللهِ بالجسدِ وذُبِحَ وانحنَى بالصليبِ وانفَصَلَتْ نفسُهُ مِن جسدِهِ،",
+            "ph_en": "Pairiti a-lithos afshepemkah enje Psaji emFnouti khen etsarks owoh avkhelkholf: afrek gof hijen pi-estavros: owoh asforj e-vol enje tefepsishi e-pefsoma:",
+            "ph_ar": "بايريتي آ ليثوس افشيبامكاه إنجى بساجى إم اف نوتي خين إتساركس أووه افخيلخولف: افريك جوف هيجين بي إستافروس: أووه اسفورج إى فول إنجى تإف بسيكى إى بيف سوما:",
+            "ph": "Pairiti a-lithos afshepemkah enje Psaji emFnouti khen etsarks owoh avkhelkholf: afrek gof hijen pi-estavros: owoh asforj e-vol enje tefepsishi e-pefsoma:\nبايريتي آ ليثوس افشيبامكاه إنجى بساجى إم اف نوتي خين إتساركس أووه افخيلخولف: افريك جوف هيجين بي إستافروس: أووه اسفورج إى فول إنجى تإف بسيكى إى بيف سوما:"
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "even though His divinity never parted, either from His soul or from His body.",
+            "cop": "Ⲉⲣⲉ ⲧⲉϥⲙⲉⲑⲛⲟⲩϯ ⲫⲱⲣϫ ⲉ̀ⲃⲟⲗ ⲁⲛ ⲉ̀ⲛⲉϩ ⲉ̀ⲧⲉϥⲯⲩⲭⲏ ⲟⲩⲇⲉ ⲡⲉϥⲥⲱⲙⲁ.",
+            "ar": "إذ لاهوتُهُ لم يَنفَصلْ قَطُّ لا من نفسِهِ ولا من جَسَدِهِ.",
+            "ph_en": "Ere tefmethnouti forj e-vol an e-neh e-tefepsishi ouze pefsoma.",
+            "ph_ar": "يرى تإف ميثنوتي فورج إى فول ان إى نيه إى تإف بسيكى أوذى بيف سوما.",
+            "ph": "Ere tefmethnouti forj e-vol an e-neh e-tefepsishi ouze pefsoma.\nيرى تإف ميثنوتي فورج إى فول ان إى نيه إى تإف بسيكى أوذى بيف سوما."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "He was pierced with the spear in His side, out of which flowed blood and water for the forgiveness of the whole world; His body was smeared in them, and His soul came and was reunited with His body.",
+            "cop": "Ⲁⲩⲑⲟⲕⲥϥ ϧⲉⲛ ⲡⲉϥⲥ̀ⲫⲓⲣ ϧⲉⲛ ϯⲗⲟⲅⲭⲏ: ⲟⲩⲟϩ ⲁⲩϧⲁϯ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧϥ ⲛ̀ϫⲉ ⲟⲩⲥ̀ⲛⲟϥ ⲛⲉⲙ ⲟⲩⲙⲱⲟⲩ: ⲉ̀ⲟⲩⲭⲱ ⲉ̀ⲃⲟⲗ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ: ⲟⲩⲟϩ ⲁⲩⲥⲉⲡ ⲡⲉϥⲥⲱⲙⲁ ⲛ̀ϧⲏⲧⲟⲩ: ⲟⲩⲟϩ ⲁⲥⲓ̀ ⲛ̀ϫⲉ ⲧⲉϥⲯⲩⲭⲏ ⲁⲥⲉⲣⲟⲩⲁⲓ ⲛⲉⲙ ⲡⲉϥⲥⲱⲙⲁ.",
+            "ar": "وطُعِنَ في جَنبِهِ بالحربَةِ، وجَرَى مِنهُ دمٌ وماءٌ غفراناً لكلِّ العالمِ. وتخَضَّبَ بهِما جسدُهُ، وأتَتْ نفسُهُ واتَّحَدَتْ بجسدِهِ.",
+            "ph_en": "Avthoksf khen pefesfir khen tilogki: owoh avkhati e-vol enkhitf enje ou-esnof nem oumow-ou: e-ouko e-vol empikosmos tirf: owoh avsep pefsoma enkhitou: owoh asi enje tefepsishi aserowai nem pefsoma.",
+            "ph_ar": "افثوكسف خين بيف اسفير خين تيلوغكى: أووه افخاتي إى فول إنخيتف إنجى أواسنوف نيم أوموؤ: إى وكو إى فول إمبي كوسموس تيرف: أووه افسيب بيف سوما إنخيتو: أووه اس إى إنجى تإف بسيكى اسيرواى نيم بيف سوما.",
+            "ph": "Avthoksf khen pefesfir khen tilogki: owoh avkhati e-vol enkhitf enje ou-esnof nem oumow-ou: e-ouko e-vol empikosmos tirf: owoh avsep pefsoma enkhitou: owoh asi enje tefepsishi aserowai nem pefsoma.\nافثوكسف خين بيف اسفير خين تيلوغكى: أووه افخاتي إى فول إنخيتف إنجى أواسنوف نيم أوموؤ: إى وكو إى فول إمبي كوسموس تيرف: أووه افسيب بيف سوما إنخيتو: أووه اس إى إنجى تإف بسيكى اسيرواى نيم بيف سوما."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "In place of sins which engulf the world, the Son died on the Cross and turned us from the way-of-life on the left to that on the right.",
+            "cop": "Ⲛⲧ̀ϣⲉⲃⲓⲱ ⲇⲉ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲉⲧⲕⲱϯ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲁϥⲙⲟⲩ ⲛ̀ϫⲉ Ⲡϣⲏⲣⲓ ϩⲓⲧⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁϥⲧⲁⲥⲑⲟⲛ ⲉ̀ⲃⲟⲗ ϩⲁ ϯⲟⲓⲕⲟⲛⲟⲙⲓⲁ ⲑⲁ ϫⲁϭⲏ ⲉ̀ⲑⲁ ⲟⲩⲓ̀ⲛⲁⲙ.",
+            "ar": "وعِوَضَ الخطيةِ المحيطةِ بالعالمِ، ماتَ الابنُ بالصليبِ. ورَدَّنا مِن التدبيرِ الشماليِّ إلى اليمينيِّ.",
+            "ph_en": "Netshevio ze emefnovi etkoti empikosmos afmou enje Pshiri hiten pi-estavros: owoh aftasthon e-vol ha tioikonomia tha gachi e-tha owinam.",
+            "ph_ar": "ناتشيفيو ذى إم اف نوفى يتكوتي إمبي كوسموس افمو إنجى بشيرى هيتين بي إستافروس: أووه افتاسثون إى فول ها تيويكونوميا ثا جاتشى إى ثا اوينام.",
+            "ph": "Netshevio ze emefnovi etkoti empikosmos afmou enje Pshiri hiten pi-estavros: owoh aftasthon e-vol ha tioikonomia tha gachi e-tha owinam.\nناتشيفيو ذى إم اف نوفى يتكوتي إمبي كوسموس افمو إنجى بشيرى هيتين بي إستافروس: أووه افتاسثون إى فول ها تيويكونوميا ثا جاتشى إى ثا اوينام."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "He made peace through the blood of His Cross, uniting and reconciling the heavenly with the earthly, the people with the peoples, and the soul with the body.",
+            "cop": "Ⲟⲩⲟϩ ⲁϥⲉⲣϩⲓⲣⲏⲛⲏ ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ ⲡⲓⲥ̀ⲛⲟϥ ⲛ̀ⲧⲉ ⲡⲉϥⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁϥⲉⲣ ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ ⲛ̀ⲟⲩⲁⲓ ⲛⲉⲙ ⲛⲁ ⲡ̀ⲕⲁϩⲓ: ⲟⲩⲟϩ ⲁϥϩⲟⲧⲡⲟⲩ ⲡⲓⲗⲁⲟⲥ ⲇⲉ ⲟⲛ ⲛⲉⲙ ⲛⲓⲗⲁⲟⲥ: ϯⲯⲩⲭⲏ ⲇⲉ ⲛⲉⲙ ⲡⲓⲥⲱⲙⲁ.",
+            "ar": "وأمَّنَ بدمِ صليبِهِ ووَحَّدَ وألَّفَ السمائيينَ معَ الأرضيينَ، والشعبَ مع الشعوبِ، والنفسَ مع الجسدِ.",
+            "ph_en": "Owoh aferhirini e-volhiten pi-esnof ente pefestavros: owoh afer na nifiowi enowai nem na epkahi: owoh afhotpou pilaos ze on nem nilaos: tiepsishi ze nem pisoma.",
+            "ph_ar": "أووه افيرهيرينى إى فولهيتين بي اسنوف إنتى بيف إستافروس: أووه افير نا نيفياوي إنواى نيم نا إبكاهى: أووه افهوتبو بيلاوس ذى ون نيم نيلاوس: تيبسيكى ذى نيم بي سوما.",
+            "ph": "Owoh aferhirini e-volhiten pi-esnof ente pefestavros: owoh afer na nifiowi enowai nem na epkahi: owoh afhotpou pilaos ze on nem nilaos: tiepsishi ze nem pisoma.\nأووه افيرهيرينى إى فولهيتين بي اسنوف إنتى بيف إستافروس: أووه افير نا نيفياوي إنواى نيم نا إبكاهى: أووه افهوتبو بيلاوس ذى ون نيم نيلاوس: تيبسيكى ذى نيم بي سوما."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "And on the third day He rose from the tomb.",
+            "cop": "Ⲟⲩⲟϩ ϧⲉⲛ ⲡⲓⲙⲁϩϣⲟⲙⲧ ⲛ̀ⲉ̀ϩⲟⲟⲩ ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲡⲓⲙ̀ϩⲁⲩ.",
+            "ar": "وفي اليومِ الثالثِ قامَ من القبرِ.",
+            "ph_en": "Owoh khen pimahshomt ene-hoou aftonf e-volkhen pi-emhav.",
+            "ph_ar": "أووه خين بيماهشومت إن إى هوو افتونف إى فولخين بيامهاف.",
+            "ph": "Owoh khen pimahshomt ene-hoou aftonf e-volkhen pi-emhav.\nأووه خين بيماهشومت إن إى هوو افتونف إى فولخين بيامهاف."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "One is Immanuel, who is indivisible after the union, and undivided into two natures. Thus we believe, thus we confess, and thus we affirm that this Body belongs to this Blood, and this Blood belongs to this Body.",
+            "cop": "Ⲟⲩⲁⲓ ⲡⲉ Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ: ⲟⲩⲟϩ ϥ̀ⲟⲓ ⲛ̀ⲁⲧⲫⲱⲣϫ ⲙⲉⲛⲉⲛⲥⲁ ϯⲙⲉⲧⲟⲩⲁⲓ: ⲟⲩⲟϩ ϥ̀ⲟⲓ ⲛ̀ⲁⲧⲫⲱϣ ⲉ̀ⲫⲩⲥⲓⲥ ⲥ̀ⲛⲟⲩϯ: ⲡⲁⲓⲣⲏϯ ⲧⲉⲛⲛⲁϩϯ ⲡⲁⲓⲣⲏϯ ⲧⲉⲛⲉⲣⲟ̀ⲙⲟⲗⲟⲅⲓⲛ: ⲕⲉ ⲡⲁⲗⲓⲛ ⲧⲉⲛⲛⲁϩϯ ϫⲉ ⲡⲁⲓⲥⲱⲙⲁ ⲫⲁ ⲡⲁⲓⲥ̀ⲛⲟϥ ⲡⲉ: ⲟⲩⲟϩ ⲡⲁⲓⲥ̀ⲛⲟϥ ⲫⲁ ⲡⲁⲓⲥⲱⲙⲁ ⲡⲉ.",
+            "ar": "واحدٌ هو عمانوئيلُ، وغيرُ مفترِقٍ مِن بعدِ الاتحادِ، وغيرُ منقسِمٍ إلى طبيعتينِ، هكذا نؤمِنُ، وهكذا نعترِفُ، وهكذا نصدِّقُ، أن هذا الجسدَ لهذا الدمِ وهذا الدمَ لهذا الجسدِ.",
+            "ph_en": "Owai pe Emmanouil: owoh efoi enatforj menensa timetowai: owoh efoi enatfosh e-fysis esnouti: pairiti tennahti pairiti tenero-mologin: ke palin tennahti je paisoma fa pai-esnof pe: owoh pai-esnof fa paisoma pe.",
+            "ph_ar": "أواى بى يممانويل: أووه إفوى إناتفورج مينينسا تيميتواى: أووه إفوى إناتفوش إى فيسيس إسنوتي: بايريتي تينناهتي بايريتي تينيرو مولوغين: كى بالين تينناهتي جى بايسوما فا باياسنوف بى: أووه باياسنوف فا بايسوما بى.",
+            "ph": "Owai pe Emmanouil: owoh efoi enatforj menensa timetowai: owoh efoi enatfosh e-fysis esnouti: pairiti tennahti pairiti tenero-mologin: ke palin tennahti je paisoma fa pai-esnof pe: owoh pai-esnof fa paisoma pe.\nأواى بى يممانويل: أووه إفوى إناتفورج مينينسا تيميتواى: أووه إفوى إناتفوش إى فيسيس إسنوتي: بايريتي تينناهتي بايريتي تينيرو مولوغين: كى بالين تينناهتي جى بايسوما فا باياسنوف بى: أووه باياسنوف فا بايسوما بى."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "You are Christ our God, who was pierced in His side on Golgotha at Jerusalem for our sake.",
+            "cop": "Ⲛⲑⲟⲕ ⲡⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ ⲉ̀ⲧⲁⲩⲑⲟⲕⲥϥ ϧⲉⲛ ⲡⲉϥⲥ̀ⲫⲓⲣ ⲥⲁⲡ̀ϣⲱⲓ ⲛ̀Ϯⲅⲟⲗⲅⲟⲑⲁ ϧⲉⲛ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ ⲉⲑⲃⲏⲧⲉⲛ.",
+            "ar": "أنتَ هو المسيحُ إلهُنا الذي طُعِنَ في جنبِهِ فوق الجلجلَةِ بأورشليمَ لأجلِنا.",
+            "ph_en": "Nthok pe Pikhrestos Pennouti e-tavthoksf khen pefesfir sa-epshoi enTigolgotha khen Ierousalim ethviten.",
+            "ph_ar": "نثوك بى بي اخرستوس بين نوتي إى تافثوكسف خين بيف اسفير ساابشوى إنتيغولغوثا خين ييروساليم يثفيتين.",
+            "ph": "Nthok pe Pikhrestos Pennouti e-tavthoksf khen pefesfir sa-epshoi enTigolgotha khen Ierousalim ethviten.\nنثوك بى بي اخرستوس بين نوتي إى تافثوكسف خين بيف اسفير ساابشوى إنتيغولغوثا خين ييروساليم يثفيتين."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "You are the Lamb of God who takes away the sin of the world. Forgive our trespasses, and remit our sins, and make us stand at Your right-hand side.",
+            "cop": "Ⲛⲑⲟⲕ ⲡⲉ ⲡⲓϩⲓⲏⲃ ⲛ̀ⲧⲉ Ⲫⲛⲟⲩϯ ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲛ̀ⲧⲉ ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲁ̀ⲣⲓⲥⲩⲛⲭⲱⲣⲓⲛ ⲛ̀ⲛⲉⲛⲡⲁⲣⲁⲡⲧⲱⲙⲁ ⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲉⲛⲛⲟⲃⲓ: ⲟⲩⲟϩ ⲙⲁⲧⲁϩⲟⲛ ⲉ̀ⲣⲁⲧⲉⲛ ⲥⲁⲟⲩⲓⲛⲁⲙ ⲙ̀ⲙⲟⲕ.",
+            "ar": "أنتَ هو حملُ اللهِ الحاملُ خطيةِ العالمِ. اغفِرْ ذنوبَنا واترُكْ خطايانا، وأَقِمْنا عن جانِبِكَ اليمينِ.",
+            "ph_en": "Nthok pe pihiiv ente Efnouti fieto-li emefnovi ente pikosmos: a-risynkorin ennenparaptoma ko e-vol ennennovi: owoh matahon e-raten saowinam emmok.",
+            "ph_ar": "نثوك بى بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إنتى بيكوسموس: آ ريسينكورين إننينبارابتوما كو إى فول إننيننوفى: أووه ماتاهون إى راتين سااوينام إمموك.",
+            "ph": "Nthok pe pihiiv ente Efnouti fieto-li emefnovi ente pikosmos: a-risynkorin ennenparaptoma ko e-vol ennennovi: owoh matahon e-raten saowinam emmok.\nنثوك بى بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إنتى بيكوسموس: آ ريسينكورين إننينبارابتوما كو إى فول إننيننوفى: أووه ماتاهون إى راتين سااوينام إمموك."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "O God, the Father of our Lord Jesus Christ, who is blessed by the cherubim, hallowed by the seraphim, and exalted by thousands of thousands and ten thousand times ten thousand of rational servants;",
+            "cop": "Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲙ̀Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲫⲏⲉ̀ⲧⲉ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ ⲥⲉⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ: ⲟⲩⲟϩ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲥⲉⲣⲁⲫⲓⲙ ⲥⲉⲉⲣⲁ̀ⲅⲓⲁⲍⲓⲛ ⲙ̀ⲙⲟϥ: ⲟⲩⲟϩ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲁ̀ⲛⲁⲛϣⲟ ⲛ̀ϣⲟ ⲛⲉⲙ ⲛⲓⲁⲛⲁⲛⲑ̀ⲃⲁ ⲛ̀ⲑ̀ⲃⲁ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥϣⲉⲙϣⲓ ⲛ̀ⲗⲟⲅⲓⲕⲟⲛ ⲥⲉϭⲁⲥϥ.",
+            "ar": "يا اللهُ أبا ربِّنا يسوعَ المسيحِ الذي من الكاروبيمِ يتبارَكُ، ومن السارافيمِ يتقدَّسُ، ومن ألوفِ ألوفِ وربواتِ ربواتِ الخدامِ الناطقين يتعظمُ.",
+            "ph_en": "Efnouti Fiot emPenchois Iisous Pikhrestos: fie-te e-vol hiten nikerouvim se-esmou e-rof: owoh e-vol hiten niserafim seera-giazin emmof: owoh e-vol hiten nia-nansho ensho nem niananethva enethva ente nirefshemshi enlogikon setshasf.",
+            "ph_ar": "إفنوتي فيوت إمبين شويس ييسوس بي اخرستوس: في إى تى إى فول هيتين نيكيروفيم سياسمو إى روف: أووه إى فول هيتين نيسيرافيم سيير آ غيازين إمموف: أووه إى فول هيتين ني آ نانشو إنشو نيم نياناناثفا إناثفا إنتى نيرإف شيمشى إنلوغيكون سيتشاسف.",
+            "ph": "Efnouti Fiot emPenchois Iisous Pikhrestos: fie-te e-vol hiten nikerouvim se-esmou e-rof: owoh e-vol hiten niserafim seera-giazin emmof: owoh e-vol hiten nia-nansho ensho nem niananethva enethva ente nirefshemshi enlogikon setshasf.\nإفنوتي فيوت إمبين شويس ييسوس بي اخرستوس: في إى تى إى فول هيتين نيكيروفيم سياسمو إى روف: أووه إى فول هيتين نيسيرافيم سيير آ غيازين إمموف: أووه إى فول هيتين ني آ نانشو إنشو نيم نياناناثفا إناثفا إنتى نيرإف شيمشى إنلوغيكون سيتشاسف."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "who sanctifies and completes the gifts and the fruits that have been brought to You as a sweet savor; sanctify also all of our bodies, souls, and spirits,",
+            "cop": "Ⲫⲏⲉ̀ⲧⲉⲣⲁ̀ⲅⲓⲁⲍⲓⲛ ⲟⲩⲟϩ ⲉⲧϫⲱⲕ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲓⲇⲱⲣⲟⲛ ⲛⲉⲙ ⲛⲓⲕⲁⲣⲡⲟⲥ ⲉⲧⲁⲩⲉ̀ⲛⲟⲩ ⲛⲁⲕ: ⲉ̀ⲟⲩⲥ̀ⲑⲟⲓ ⲛ̀ⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ: ⲁ̀ⲣⲓⲁ̀ⲅⲓⲁⲍⲓⲛ ⲟⲛ ⲛ̀ⲛⲉⲛⲥⲱⲙⲁ ⲛⲉⲙ ⲛⲉⲛⲯⲩⲭⲏ ⲛⲉⲙ ⲛⲉⲛⲡ̀ⲛⲉⲩⲙⲁ ⲧⲏⲣⲉⲛ.",
+            "ar": "الذي يقدسُ ويكملُ القرابينَ والأثمارِ التي قُدِّمَتْ لكَ رائحةً لذيذةً، قدِّس أيضاً أجسَادَنا وأنفسَنا وأرواحَنا كُلَّنا.",
+            "ph_en": "Fie-tera-giazin owoh etgok e-vol ennidoron nem nikarpos etave-nou nak: e-ou-esthoi enesthoinoufi: a-ria-giazin on ennensoma nem nenepsishi nem nenepnevma tiren.",
+            "ph_ar": "في إى تير آ غيازين أووه يتجوك إى فول إننيدورون نيم نيكاربوس يتاف إى نو ناك: إى واسثوى إناسثوينوفى: آ ري آ غيازين ون إننينسوما نيم نينبسيكى نيم نينابنيفما تيرين.",
+            "ph": "Fie-tera-giazin owoh etgok e-vol ennidoron nem nikarpos etave-nou nak: e-ou-esthoi enesthoinoufi: a-ria-giazin on ennensoma nem nenepsishi nem nenepnevma tiren.\nفي إى تير آ غيازين أووه يتجوك إى فول إننيدورون نيم نيكاربوس يتاف إى نو ناك: إى واسثوى إناسثوينوفى: آ ري آ غيازين ون إننينسوما نيم نينبسيكى نيم نينابنيفما تيرين."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "so that with a pure heart and an unashamed face, we may call upon You, O God, the Father who is in the heavens, and pray, saying,",
+            "cop": "Ϩⲓⲛⲁ ϧⲉⲛ ⲟⲩϩⲏⲧ ⲉϥⲟⲩⲁⲃ: ⲛⲉⲙ ⲟⲩϩⲟ ⲛ̀ⲁⲧϭⲓϣⲓⲡⲓ: ⲛ̀ⲧⲉⲛⲙⲟⲩϯ ⲉ̀ⲣⲟⲕ Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛⲉⲣⲡ̀ⲣⲟⲥⲉⲩⲭⲉⲥⲑⲉ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ:",
+            "ar": "لكي بقلبٍ طاهرٍ ووجهٍ غيرِ مخزيٍّ ندعوكَ يا اللهُ الآبُ السماويُّ، ونُصَلِّي قائلين:",
+            "ph_en": "Hina khen ouhit efowav: nem ouho enatshishipi: entenmouti e-rok Efnouti Fiot etkhen nifiowi: owoh entenereprosevkesthe engo emmos:",
+            "ph_ar": "هينا خين أوهيت إف واف: نيم أوهو إناتشيشيبى: إنتينموتي إى روك إفنوتي فيوت يتخين نيفياوي: أووه إنتينيرابروسيفكيسثى ينجو إمموس:",
+            "ph": "Hina khen ouhit efowav: nem ouho enatshishipi: entenmouti e-rok Efnouti Fiot etkhen nifiowi: owoh entenereprosevkesthe engo emmos:\nهينا خين أوهيت إف واف: نيم أوهو إناتشيشيبى: إنتينموتي إى روك إفنوتي فيوت يتخين نيفياوي: أووه إنتينيرابروسيفكيسثى ينجو إمموس:"
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "Thus truly the Logos of God suffered in the flesh, was slain, bowed on the Cross, and His soul parted from His body,",
+            "cop": "Ⲡⲁⲓⲣⲏϯ ⲁ̀ⲗⲏⲑⲱⲥ ⲁϥϣⲉⲡⲙ̀ⲕⲁϩ ⲛ̀ϫⲉ Ⲡⲥⲁϫⲓ ⲙ̀Ⲫⲛⲟⲩϯ ϧⲉⲛ ⲧ̀ⲥⲁⲣⲝ ⲟⲩⲟϩ ⲁⲩϧⲉⲗϧⲱⲗϥ: ⲁϥⲣⲉⲕ ϫⲱϥ ϩⲓϫⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁⲥⲫⲱⲣϫ ⲉ̀ⲃⲟⲗ ⲛ̀ϫⲉ ⲧⲉϥⲯⲩⲭⲏ ⲉ̀ⲡⲉϥⲥⲱⲙⲁ:",
+            "ar": "هكذا بالحقيقةِ تألم كلمةُ اللهِ بالجسدِ وذُبِحَ وانحنَى بالصليبِ وانفَصَلَتْ نفسُهُ مِن جسدِهِ،",
+            "ph_en": "Pairiti a-lithos afshepemkah enje Psaji emFnouti khen etsarks owoh avkhelkholf: afrek gof hijen pi-estavros: owoh asforj e-vol enje tefepsishi e-pefsoma:",
+            "ph_ar": "بايريتي آ ليثوس افشيبامكاه إنجى بساجى إم اف نوتي خين إتساركس أووه افخيلخولف: افريك جوف هيجين بي إستافروس: أووه اسفورج إى فول إنجى تإف بسيكى إى بيف سوما:",
+            "ph": "Pairiti a-lithos afshepemkah enje Psaji emFnouti khen etsarks owoh avkhelkholf: afrek gof hijen pi-estavros: owoh asforj e-vol enje tefepsishi e-pefsoma:\nبايريتي آ ليثوس افشيبامكاه إنجى بساجى إم اف نوتي خين إتساركس أووه افخيلخولف: افريك جوف هيجين بي إستافروس: أووه اسفورج إى فول إنجى تإف بسيكى إى بيف سوما:"
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "even though His divinity never parted, either from His soul or from His body.",
+            "cop": "Ⲉⲣⲉ ⲧⲉϥⲙⲉⲑⲛⲟⲩϯ ⲫⲱⲣϫ ⲉ̀ⲃⲟⲗ ⲁⲛ ⲉ̀ⲛⲉϩ ⲉ̀ⲧⲉϥⲯⲩⲭⲏ ⲟⲩⲇⲉ ⲡⲉϥⲥⲱⲙⲁ.",
+            "ar": "إذ لاهوتُهُ لم يَنفَصلْ قَطُّ لا من نفسِهِ ولا من جَسَدِهِ.",
+            "ph_en": "Ere tefmethnouti forj e-vol an e-neh e-tefepsishi ouze pefsoma.",
+            "ph_ar": "يرى تإف ميثنوتي فورج إى فول ان إى نيه إى تإف بسيكى أوذى بيف سوما.",
+            "ph": "Ere tefmethnouti forj e-vol an e-neh e-tefepsishi ouze pefsoma.\nيرى تإف ميثنوتي فورج إى فول ان إى نيه إى تإف بسيكى أوذى بيف سوما."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "He was pierced with the spear in His side, out of which flowed blood and water for the forgiveness of the whole world; His body was smeared in them, and His soul came and was reunited with His body.",
+            "cop": "Ⲁⲩⲑⲟⲕⲥϥ ϧⲉⲛ ⲡⲉϥⲥ̀ⲫⲓⲣ ϧⲉⲛ ϯⲗⲟⲅⲭⲏ: ⲟⲩⲟϩ ⲁⲩϧⲁϯ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏⲧϥ ⲛ̀ϫⲉ ⲟⲩⲥ̀ⲛⲟϥ ⲛⲉⲙ ⲟⲩⲙⲱⲟⲩ: ⲉ̀ⲟⲩⲭⲱ ⲉ̀ⲃⲟⲗ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲧⲏⲣϥ: ⲟⲩⲟϩ ⲁⲩⲥⲉⲡ ⲡⲉϥⲥⲱⲙⲁ ⲛ̀ϧⲏⲧⲟⲩ: ⲟⲩⲟϩ ⲁⲥⲓ̀ ⲛ̀ϫⲉ ⲧⲉϥⲯⲩⲭⲏ ⲁⲥⲉⲣⲟⲩⲁⲓ ⲛⲉⲙ ⲡⲉϥⲥⲱⲙⲁ.",
+            "ar": "وطُعِنَ في جَنبِهِ بالحربَةِ، وجَرَى مِنهُ دمٌ وماءٌ غفراناً لكلِّ العالمِ. وتخَضَّبَ بهِما جسدُهُ، وأتَتْ نفسُهُ واتَّحَدَتْ بجسدِهِ.",
+            "ph_en": "Avthoksf khen pefesfir khen tilogki: owoh avkhati e-vol enkhitf enje ou-esnof nem oumow-ou: e-ouko e-vol empikosmos tirf: owoh avsep pefsoma enkhitou: owoh asi enje tefepsishi aserowai nem pefsoma.",
+            "ph_ar": "افثوكسف خين بيف اسفير خين تيلوغكى: أووه افخاتي إى فول إنخيتف إنجى أواسنوف نيم أوموؤ: إى وكو إى فول إمبي كوسموس تيرف: أووه افسيب بيف سوما إنخيتو: أووه اس إى إنجى تإف بسيكى اسيرواى نيم بيف سوما.",
+            "ph": "Avthoksf khen pefesfir khen tilogki: owoh avkhati e-vol enkhitf enje ou-esnof nem oumow-ou: e-ouko e-vol empikosmos tirf: owoh avsep pefsoma enkhitou: owoh asi enje tefepsishi aserowai nem pefsoma.\nافثوكسف خين بيف اسفير خين تيلوغكى: أووه افخاتي إى فول إنخيتف إنجى أواسنوف نيم أوموؤ: إى وكو إى فول إمبي كوسموس تيرف: أووه افسيب بيف سوما إنخيتو: أووه اس إى إنجى تإف بسيكى اسيرواى نيم بيف سوما."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "In place of sins which engulf the world, the Son died on the Cross and turned us from the way-of-life on the left to that on the right.",
+            "cop": "Ⲛⲧ̀ϣⲉⲃⲓⲱ ⲇⲉ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲉⲧⲕⲱϯ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ ⲁϥⲙⲟⲩ ⲛ̀ϫⲉ Ⲡϣⲏⲣⲓ ϩⲓⲧⲉⲛ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁϥⲧⲁⲥⲑⲟⲛ ⲉ̀ⲃⲟⲗ ϩⲁ ϯⲟⲓⲕⲟⲛⲟⲙⲓⲁ ⲑⲁ ϫⲁϭⲏ ⲉ̀ⲑⲁ ⲟⲩⲓ̀ⲛⲁⲙ.",
+            "ar": "وعِوَضَ الخطيةِ المحيطةِ بالعالمِ، ماتَ الابنُ بالصليبِ. ورَدَّنا مِن التدبيرِ الشماليِّ إلى اليمينيِّ.",
+            "ph_en": "Netshevio ze emefnovi etkoti empikosmos afmou enje Pshiri hiten pi-estavros: owoh aftasthon e-vol ha tioikonomia tha gachi e-tha owinam.",
+            "ph_ar": "ناتشيفيو ذى إم اف نوفى يتكوتي إمبي كوسموس افمو إنجى بشيرى هيتين بي إستافروس: أووه افتاسثون إى فول ها تيويكونوميا ثا جاتشى إى ثا اوينام.",
+            "ph": "Netshevio ze emefnovi etkoti empikosmos afmou enje Pshiri hiten pi-estavros: owoh aftasthon e-vol ha tioikonomia tha gachi e-tha owinam.\nناتشيفيو ذى إم اف نوفى يتكوتي إمبي كوسموس افمو إنجى بشيرى هيتين بي إستافروس: أووه افتاسثون إى فول ها تيويكونوميا ثا جاتشى إى ثا اوينام."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "He made peace through the blood of His Cross, uniting and reconciling the heavenly with the earthly, the people with the peoples, and the soul with the body.",
+            "cop": "Ⲟⲩⲟϩ ⲁϥⲉⲣϩⲓⲣⲏⲛⲏ ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ ⲡⲓⲥ̀ⲛⲟϥ ⲛ̀ⲧⲉ ⲡⲉϥⲥ̀ⲧⲁⲩⲣⲟⲥ: ⲟⲩⲟϩ ⲁϥⲉⲣ ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ ⲛ̀ⲟⲩⲁⲓ ⲛⲉⲙ ⲛⲁ ⲡ̀ⲕⲁϩⲓ: ⲟⲩⲟϩ ⲁϥϩⲟⲧⲡⲟⲩ ⲡⲓⲗⲁⲟⲥ ⲇⲉ ⲟⲛ ⲛⲉⲙ ⲛⲓⲗⲁⲟⲥ: ϯⲯⲩⲭⲏ ⲇⲉ ⲛⲉⲙ ⲡⲓⲥⲱⲙⲁ.",
+            "ar": "وأمَّنَ بدمِ صليبِهِ ووَحَّدَ وألَّفَ السمائيينَ معَ الأرضيينَ، والشعبَ مع الشعوبِ، والنفسَ مع الجسدِ.",
+            "ph_en": "Owoh aferhirini e-volhiten pi-esnof ente pefestavros: owoh afer na nifiowi enowai nem na epkahi: owoh afhotpou pilaos ze on nem nilaos: tiepsishi ze nem pisoma.",
+            "ph_ar": "أووه افيرهيرينى إى فولهيتين بي اسنوف إنتى بيف إستافروس: أووه افير نا نيفياوي إنواى نيم نا إبكاهى: أووه افهوتبو بيلاوس ذى ون نيم نيلاوس: تيبسيكى ذى نيم بي سوما.",
+            "ph": "Owoh aferhirini e-volhiten pi-esnof ente pefestavros: owoh afer na nifiowi enowai nem na epkahi: owoh afhotpou pilaos ze on nem nilaos: tiepsishi ze nem pisoma.\nأووه افيرهيرينى إى فولهيتين بي اسنوف إنتى بيف إستافروس: أووه افير نا نيفياوي إنواى نيم نا إبكاهى: أووه افهوتبو بيلاوس ذى ون نيم نيلاوس: تيبسيكى ذى نيم بي سوما."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "And on the third day He rose from the tomb.",
+            "cop": "Ⲟⲩⲟϩ ϧⲉⲛ ⲡⲓⲙⲁϩϣⲟⲙⲧ ⲛ̀ⲉ̀ϩⲟⲟⲩ ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲡⲓⲙ̀ϩⲁⲩ.",
+            "ar": "وفي اليومِ الثالثِ قامَ من القبرِ.",
+            "ph_en": "Owoh khen pimahshomt ene-hoou aftonf e-volkhen pi-emhav.",
+            "ph_ar": "أووه خين بيماهشومت إن إى هوو افتونف إى فولخين بيامهاف.",
+            "ph": "Owoh khen pimahshomt ene-hoou aftonf e-volkhen pi-emhav.\nأووه خين بيماهشومت إن إى هوو افتونف إى فولخين بيامهاف."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "One is Immanuel, who is indivisible after the union, and undivided into two natures. Thus we believe, thus we confess, and thus we affirm that this Body belongs to this Blood, and this Blood belongs to this Body.",
+            "cop": "Ⲟⲩⲁⲓ ⲡⲉ Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ: ⲟⲩⲟϩ ϥ̀ⲟⲓ ⲛ̀ⲁⲧⲫⲱⲣϫ ⲙⲉⲛⲉⲛⲥⲁ ϯⲙⲉⲧⲟⲩⲁⲓ: ⲟⲩⲟϩ ϥ̀ⲟⲓ ⲛ̀ⲁⲧⲫⲱϣ ⲉ̀ⲫⲩⲥⲓⲥ ⲥ̀ⲛⲟⲩϯ: ⲡⲁⲓⲣⲏϯ ⲧⲉⲛⲛⲁϩϯ ⲡⲁⲓⲣⲏϯ ⲧⲉⲛⲉⲣⲟ̀ⲙⲟⲗⲟⲅⲓⲛ: ⲕⲉ ⲡⲁⲗⲓⲛ ⲧⲉⲛⲛⲁϩϯ ϫⲉ ⲡⲁⲓⲥⲱⲙⲁ ⲫⲁ ⲡⲁⲓⲥ̀ⲛⲟϥ ⲡⲉ: ⲟⲩⲟϩ ⲡⲁⲓⲥ̀ⲛⲟϥ ⲫⲁ ⲡⲁⲓⲥⲱⲙⲁ ⲡⲉ.",
+            "ar": "واحدٌ هو عمانوئيلُ، وغيرُ مفترِقٍ مِن بعدِ الاتحادِ، وغيرُ منقسِمٍ إلى طبيعتينِ، هكذا نؤمِنُ، وهكذا نعترِفُ، وهكذا نصدِّقُ، أن هذا الجسدَ لهذا الدمِ وهذا الدمَ لهذا الجسدِ.",
+            "ph_en": "Owai pe Emmanouil: owoh efoi enatforj menensa timetowai: owoh efoi enatfosh e-fysis esnouti: pairiti tennahti pairiti tenero-mologin: ke palin tennahti je paisoma fa pai-esnof pe: owoh pai-esnof fa paisoma pe.",
+            "ph_ar": "أواى بى يممانويل: أووه إفوى إناتفورج مينينسا تيميتواى: أووه إفوى إناتفوش إى فيسيس إسنوتي: بايريتي تينناهتي بايريتي تينيرو مولوغين: كى بالين تينناهتي جى بايسوما فا باياسنوف بى: أووه باياسنوف فا بايسوما بى.",
+            "ph": "Owai pe Emmanouil: owoh efoi enatforj menensa timetowai: owoh efoi enatfosh e-fysis esnouti: pairiti tennahti pairiti tenero-mologin: ke palin tennahti je paisoma fa pai-esnof pe: owoh pai-esnof fa paisoma pe.\nأواى بى يممانويل: أووه إفوى إناتفورج مينينسا تيميتواى: أووه إفوى إناتفوش إى فيسيس إسنوتي: بايريتي تينناهتي بايريتي تينيرو مولوغين: كى بالين تينناهتي جى بايسوما فا باياسنوف بى: أووه باياسنوف فا بايسوما بى."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "You are Christ our God, who was pierced in His side on Golgotha at Jerusalem for our sake.",
+            "cop": "Ⲛⲑⲟⲕ ⲡⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ ⲉ̀ⲧⲁⲩⲑⲟⲕⲥϥ ϧⲉⲛ ⲡⲉϥⲥ̀ⲫⲓⲣ ⲥⲁⲡ̀ϣⲱⲓ ⲛ̀Ϯⲅⲟⲗⲅⲟⲑⲁ ϧⲉⲛ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ ⲉⲑⲃⲏⲧⲉⲛ.",
+            "ar": "أنتَ هو المسيحُ إلهُنا الذي طُعِنَ في جنبِهِ فوق الجلجلَةِ بأورشليمَ لأجلِنا.",
+            "ph_en": "Nthok pe Pikhrestos Pennouti e-tavthoksf khen pefesfir sa-epshoi enTigolgotha khen Ierousalim ethviten.",
+            "ph_ar": "نثوك بى بي اخرستوس بين نوتي إى تافثوكسف خين بيف اسفير ساابشوى إنتيغولغوثا خين ييروساليم يثفيتين.",
+            "ph": "Nthok pe Pikhrestos Pennouti e-tavthoksf khen pefesfir sa-epshoi enTigolgotha khen Ierousalim ethviten.\nنثوك بى بي اخرستوس بين نوتي إى تافثوكسف خين بيف اسفير ساابشوى إنتيغولغوثا خين ييروساليم يثفيتين."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "You are the Lamb of God who takes away the sin of the world. Forgive our trespasses, and remit our sins, and make us stand at Your right-hand side.",
+            "cop": "Ⲛⲑⲟⲕ ⲡⲉ ⲡⲓϩⲓⲏⲃ ⲛ̀ⲧⲉ Ⲫⲛⲟⲩϯ ⲫⲏⲉⲧⲱ̀ⲗⲓ ⲙ̀ⲫ̀ⲛⲟⲃⲓ ⲛ̀ⲧⲉ ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲁ̀ⲣⲓⲥⲩⲛⲭⲱⲣⲓⲛ ⲛ̀ⲛⲉⲛⲡⲁⲣⲁⲡⲧⲱⲙⲁ ⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲉⲛⲛⲟⲃⲓ: ⲟⲩⲟϩ ⲙⲁⲧⲁϩⲟⲛ ⲉ̀ⲣⲁⲧⲉⲛ ⲥⲁⲟⲩⲓⲛⲁⲙ ⲙ̀ⲙⲟⲕ.",
+            "ar": "أنتَ هو حملُ اللهِ الحاملُ خطيةِ العالمِ. اغفِرْ ذنوبَنا واترُكْ خطايانا، وأَقِمْنا عن جانِبِكَ اليمينِ.",
+            "ph_en": "Nthok pe pihiiv ente Efnouti fieto-li emefnovi ente pikosmos: a-risynkorin ennenparaptoma ko e-vol ennennovi: owoh matahon e-raten saowinam emmok.",
+            "ph_ar": "نثوك بى بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إنتى بيكوسموس: آ ريسينكورين إننينبارابتوما كو إى فول إننيننوفى: أووه ماتاهون إى راتين سااوينام إمموك.",
+            "ph": "Nthok pe pihiiv ente Efnouti fieto-li emefnovi ente pikosmos: a-risynkorin ennenparaptoma ko e-vol ennennovi: owoh matahon e-raten saowinam emmok.\nنثوك بى بيهييف إنتى إفنوتي فييتو لى إم اف نوفى إنتى بيكوسموس: آ ريسينكورين إننينبارابتوما كو إى فول إننيننوفى: أووه ماتاهون إى راتين سااوينام إمموك."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "O God, the Father of our Lord Jesus Christ, who is blessed by the cherubim, hallowed by the seraphim, and exalted by thousands of thousands and ten thousand times ten thousand of rational servants;",
+            "cop": "Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲙ̀Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲫⲏⲉ̀ⲧⲉ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ ⲥⲉⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟϥ: ⲟⲩⲟϩ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲥⲉⲣⲁⲫⲓⲙ ⲥⲉⲉⲣⲁ̀ⲅⲓⲁⲍⲓⲛ ⲙ̀ⲙⲟϥ: ⲟⲩⲟϩ ⲉ̀ⲃⲟⲗ ϩⲓⲧⲉⲛ ⲛⲓⲁ̀ⲛⲁⲛϣⲟ ⲛ̀ϣⲟ ⲛⲉⲙ ⲛⲓⲁⲛⲁⲛⲑ̀ⲃⲁ ⲛ̀ⲑ̀ⲃⲁ ⲛ̀ⲧⲉ ⲛⲓⲣⲉϥϣⲉⲙϣⲓ ⲛ̀ⲗⲟⲅⲓⲕⲟⲛ ⲥⲉϭⲁⲥϥ.",
+            "ar": "يا اللهُ أبا ربِّنا يسوعَ المسيحِ الذي من الكاروبيمِ يتبارَكُ، ومن السارافيمِ يتقدَّسُ، ومن ألوفِ ألوفِ وربواتِ ربواتِ الخدامِ الناطقين يتعظمُ.",
+            "ph_en": "Efnouti Fiot emPenchois Iisous Pikhrestos: fie-te e-vol hiten nikerouvim se-esmou e-rof: owoh e-vol hiten niserafim seera-giazin emmof: owoh e-vol hiten nia-nansho ensho nem niananethva enethva ente nirefshemshi enlogikon setshasf.",
+            "ph_ar": "إفنوتي فيوت إمبين شويس ييسوس بي اخرستوس: في إى تى إى فول هيتين نيكيروفيم سياسمو إى روف: أووه إى فول هيتين نيسيرافيم سيير آ غيازين إمموف: أووه إى فول هيتين ني آ نانشو إنشو نيم نياناناثفا إناثفا إنتى نيرإف شيمشى إنلوغيكون سيتشاسف.",
+            "ph": "Efnouti Fiot emPenchois Iisous Pikhrestos: fie-te e-vol hiten nikerouvim se-esmou e-rof: owoh e-vol hiten niserafim seera-giazin emmof: owoh e-vol hiten nia-nansho ensho nem niananethva enethva ente nirefshemshi enlogikon setshasf.\nإفنوتي فيوت إمبين شويس ييسوس بي اخرستوس: في إى تى إى فول هيتين نيكيروفيم سياسمو إى روف: أووه إى فول هيتين نيسيرافيم سيير آ غيازين إمموف: أووه إى فول هيتين ني آ نانشو إنشو نيم نياناناثفا إناثفا إنتى نيرإف شيمشى إنلوغيكون سيتشاسف."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "who sanctifies and completes the gifts and the fruits that have been brought to You as a sweet savor; sanctify also all of our bodies, souls, and spirits,",
+            "cop": "Ⲫⲏⲉ̀ⲧⲉⲣⲁ̀ⲅⲓⲁⲍⲓⲛ ⲟⲩⲟϩ ⲉⲧϫⲱⲕ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲓⲇⲱⲣⲟⲛ ⲛⲉⲙ ⲛⲓⲕⲁⲣⲡⲟⲥ ⲉⲧⲁⲩⲉ̀ⲛⲟⲩ ⲛⲁⲕ: ⲉ̀ⲟⲩⲥ̀ⲑⲟⲓ ⲛ̀ⲥ̀ⲑⲟⲓⲛⲟⲩϥⲓ: ⲁ̀ⲣⲓⲁ̀ⲅⲓⲁⲍⲓⲛ ⲟⲛ ⲛ̀ⲛⲉⲛⲥⲱⲙⲁ ⲛⲉⲙ ⲛⲉⲛⲯⲩⲭⲏ ⲛⲉⲙ ⲛⲉⲛⲡ̀ⲛⲉⲩⲙⲁ ⲧⲏⲣⲉⲛ.",
+            "ar": "الذي يقدسُ ويكملُ القرابينَ والأثمارِ التي قُدِّمَتْ لكَ رائحةً لذيذةً، قدِّس أيضاً أجسَادَنا وأنفسَنا وأرواحَنا كُلَّنا.",
+            "ph_en": "Fie-tera-giazin owoh etgok e-vol ennidoron nem nikarpos etave-nou nak: e-ou-esthoi enesthoinoufi: a-ria-giazin on ennensoma nem nenepsishi nem nenepnevma tiren.",
+            "ph_ar": "في إى تير آ غيازين أووه يتجوك إى فول إننيدورون نيم نيكاربوس يتاف إى نو ناك: إى واسثوى إناسثوينوفى: آ ري آ غيازين ون إننينسوما نيم نينبسيكى نيم نينابنيفما تيرين.",
+            "ph": "Fie-tera-giazin owoh etgok e-vol ennidoron nem nikarpos etave-nou nak: e-ou-esthoi enesthoinoufi: a-ria-giazin on ennensoma nem nenepsishi nem nenepnevma tiren.\nفي إى تير آ غيازين أووه يتجوك إى فول إننيدورون نيم نيكاربوس يتاف إى نو ناك: إى واسثوى إناسثوينوفى: آ ري آ غيازين ون إننينسوما نيم نينبسيكى نيم نينابنيفما تيرين."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Feast of the Cross",
+            "ar": "قسمة عيد الصليب"
+          },
+          "text": {
+            "en": "so that with a pure heart and an unashamed face, we may call upon You, O God, the Father who is in the heavens, and pray, saying,",
+            "cop": "Ϩⲓⲛⲁ ϧⲉⲛ ⲟⲩϩⲏⲧ ⲉϥⲟⲩⲁⲃ: ⲛⲉⲙ ⲟⲩϩⲟ ⲛ̀ⲁⲧϭⲓϣⲓⲡⲓ: ⲛ̀ⲧⲉⲛⲙⲟⲩϯ ⲉ̀ⲣⲟⲕ Ⲫⲛⲟⲩϯ Ⲫⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛⲉⲣⲡ̀ⲣⲟⲥⲉⲩⲭⲉⲥⲑⲉ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ:",
+            "ar": "لكي بقلبٍ طاهرٍ ووجهٍ غيرِ مخزيٍّ ندعوكَ يا اللهُ الآبُ السماويُّ، ونُصَلِّي قائلين:",
+            "ph_en": "Hina khen ouhit efowav: nem ouho enatshishipi: entenmouti e-rok Efnouti Fiot etkhen nifiowi: owoh entenereprosevkesthe engo emmos:",
+            "ph_ar": "هينا خين أوهيت إف واف: نيم أوهو إناتشيشيبى: إنتينموتي إى روك إفنوتي فيوت يتخين نيفياوي: أووه إنتينيرابروسيفكيسثى ينجو إمموس:",
+            "ph": "Hina khen ouhit efowav: nem ouho enatshishipi: entenmouti e-rok Efnouti Fiot etkhen nifiowi: owoh entenereprosevkesthe engo emmos:\nهينا خين أوهيت إف واف: نيم أوهو إناتشيشيبى: إنتينموتي إى روك إفنوتي فيوت يتخين نيفياوي: أووه إنتينيرابروسيفكيسثى ينجو إمموس:"
+          }
+        }
+      ]
+    }
+  ]
+}

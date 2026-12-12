@@ -1,0 +1,87 @@
+{
+  "title": {
+    "en": "Prayer of Submission & Absolution to the Father",
+    "ar": "صلاة الخضوع والتحليل للآب"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest / Deacon / Congregation",
+        "ar": "الكاهن / الشماس / الشعب"
+      },
+      "title": {
+        "en": "Prayer of Submission & Absolution to the Father",
+        "ar": "صلاة الخضوع والتحليل للآب",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Priest: Yea, we ask You, O Holy Father, the Good One, who love goodness, lead us not into temptation, nor let any iniquity rule over us...\nDeacon: Bow your heads to the Lord. | Congregation: Before You, O Lord.\nPriest: The graces of the beneficence of Your Only-Begotten Son, our Lord, God, and Savior Jesus Christ are now fulfilled...\nDeacon: Let us attend in the fear of God. Amen.\nPriest: Peace be with all. | Congregation: And with your spirit.\nPriest: O Master, Lord God the Pantocrator, Healer of our souls, our bodies, and spirits...\nDeacon: Saved. Amen. And with your spirit. In the fear of God, let us attend.\nCongregation: Amen. Lord have mercy. Lord have mercy. Lord have mercy.",
+        "cop": "D: Ⲧⲁⲥ ⲕⲉⲫⲁⲗⲁⲥ ⲩ̀ⲙⲱⲛ ⲧⲱ Ⲕⲩⲣⲓⲱ̀ ⲕ̀ⲗⲓⲛⲁⲧⲉ. | C: Ⲉⲛⲱⲡⲓⲟⲛ ⲥⲟⲩ Ⲕⲩⲣⲓⲉ̀.\nD: Ⲡⲣⲟⲥⲭⲱⲙⲉⲛ Ⲑⲉⲟⲩ ⲙⲉⲧⲁ ⲫⲟⲃⲟⲩ. ⲁⲙⲏⲛ.\nP: Ⲓⲣⲏⲛⲏ ⲡⲁⲥⲓ. | C: Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.\nD: Ⲥⲱⲑⲓⲥ ⲁ̀ⲙⲏⲛ, ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ, Ⲙⲉⲧⲁ ⲫⲟⲃⲟⲩ Ⲑⲉⲟⲩ ⲡ̀ⲣⲟⲥⲭⲱⲙⲉⲛ.\nC: Ⲁⲙⲏⲛ, Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ.",
+        "ar": "الكاهن: نعم نسألك أيها الآب القدوس الصالح محب الصلاح، لا تدخلنا فى تجربة...\nالشماس: احنوا رؤوسكم للرب. | الشعب: أمامك يا رب.\nالكاهن: كملت نعم إحسان ابنك الوحيد ربنا وإلهنا ومخلصنا يسوع المسيح...\nالشماس: ننصت بخوف الله. آمين.\nالكاهن: السلام للكل. | الشعب: ولروحك أيضاً.\nالكاهن: أيها السيد الرب الإله ضابط الكل، شافى نفوسنا وأجسادنا وأرواحنا...\nالشماس: خلصت حقاً، ومع روحك، ننصت بخوف الله.\nالشعب: آمين. يارب ارحم. يارب ارحم. يارب ارحم.",
+        "ph": "Enopion sou Kyrie (إينوبيون سو كيريي)",
+        "ph_en": "Enopion sou Kyrie ( )",
+        "ph_ar": "إينوبيون سو كيريي"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Prayer of Submission & Absolution to the Father ",
+            "ar": "صلاة الخضوع والتحليل للآب "
+          },
+          "text": {
+            "en": "Priest: Yea, we ask You, O Holy Father, the Good One, who love goodness, lead us not into temptation, nor let any iniquity rule over us...\nDeacon: Bow your heads to the Lord.\nCongregation: Before You, O Lord.",
+            "cop": "D: Ⲧⲁⲥ ⲕⲉⲫⲁⲗⲁⲥ ⲩ̀ⲙⲱⲛ ⲧⲱ Ⲕⲩⲣⲓⲱ̀ ⲕ̀ⲗⲓⲛⲁⲧⲉ.\nC: Ⲉⲛⲱⲡⲓⲟⲛ ⲥⲟⲩ Ⲕⲩⲣⲓⲉ̀.",
+            "ar": "الكاهن: نعم نسألك أيها الآب القدوس الصالح محب الصلاح، لا تدخلنا فى تجربة...\nالشماس: احنوا رؤوسكم للرب.\nالشعب: أمامك يا رب.",
+            "ph": "Enopion sou Kyrie (إينوبيون سو كيريي)",
+            "ph_en": "Enopion sou Kyrie ( )",
+            "ph_ar": "إينوبيون سو كيريي"
+          }
+        },
+        {
+          "title": {
+            "en": "Prayer of Submission & Absolution to the Father ",
+            "ar": "صلاة الخضوع والتحليل للآب "
+          },
+          "text": {
+            "en": "Priest: The graces of the beneficence of Your Only-Begotten Son, our Lord, God, and Savior Jesus Christ are now fulfilled...\nDeacon: Let us attend in the fear of God. Amen.",
+            "cop": "D: Ⲡⲣⲟⲥⲭⲱⲙⲉⲛ Ⲑⲉⲟⲩ ⲙⲉⲧⲁ ⲫⲟⲃⲟⲩ. ⲁⲙⲏⲛ.",
+            "ar": "الكاهن: كملت نعم إحسان ابنك الوحيد ربنا وإلهنا ومخلصنا يسوع المسيح...\nالشماس: ننصت بخوف الله. آمين.",
+            "ph_en": "D: Proskomen Theou meta fovou. amin.",
+            "ph_ar": "D: بروسكومين ثيو ميتا فوفو. امين.\nC: كى تو إبنيفماتى سو.",
+            "ph": "D: Proskomen Theou meta fovou. amin.\nD: بروسكومين ثيو ميتا فوفو. امين.\nC: كى تو إبنيفماتى سو."
+          }
+        },
+        {
+          "title": {
+            "en": "Prayer of Submission & Absolution to the Father ",
+            "ar": "صلاة الخضوع والتحليل للآب "
+          },
+          "text": {
+            "en": "Priest: Peace be with all.\nCongregation: And with your spirit.",
+            "cop": "P: Ⲓⲣⲏⲛⲏ ⲡⲁⲥⲓ.\nC: Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.",
+            "ar": "الكاهن: السلامُ للكلِّ.\nالشعب: ولروحِكَ [أيضاً].",
+            "ph_en": "P: Irini pasi.\nC: Ke to epnevmati sou.",
+            "ph_ar": "P: إيريني باسي.\nC: كي تو إبنيفماتي سو.",
+            "ph": "P: Irini pasi.\nC: Ke to epnevmati sou.\nP: إيريني باسي.\nC: كي تو إبنيفماتي سو."
+          }
+        },
+        {
+          "title": {
+            "en": "Prayer of Submission & Absolution to the Father ",
+            "ar": "صلاة الخضوع والتحليل للآب "
+          },
+          "text": {
+            "en": "Priest: O Master, Lord God the Pantocrator, Healer of our souls, our bodies, and spirits...\nDeacon: Saved. Amen. And with your spirit. In the fear of God, let us attend.\nCongregation: Amen. Lord have mercy. Lord have mercy. Lord have mercy.",
+            "cop": "D: Ⲥⲱⲑⲓⲥ ⲁ̀ⲙⲏⲛ, ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ, Ⲙⲉⲧⲁ ⲫⲟⲃⲟⲩ Ⲑⲉⲟⲩ ⲡ̀ⲣⲟⲥⲭⲱⲙⲉⲛ.\nC: Ⲁⲙⲏⲛ, Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ.",
+            "ar": "الكاهن: أيها السيد الرب الإله ضابط الكل، شافى نفوسنا وأجسادنا وأرواحنا...\nالشماس: خلصت حقاً، ومع روحك، ننصت بخوف الله.\nالشعب: آمين. يارب ارحم. يارب ارحم. يارب ارحم.",
+            "ph_en": "D: Sothis a-min, ke to epnevmati sou, Meta fovou Theou eproskomen.\nC: Amin, Kyrie e-lei-son Kyrie e-lei-son Kyrie e-lei-son.",
+            "ph_ar": "D: سوثيس آ مين, كى تو إبنيفماتى سو, ميتا فوفو ثيو إبروسكومين.\nC: امين, كيري إى إى لي إى سون كيري إى إى لي إى سون كيري إى إى لي إى سون.",
+            "ph": "D: Sothis a-min, ke to epnevmati sou, Meta fovou Theou eproskomen.\nC: Amin, Kyrie e-lei-son Kyrie e-lei-son Kyrie e-lei-son.\nD: سوثيس آ مين, كى تو إبنيفماتى سو, ميتا فوفو ثيو إبروسكومين.\nC: امين, كيري إى إى لي إى سون كيري إى إى لي إى سون كيري إى إى لي إى سون."
+          }
+        }
+      ]
+    }
+  ]
+}

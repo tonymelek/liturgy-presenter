@@ -1,0 +1,57 @@
+{
+  "title": {
+    "en": "Gospel Response — Entrance into the Temple",
+    "ar": "مرد الإنجيل — دخول المسيح الهيكل"
+  },
+  "season": "entrance_into_temple",
+  "slot": "gospel-response",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Entrance into the Temple",
+        "ar": "مرد الإنجيل — دخول المسيح الهيكل",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Egypt, land of Pharaoh, rejoiced By the entry of her true King Jesus Christ who granted her promise By destroying her idols and removing defiance.\nAlleluia (4) Jesus Christ, the Son of God, entered into the land of Egypt.",
+        "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲁϥⲓ̀ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡ̀ⲕⲁϩⲓ ⲛ̀Ⲭⲏⲙⲓ.",
+        "ar": "فرحت مصر بلد فرعون: بدخول ملكها الحقيقى المكنون: يسوع المسيح حيث أعطاها العربون: بكسر أصنامها وزوال العصيان.\nالليلويا (4) يسوع المسيح ابن الله دخل إلي أرض مصر",
+        "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti afi e-khoun e-epkahi enkimi.",
+        "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي اف إى إى خون إى ابكاهى إنكيمى.",
+        "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti afi e-khoun e-epkahi enkimi.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي اف إى إى خون إى ابكاهى إنكيمى."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Entrance into the Temple",
+            "ar": "مرد الإنجيل — دخول المسيح الهيكل"
+          },
+          "text": {
+            "en": "Egypt, land of Pharaoh, rejoiced By the entry of her true King Jesus Christ who granted her promise By destroying her idols and removing defiance.",
+            "ar": "فرحت مصر بلد فرعون: بدخول ملكها الحقيقى المكنون: يسوع المسيح حيث أعطاها العربون: بكسر أصنامها وزوال العصيان."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Entrance into the Temple",
+            "ar": "مرد الإنجيل — دخول المسيح الهيكل"
+          },
+          "text": {
+            "en": "Alleluia (4) Jesus Christ, the Son of God, entered into the land of Egypt.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ ⲁϥⲓ̀ ⲉ̀ϧⲟⲩⲛ ⲉ̀ⲡ̀ⲕⲁϩⲓ ⲛ̀Ⲭⲏⲙⲓ.",
+            "ar": "الليلويا (4) يسوع المسيح ابن الله دخل إلي أرض مصر",
+            "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti afi e-khoun e-epkahi enkimi.",
+            "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي اف إى إى خون إى ابكاهى إنكيمى.",
+            "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti afi e-khoun e-epkahi enkimi.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي اف إى إى خون إى ابكاهى إنكيمى."
+          }
+        }
+      ]
+    }
+  ]
+}

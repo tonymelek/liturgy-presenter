@@ -1,0 +1,86 @@
+{
+  "title": {
+    "en": "The Trisagion (Agioc o Qeoc)",
+    "ar": "الثلاث تقديسات (آجيوس أو ثيئوس)"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "The Trisagion (Agioc o Qeoc)",
+        "ar": "الثلاث تقديسات (آجيوس أو ثيئوس)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Holy God, Holy Mighty, Holy Immortal, born of a virgin, have mercy upon us.\nHoly God, Holy Mighty, Holy Immortal, crucified for us, have mercy upon us.\nHoly God, Holy Mighty, Holy Immortal, risen from the dead and ascended into the heavens, have mercy upon us.\nGlory be to the Father and to the Son and to the Holy Spirit, now and ever and unto the ages of the ages. Amen. O Holy Trinity, have mercy upon us.",
+        "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ, ⲟ̀ ⲉⲕ ⲡⲁⲣⲑⲉⲛⲟⲩ ⲅⲉⲛⲛⲉⲑⲏⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.\nⲀⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ, ⲟ̀ ⲥ̀ⲧⲁⲩⲣⲱⲑⲓⲥ ⲇⲓ ⲏ̀ⲙⲁⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.\nⲀⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ, ⲟ̀ ⲁ̀ⲛⲁⲥⲧⲁⲥ ⲉⲕ ⲧⲱⲛ ⲛⲉⲕⲣⲱⲛ ⲕⲉ ⲁ̀ⲛⲉⲗⲑⲱⲛ ⲓⲥ ⲧⲟⲩⲥ ⲟⲩⲣⲁⲛⲟⲩⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.\nⲆⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲁⲓ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ, ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ, ⲁ̀ⲙⲏⲛ, Ⲁⲅⲓⲁ̀ Ⲧⲣⲓⲁⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+        "ar": "قدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من ولد من العذراء، ارحمنا.\nقدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من صلب عنا، ارحمنا.\nقدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من قام من الأموات وصعد الى السموات، ارحمنا.\nالمجد للآب والابن والروح القدس الآن وكل أوان وإلى دهر الداهرين آمين. أيها الثالوث القدوس، ارحمنا.",
+        "ph": "Agios o Theos, agios ischyros, agios athanatos...\nZoxa Patri Ke Ayo Ke Agio Epnivmati Ke nin ke a-i ke estosi onas ton e-onon amen: Agia Etrias Elaison Imas.\nذكصابتري كى إيو كى آجيو بنفماتى : كانين كى آ إ : كى إستوس إيون أستون إي أونون آمين : آجيا إترياس إليسون إيماس",
+        "ph_en": "Agios o Theos, agios ischyros, agios athanatos...",
+        "ph_ar": "Zoxa Patri Ke Ayo Ke Agio Epnivmati Ke nin ke a-i ke estosi onas ton e-onon amen: Agia Etrias Elaison Imas. ذكصابتري كى إيو كى آجيو بنفماتى : كانين كى آ إ : كى إستوس إيون أستون إي أونون آمين : آجيا إترياس إليسون إيماس"
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "The Trisagion (Agioc o Qeoc) ",
+            "ar": "الثلاث تقديسات (آجيوس أو ثيئوس) "
+          },
+          "text": {
+            "en": "Holy God, Holy Mighty, Holy Immortal, born of a virgin, have mercy upon us.",
+            "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ, ⲟ̀ ⲉⲕ ⲡⲁⲣⲑⲉⲛⲟⲩ ⲅⲉⲛⲛⲉⲑⲏⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+            "ar": "قدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من ولد من العذراء، ارحمنا.",
+            "ph": "Agios o Theos, agios ischyros, agios athanatos...",
+            "ph_en": "Agios o Theos, agios ischyros, agios athanatos..."
+          }
+        },
+        {
+          "title": {
+            "en": "The Trisagion (Agioc o Qeoc) ",
+            "ar": "الثلاث تقديسات (آجيوس أو ثيئوس) "
+          },
+          "text": {
+            "en": "Holy God, Holy Mighty, Holy Immortal, crucified for us, have mercy upon us.",
+            "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ, ⲟ̀ ⲥ̀ⲧⲁⲩⲣⲱⲑⲓⲥ ⲇⲓ ⲏ̀ⲙⲁⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+            "ar": "قدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من صلب عنا، ارحمنا.",
+            "ph_en": "Agios o Theos, a-gios iskyros, a-gios a-thanatos, o estavrothis di i-mas e-lei-son i-mas.",
+            "ph_ar": "اغيوس و ثيوس, آ غيوس يسكيروس, آ غيوس آ ثاناتوس, و إستافروثيس دى إى ماس إى لي إى سون إى ماس.",
+            "ph": "Agios o Theos, a-gios iskyros, a-gios a-thanatos, o estavrothis di i-mas e-lei-son i-mas.\nاغيوس و ثيوس, آ غيوس يسكيروس, آ غيوس آ ثاناتوس, و إستافروثيس دى إى ماس إى لي إى سون إى ماس."
+          }
+        },
+        {
+          "title": {
+            "en": "The Trisagion (Agioc o Qeoc) ",
+            "ar": "الثلاث تقديسات (آجيوس أو ثيئوس) "
+          },
+          "text": {
+            "en": "Holy God, Holy Mighty, Holy Immortal, risen from the dead and ascended into the heavens, have mercy upon us.",
+            "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲓⲥⲭⲩⲣⲟⲥ, ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ, ⲟ̀ ⲁ̀ⲛⲁⲥⲧⲁⲥ ⲉⲕ ⲧⲱⲛ ⲛⲉⲕⲣⲱⲛ ⲕⲉ ⲁ̀ⲛⲉⲗⲑⲱⲛ ⲓⲥ ⲧⲟⲩⲥ ⲟⲩⲣⲁⲛⲟⲩⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+            "ar": "قدوس الله. قدوس القوى. قدوس الحى الذى لا يموت. يا من قام من الأموات وصعد الى السموات، ارحمنا.",
+            "ph_en": "Agios o Theos, a-gios iskyros, a-gios a-thanatos, o a-nastas ek ton nekron ke a-nelthon is tous ouranous e-lei-son i-mas.",
+            "ph_ar": "اغيوس و ثيوس, آ غيوس يسكيروس, آ غيوس آ ثاناتوس, و آ ناستاس يك تون نإك رون كى آ نيلثون يس توس أورانوس إى لي إى سون إى ماس.",
+            "ph": "Agios o Theos, a-gios iskyros, a-gios a-thanatos, o a-nastas ek ton nekron ke a-nelthon is tous ouranous e-lei-son i-mas.\nاغيوس و ثيوس, آ غيوس يسكيروس, آ غيوس آ ثاناتوس, و آ ناستاس يك تون نإك رون كى آ نيلثون يس توس أورانوس إى لي إى سون إى ماس."
+          }
+        },
+        {
+          "title": {
+            "en": "The Trisagion (Agioc o Qeoc) ",
+            "ar": "الثلاث تقديسات (آجيوس أو ثيئوس) "
+          },
+          "text": {
+            "en": "Glory be to the Father and to the Son and to the Holy Spirit, now and ever and unto the ages of the ages. Amen. O Holy Trinity, have mercy upon us.",
+            "cop": "Ⲇⲟⲝⲁ Ⲡⲁⲧⲣⲓ ⲕⲁⲓ Ⲩⲓⲱ ⲕⲉ ⲁ̀ⲅⲓⲱ Ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ, ⲕⲉ ⲛⲩⲛ ⲕⲉ ⲁ̀ⲓ̀ ⲕⲉ ⲓⲥ ⲧⲟⲩⲥ ⲉ̀ⲱ̀ⲛⲁⲥ ⲧⲱⲛ ⲉ̀ⲱ̀ⲛⲱⲛ, ⲁ̀ⲙⲏⲛ, Ⲁⲅⲓⲁ̀ Ⲧⲣⲓⲁⲥ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ ⲏ̀ⲙⲁⲥ.",
+            "ar": "المجد للآب والابن والروح القدس الآن وكل أوان وإلى دهر الداهرين آمين. أيها الثالوث القدوس، ارحمنا.",
+            "ph": "Zoxa Patri Ke Ayo Ke Agio Epnivmati Ke nin ke a-i ke estosi onas ton e-onon amen: Agia Etrias Elaison Imas.\nذكصابتري كى إيو كى آجيو بنفماتى : كانين كى آ إ : كى إستوس إيون أستون إي أونون آمين : آجيا إترياس إليسون إيماس",
+            "ph_en": "Zoxa Patri Ke Ayo Ke Agio Epnivmati Ke nin ke a-i ke estosi onas ton e-onon amen: Agia Etrias Elaison Imas.",
+            "ph_ar": "ذكصابتري كى إيو كى آجيو بنفماتى : كانين كى آ إ : كى إستوس إيون أستون إي أونون آمين : آجيا إترياس إليسون إيماس"
+          }
+        }
+      ]
+    }
+  ]
+}

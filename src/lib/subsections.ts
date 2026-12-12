@@ -1,6 +1,6 @@
 import type { LiturgicalText, LiturgySection } from '@/data/schema';
 
-/** Shared marker so dynamically loaded readings join the Daily Readings subsection. */
+/** Fallback marker while readings are loading. */
 export const DAILY_READINGS_SUBSECTION = {
   id: 'daily-readings',
   title: { en: 'Daily Readings', ar: 'القراءات اليومية' },

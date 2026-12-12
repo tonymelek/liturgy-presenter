@@ -1,0 +1,127 @@
+{
+  "title": {
+    "en": "Fraction — Advent & Nativity",
+    "ar": "قسمة صوم الميلاد وعيد الميلاد"
+  },
+  "season": [
+    "kiahk",
+    "nativity"
+  ],
+  "slot": "fraction",
+  "blocks": [
+    {
+      "type": "rubric",
+      "text": {
+        "en": "While breaking the holy Body, the priest says the following Fraction:",
+        "ar": "يقول الكاهن وهو يقسم الجسد المقدس:"
+      }
+    },
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Priest",
+        "ar": "الكاهن"
+      },
+      "title": {
+        "en": "Fraction — Advent & Nativity",
+        "ar": "قسمة صوم الميلاد وعيد الميلاد",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "O Master, Lord our God, the Creator—invisible, uncontainable, immutable, and immeasurable—\nwho sent His true Light, His only-begotten Son, Jesus Christ the eternal Logos.\nHe who is in the Fatherly bosom at all times has come down and dwelt in the undefiled virginal womb. She, being a virgin, gave birth to Him, and her virginity is sealed.\nLo, the angels praise Him and the heavenly hosts chant to Him, proclaiming and saying, “Holy, holy, holy is the Lord of hosts. Heaven and earth are full of Your holy glory.”\nLikewise, we too, the weak and sinful, make us worthy with them, O our good Master and Lover of Mankind,\nthat with a pure heart we may praise You, with Him and the Holy Spirit—the Co-essential Holy Trinity—and raise our eyes toward You, O holy Father, who is in the heavens, and say,",
+        "cop": "Ⲫⲛⲏⲃ Ⲡϭⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩϯ ⲡⲓⲇⲏⲙⲓⲟⲩⲣⲅⲟⲥ: ⲛ̀ⲁ̀ⲟ̀ⲣⲁⲧⲟⲥ: ⲡⲓⲁ̀ⲭⲱⲣⲓⲥⲧⲟⲥ: ⲛ̀ⲁⲧⲣⲉⲡⲧⲟⲥ: ⲕⲉ ⲁ̀ⲙⲉⲧⲣⲓⲧⲟⲥ.\nⲪⲏⲉ̀ⲧⲁϥⲟⲩⲱⲣⲡ ⲙ̀ⲡⲉϥⲟⲩⲱⲓⲛⲓ ⲛ̀ⲁ̀ⲗⲏⲑⲓⲛⲟⲥ: ⲡⲉϥⲙⲟⲛⲟⲅⲉⲛⲏⲥ ⲛ̀Ϣⲏⲣⲓ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲡⲓⲗⲟⲅⲟⲥ ⲛ̀ⲁⲓⲇⲓⲟⲥ.\nⲪⲏⲉⲧⲭⲏ ϧⲉⲛ ⲕⲉⲛϥ ⲙ̀ⲡⲁⲧⲣⲓⲕⲟⲛ ⲇⲓⲁⲡⲁⲛⲧⲟⲥ: ⲁϥⲓ̀ ⲁϥϣⲱⲡⲓ ϧⲉⲛ ϯⲙⲏⲧⲣⲁ ⲙ̀ⲡⲁⲣⲑⲉⲛⲓⲕⲏ ⲁ̀ⲙⲟⲗⲩⲛⲧⲟⲥ: ⲁⲥⲙⲁⲥϥ ⲉⲥⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ ⲉⲥⲧⲟⲃ ⲛ̀ϫⲉ ⲧⲉⲥⲡⲁⲣⲑⲉⲛⲓⲁ.\nⲈⲣⲉ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ ϩⲱⲥ ⲉ̀ⲣⲟϥ: ⲛⲉⲙ ⲛⲓⲥⲧⲣⲁⲧⲓⲁ ⲛ̀ⲧⲉ ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ! ⲉⲣϩⲩⲙⲛⲟⲥ ⲉ̀ⲣⲟϥ: ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱⲑ: ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲉ ⲏ̀ ⲅⲏ ⲙⲉϩ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲡⲉⲕⲱ̀ⲟⲩ ⲉⲑⲟⲩⲁⲃ.\nⲠⲁⲓⲣⲏϯ ⲁ̀ⲛⲟⲛ ϩⲱⲛ ϧⲁ ⲛⲓϫⲱⲃ ⲛ̀ⲣⲉϥⲉⲣⲛⲟⲃⲓ: ⲁ̀ⲣⲓⲧⲉⲛ ⲛ̀ⲉⲙⲡ̀ϣⲁ ⲛⲉⲙⲱⲟⲩ ⲡⲉⲛⲛⲏⲃ ⲡⲓⲁ̀ⲅⲁⲑⲟⲥ ⲟⲩⲟϩ ⲙ̀ⲙⲁⲓⲣⲱⲙⲓ.\nϨⲓⲛⲁ ϧⲉⲛ ⲟⲩϩⲏⲧ ⲉϥⲟⲩⲁⲃ ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ ⲛⲉⲙⲁϥ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲟ̀ⲙⲟⲟⲩⲥⲓⲟⲥ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛϥⲁⲓ ⲛ̀ⲛⲉⲛⲃⲁⲗ ⲉ̀ⲡ̀ϣⲱⲓ ϩⲁⲣⲟⲕ Ⲫⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛϫⲟⲥ.",
+        "ar": "أيها السيدُ الربُّ إلهُنا الخالقُ، غيرُ المرئي، غيرُ المحوي، غيرُ المستحيلِ، غيرُ المفحوصِ.\nالذي أرسَلَ نورَهُ الحقيقيَّ، ابنَهُ الوحيدَ يسوعَ المسيحَ، الكلمةَ الأزلي.\nالكائنَ في حضنِهِ الأبويِّ كلَّ حينٍ، أتى وحلَّ في الحشاءِ البتوليِّ غيرِ الدنِسِ، وَلَدَتْهُ وهي عذراءُ، وبتوليتُها مختومةٌ.\nإذ الملائكةُ تسبحُهُ، وأجنادُ السمواتِ ترتلُ لهُ، صارخينَ قائلينَ: ”قدوسٌ. قدوسٌ. قدوسٌ. ربُّ الجنودِ. السماءُ والأرضُ مملوءتانِ من مجدِكَ الأقدسِ.“\nهكذا أيضاً نحنُ الضعفاءَ، الخطاةَ إجعلْنا مستحقينَ معهُم يا سيدَنا الصالحَ محبَّ البشرِ.\nلكي بقلبٍ طاهرٍ، نسبحَكَ مَعَهُ مع الروحِ القدسِ، الثالوثِ القدوسِ المساوِي، ونرفَعَ أعينَنا إلى فوقُ، إليك أَيها الآبُ القدوسُ الذي في السمواتِ ونقولَ:",
+        "ph_en": "Fniv Epshois Pennouti pidimiourgos: ena-o-ratos: pia-koristos: enatreptos: ke a-metritos.\nFie-tafou-orp empefou-oini ena-lithinos: pefmonogenis enShiri Iisous Pikhrestos pilogos enaidios.\nFietki khen kenf empatrikon diapantos: afi afshopi khen timitra empartheniki a-molyntos: asmasf esoi emparthenos estov enje tesparthenia.\nEre niangelos hos e-rof: nem nistratia ente na nifiowi! erhymnos e-rof: evosh e-vol evgo emmos: je a-gios a-gios a-gios Kyrios savaoth: o ouranos ke i gi meh e-volkhen pek-ow-ou ethowav.\nPairiti a-non hon kha nigov enrefernovi: a-riten enemepsha nemow-ou penniv pia-gathos owoh emmairomi.\nHina khen ouhit efowav entenhos e-rok nemaf nem Pi-epnevma ethowav: Ti-etrias ethowav eno-moousios: owoh entenfai ennenval e-epshoi harok Fiot ethowav etkhen nifiowi owoh entengos.",
+        "ph_ar": "فنيف إبشويس بين نوتي بيديميورغوس: إن آ و راتوس: بي آ كوريستوس: إناتريبتوس: كى آ ميتريتوس.\nفي إى تافوورب إمبيف ووينى إن آ ليثينوس: بيف مونوغينيس إنشيرى ييسوس بي اخرستوس بيلوغوس إنايديوس.\nفييتكى خين كينف إم اب اتريكون ديابانتوس: اف إى افشوبى خين تيميترا إم اب ارثينيكى آ مولينتوس: اسماسف يسوى إم اب ارثينوس يستوف إنجى تيسبارثينيا.\nيرى نيانجيلوس هوس إى روف: نيم نيستراتيا إنتى نا نيفياوي! يرهيمنوس إى روف: يفوش إى فول يفجو إمموس: جى آ غيوس آ غيوس آ غيوس كيريوس سافاوث: و أورانوس كى إى غى ميه إى فولخين بيك إى وؤ يثواف.\nبايريتي آ نون هون خا نيجوف إنرإف يرنوفى: آ ريتين إنيمابشا نيموؤ بين نيف بي آ غاثوس أووه إممايرومى.\nهينا خين أوهيت إف واف إنتينهوس إى روك نيماف نيم بي ابنيفما يثواف: تياترياس يثواف إنو مووسيوس: أووه إنتينفاى إننينفال إى ابشوى هاروك فيوت يثواف يتخين نيفياوي أووه إنتينجوس.",
+        "ph": "Fniv Epshois Pennouti pidimiourgos: ena-o-ratos: pia-koristos: enatreptos: ke a-metritos.\nFie-tafou-orp empefou-oini ena-lithinos: pefmonogenis enShiri Iisous Pikhrestos pilogos enaidios.\nFietki khen kenf empatrikon diapantos: afi afshopi khen timitra empartheniki a-molyntos: asmasf esoi emparthenos estov enje tesparthenia.\nEre niangelos hos e-rof: nem nistratia ente na nifiowi! erhymnos e-rof: evosh e-vol evgo emmos: je a-gios a-gios a-gios Kyrios savaoth: o ouranos ke i gi meh e-volkhen pek-ow-ou ethowav.\nPairiti a-non hon kha nigov enrefernovi: a-riten enemepsha nemow-ou penniv pia-gathos owoh emmairomi.\nHina khen ouhit efowav entenhos e-rok nemaf nem Pi-epnevma ethowav: Ti-etrias ethowav eno-moousios: owoh entenfai ennenval e-epshoi harok Fiot ethowav etkhen nifiowi owoh entengos.\nفنيف إبشويس بين نوتي بيديميورغوس: إن آ و راتوس: بي آ كوريستوس: إناتريبتوس: كى آ ميتريتوس.\nفي إى تافوورب إمبيف ووينى إن آ ليثينوس: بيف مونوغينيس إنشيرى ييسوس بي اخرستوس بيلوغوس إنايديوس.\nفييتكى خين كينف إم اب اتريكون ديابانتوس: اف إى افشوبى خين تيميترا إم اب ارثينيكى آ مولينتوس: اسماسف يسوى إم اب ارثينوس يستوف إنجى تيسبارثينيا.\nيرى نيانجيلوس هوس إى روف: نيم نيستراتيا إنتى نا نيفياوي! يرهيمنوس إى روف: يفوش إى فول يفجو إمموس: جى آ غيوس آ غيوس آ غيوس كيريوس سافاوث: و أورانوس كى إى غى ميه إى فولخين بيك إى وؤ يثواف.\nبايريتي آ نون هون خا نيجوف إنرإف يرنوفى: آ ريتين إنيمابشا نيموؤ بين نيف بي آ غاثوس أووه إممايرومى.\nهينا خين أوهيت إف واف إنتينهوس إى روك نيماف نيم بي ابنيفما يثواف: تياترياس يثواف إنو مووسيوس: أووه إنتينفاى إننينفال إى ابشوى هاروك فيوت يثواف يتخين نيفياوي أووه إنتينجوس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Fraction — Advent & Nativity",
+            "ar": "قسمة صوم الميلاد وعيد الميلاد"
+          },
+          "text": {
+            "en": "O Master, Lord our God, the Creator—invisible, uncontainable, immutable, and immeasurable—",
+            "cop": "Ⲫⲛⲏⲃ Ⲡϭⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩϯ ⲡⲓⲇⲏⲙⲓⲟⲩⲣⲅⲟⲥ: ⲛ̀ⲁ̀ⲟ̀ⲣⲁⲧⲟⲥ: ⲡⲓⲁ̀ⲭⲱⲣⲓⲥⲧⲟⲥ: ⲛ̀ⲁⲧⲣⲉⲡⲧⲟⲥ: ⲕⲉ ⲁ̀ⲙⲉⲧⲣⲓⲧⲟⲥ.",
+            "ar": "أيها السيدُ الربُّ إلهُنا الخالقُ، غيرُ المرئي، غيرُ المحوي، غيرُ المستحيلِ، غيرُ المفحوصِ.",
+            "ph_en": "Fniv Epshois Pennouti pidimiourgos: ena-o-ratos: pia-koristos: enatreptos: ke a-metritos.",
+            "ph_ar": "فنيف إبشويس بين نوتي بيديميورغوس: إن آ و راتوس: بي آ كوريستوس: إناتريبتوس: كى آ ميتريتوس.",
+            "ph": "Fniv Epshois Pennouti pidimiourgos: ena-o-ratos: pia-koristos: enatreptos: ke a-metritos.\nفنيف إبشويس بين نوتي بيديميورغوس: إن آ و راتوس: بي آ كوريستوس: إناتريبتوس: كى آ ميتريتوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Advent & Nativity",
+            "ar": "قسمة صوم الميلاد وعيد الميلاد"
+          },
+          "text": {
+            "en": "who sent His true Light, His only-begotten Son, Jesus Christ the eternal Logos.",
+            "cop": "Ⲫⲏⲉ̀ⲧⲁϥⲟⲩⲱⲣⲡ ⲙ̀ⲡⲉϥⲟⲩⲱⲓⲛⲓ ⲛ̀ⲁ̀ⲗⲏⲑⲓⲛⲟⲥ: ⲡⲉϥⲙⲟⲛⲟⲅⲉⲛⲏⲥ ⲛ̀Ϣⲏⲣⲓ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲡⲓⲗⲟⲅⲟⲥ ⲛ̀ⲁⲓⲇⲓⲟⲥ.",
+            "ar": "الذي أرسَلَ نورَهُ الحقيقيَّ، ابنَهُ الوحيدَ يسوعَ المسيحَ، الكلمةَ الأزلي.",
+            "ph_en": "Fie-tafou-orp empefou-oini ena-lithinos: pefmonogenis enShiri Iisous Pikhrestos pilogos enaidios.",
+            "ph_ar": "في إى تافوورب إمبيف ووينى إن آ ليثينوس: بيف مونوغينيس إنشيرى ييسوس بي اخرستوس بيلوغوس إنايديوس.",
+            "ph": "Fie-tafou-orp empefou-oini ena-lithinos: pefmonogenis enShiri Iisous Pikhrestos pilogos enaidios.\nفي إى تافوورب إمبيف ووينى إن آ ليثينوس: بيف مونوغينيس إنشيرى ييسوس بي اخرستوس بيلوغوس إنايديوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Advent & Nativity",
+            "ar": "قسمة صوم الميلاد وعيد الميلاد"
+          },
+          "text": {
+            "en": "He who is in the Fatherly bosom at all times has come down and dwelt in the undefiled virginal womb. She, being a virgin, gave birth to Him, and her virginity is sealed.",
+            "cop": "Ⲫⲏⲉⲧⲭⲏ ϧⲉⲛ ⲕⲉⲛϥ ⲙ̀ⲡⲁⲧⲣⲓⲕⲟⲛ ⲇⲓⲁⲡⲁⲛⲧⲟⲥ: ⲁϥⲓ̀ ⲁϥϣⲱⲡⲓ ϧⲉⲛ ϯⲙⲏⲧⲣⲁ ⲙ̀ⲡⲁⲣⲑⲉⲛⲓⲕⲏ ⲁ̀ⲙⲟⲗⲩⲛⲧⲟⲥ: ⲁⲥⲙⲁⲥϥ ⲉⲥⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ ⲉⲥⲧⲟⲃ ⲛ̀ϫⲉ ⲧⲉⲥⲡⲁⲣⲑⲉⲛⲓⲁ.",
+            "ar": "الكائنَ في حضنِهِ الأبويِّ كلَّ حينٍ، أتى وحلَّ في الحشاءِ البتوليِّ غيرِ الدنِسِ، وَلَدَتْهُ وهي عذراءُ، وبتوليتُها مختومةٌ.",
+            "ph_en": "Fietki khen kenf empatrikon diapantos: afi afshopi khen timitra empartheniki a-molyntos: asmasf esoi emparthenos estov enje tesparthenia.",
+            "ph_ar": "فييتكى خين كينف إم اب اتريكون ديابانتوس: اف إى افشوبى خين تيميترا إم اب ارثينيكى آ مولينتوس: اسماسف يسوى إم اب ارثينوس يستوف إنجى تيسبارثينيا.",
+            "ph": "Fietki khen kenf empatrikon diapantos: afi afshopi khen timitra empartheniki a-molyntos: asmasf esoi emparthenos estov enje tesparthenia.\nفييتكى خين كينف إم اب اتريكون ديابانتوس: اف إى افشوبى خين تيميترا إم اب ارثينيكى آ مولينتوس: اسماسف يسوى إم اب ارثينوس يستوف إنجى تيسبارثينيا."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Advent & Nativity",
+            "ar": "قسمة صوم الميلاد وعيد الميلاد"
+          },
+          "text": {
+            "en": "Lo, the angels praise Him and the heavenly hosts chant to Him, proclaiming and saying, “Holy, holy, holy is the Lord of hosts. Heaven and earth are full of Your holy glory.”",
+            "cop": "Ⲉⲣⲉ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ ϩⲱⲥ ⲉ̀ⲣⲟϥ: ⲛⲉⲙ ⲛⲓⲥⲧⲣⲁⲧⲓⲁ ⲛ̀ⲧⲉ ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ! ⲉⲣϩⲩⲙⲛⲟⲥ ⲉ̀ⲣⲟϥ: ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱⲑ: ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲉ ⲏ̀ ⲅⲏ ⲙⲉϩ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲡⲉⲕⲱ̀ⲟⲩ ⲉⲑⲟⲩⲁⲃ.",
+            "ar": "إذ الملائكةُ تسبحُهُ، وأجنادُ السمواتِ ترتلُ لهُ، صارخينَ قائلينَ: ”قدوسٌ. قدوسٌ. قدوسٌ. ربُّ الجنودِ. السماءُ والأرضُ مملوءتانِ من مجدِكَ الأقدسِ.“",
+            "ph_en": "Ere niangelos hos e-rof: nem nistratia ente na nifiowi! erhymnos e-rof: evosh e-vol evgo emmos: je a-gios a-gios a-gios Kyrios savaoth: o ouranos ke i gi meh e-volkhen pek-ow-ou ethowav.",
+            "ph_ar": "يرى نيانجيلوس هوس إى روف: نيم نيستراتيا إنتى نا نيفياوي! يرهيمنوس إى روف: يفوش إى فول يفجو إمموس: جى آ غيوس آ غيوس آ غيوس كيريوس سافاوث: و أورانوس كى إى غى ميه إى فولخين بيك إى وؤ يثواف.",
+            "ph": "Ere niangelos hos e-rof: nem nistratia ente na nifiowi! erhymnos e-rof: evosh e-vol evgo emmos: je a-gios a-gios a-gios Kyrios savaoth: o ouranos ke i gi meh e-volkhen pek-ow-ou ethowav.\nيرى نيانجيلوس هوس إى روف: نيم نيستراتيا إنتى نا نيفياوي! يرهيمنوس إى روف: يفوش إى فول يفجو إمموس: جى آ غيوس آ غيوس آ غيوس كيريوس سافاوث: و أورانوس كى إى غى ميه إى فولخين بيك إى وؤ يثواف."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Advent & Nativity",
+            "ar": "قسمة صوم الميلاد وعيد الميلاد"
+          },
+          "text": {
+            "en": "Likewise, we too, the weak and sinful, make us worthy with them, O our good Master and Lover of Mankind,",
+            "cop": "Ⲡⲁⲓⲣⲏϯ ⲁ̀ⲛⲟⲛ ϩⲱⲛ ϧⲁ ⲛⲓϫⲱⲃ ⲛ̀ⲣⲉϥⲉⲣⲛⲟⲃⲓ: ⲁ̀ⲣⲓⲧⲉⲛ ⲛ̀ⲉⲙⲡ̀ϣⲁ ⲛⲉⲙⲱⲟⲩ ⲡⲉⲛⲛⲏⲃ ⲡⲓⲁ̀ⲅⲁⲑⲟⲥ ⲟⲩⲟϩ ⲙ̀ⲙⲁⲓⲣⲱⲙⲓ.",
+            "ar": "هكذا أيضاً نحنُ الضعفاءَ، الخطاةَ إجعلْنا مستحقينَ معهُم يا سيدَنا الصالحَ محبَّ البشرِ.",
+            "ph_en": "Pairiti a-non hon kha nigov enrefernovi: a-riten enemepsha nemow-ou penniv pia-gathos owoh emmairomi.",
+            "ph_ar": "بايريتي آ نون هون خا نيجوف إنرإف يرنوفى: آ ريتين إنيمابشا نيموؤ بين نيف بي آ غاثوس أووه إممايرومى.",
+            "ph": "Pairiti a-non hon kha nigov enrefernovi: a-riten enemepsha nemow-ou penniv pia-gathos owoh emmairomi.\nبايريتي آ نون هون خا نيجوف إنرإف يرنوفى: آ ريتين إنيمابشا نيموؤ بين نيف بي آ غاثوس أووه إممايرومى."
+          }
+        },
+        {
+          "title": {
+            "en": "Fraction — Advent & Nativity",
+            "ar": "قسمة صوم الميلاد وعيد الميلاد"
+          },
+          "text": {
+            "en": "that with a pure heart we may praise You, with Him and the Holy Spirit—the Co-essential Holy Trinity—and raise our eyes toward You, O holy Father, who is in the heavens, and say,",
+            "cop": "Ϩⲓⲛⲁ ϧⲉⲛ ⲟⲩϩⲏⲧ ⲉϥⲟⲩⲁⲃ ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ ⲛⲉⲙⲁϥ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: Ϯⲧ̀ⲣⲓⲁⲥ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲟ̀ⲙⲟⲟⲩⲥⲓⲟⲥ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛϥⲁⲓ ⲛ̀ⲛⲉⲛⲃⲁⲗ ⲉ̀ⲡ̀ϣⲱⲓ ϩⲁⲣⲟⲕ Ⲫⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛϫⲟⲥ.",
+            "ar": "لكي بقلبٍ طاهرٍ، نسبحَكَ مَعَهُ مع الروحِ القدسِ، الثالوثِ القدوسِ المساوِي، ونرفَعَ أعينَنا إلى فوقُ، إليك أَيها الآبُ القدوسُ الذي في السمواتِ ونقولَ:",
+            "ph_en": "Hina khen ouhit efowav entenhos e-rok nemaf nem Pi-epnevma ethowav: Ti-etrias ethowav eno-moousios: owoh entenfai ennenval e-epshoi harok Fiot ethowav etkhen nifiowi owoh entengos.",
+            "ph_ar": "هينا خين أوهيت إف واف إنتينهوس إى روك نيماف نيم بي ابنيفما يثواف: تياترياس يثواف إنو مووسيوس: أووه إنتينفاى إننينفال إى ابشوى هاروك فيوت يثواف يتخين نيفياوي أووه إنتينجوس.",
+            "ph": "Hina khen ouhit efowav entenhos e-rok nemaf nem Pi-epnevma ethowav: Ti-etrias ethowav eno-moousios: owoh entenfai ennenval e-epshoi harok Fiot ethowav etkhen nifiowi owoh entengos.\nهينا خين أوهيت إف واف إنتينهوس إى روك نيماف نيم بي ابنيفما يثواف: تياترياس يثواف إنو مووسيوس: أووه إنتينفاى إننينفال إى ابشوى هاروك فيوت يثواف يتخين نيفياوي أووه إنتينجوس."
+          }
+        }
+      ]
+    }
+  ]
+}

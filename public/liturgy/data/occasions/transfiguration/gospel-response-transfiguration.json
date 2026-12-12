@@ -1,0 +1,55 @@
+{
+  "title": {
+    "en": "Gospel Response — Transfiguration",
+    "ar": "مرد الإنجيل — التجلي"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Transfiguration",
+        "ar": "مرد الإنجيل — التجلي",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "O You, who transfigured on Mount Tabor Calling Moses out of the tomb And Elijah from the heaven Revealing Your majesty to your holy apostles.\nAlleluia (4) Jesus Christ, the Son of God, was transfigured on mount Tabor.",
+        "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϣⲟⲃⲧϥ ⲉ̀ϫⲉⲛ ⲡⲓⲧⲱⲟⲩ ⲛ̀Ⲑⲁⲃⲱⲣ.",
+        "ar": "يا من تجليت علي طور تابور: داعيا موسى من وسط القبور: و من السماء إيليا الغيور: مظهرا جلالك أمام رسلك القديسين.\nالليلويا (4) يسوع المسيح ابن الله تجلي علي طور تابور.",
+        "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshovtf e-jen pitow-ou enThavor.",
+        "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشوفتف إى جين بيتوؤ إنثافور.",
+        "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshovtf e-jen pitow-ou enThavor.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشوفتف إى جين بيتوؤ إنثافور."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Transfiguration",
+            "ar": "مرد الإنجيل — التجلي"
+          },
+          "text": {
+            "en": "O You, who transfigured on Mount Tabor Calling Moses out of the tomb And Elijah from the heaven Revealing Your majesty to your holy apostles.",
+            "ar": "يا من تجليت علي طور تابور: داعيا موسى من وسط القبور: و من السماء إيليا الغيور: مظهرا جلالك أمام رسلك القديسين."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Transfiguration",
+            "ar": "مرد الإنجيل — التجلي"
+          },
+          "text": {
+            "en": "Alleluia (4) Jesus Christ, the Son of God, was transfigured on mount Tabor.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁϥϣⲟⲃⲧϥ ⲉ̀ϫⲉⲛ ⲡⲓⲧⲱⲟⲩ ⲛ̀Ⲑⲁⲃⲱⲣ.",
+            "ar": "الليلويا (4) يسوع المسيح ابن الله تجلي علي طور تابور.",
+            "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshovtf e-jen pitow-ou enThavor.",
+            "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشوفتف إى جين بيتوؤ إنثافور.",
+            "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: afshovtf e-jen pitow-ou enThavor.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: افشوفتف إى جين بيتوؤ إنثافور."
+          }
+        }
+      ]
+    }
+  ]
+}

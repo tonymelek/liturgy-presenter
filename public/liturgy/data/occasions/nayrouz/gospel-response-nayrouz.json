@@ -1,0 +1,55 @@
+{
+  "title": {
+    "en": "Gospel Response — Nayrouz",
+    "ar": "مرد الإنجيل — النيروز"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Nayrouz",
+        "ar": "مرد الإنجيل — النيروز",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Behold the Spirit of the Lord anointed Me To the poor, He sent Me And to the broken-hearted and wretched To preach an acceptable year for salvation.\nAlleluia (4) Bless the crown of the year with Your goodness, O Lord.",
+        "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲥⲙⲟⲩ ⲉ̀ⲡⲓⲭ̀ⲗⲟⲙ ⲛ̀ⲧⲉ ϯⲣⲟⲙⲡⲓ: ϩⲓⲧⲉⲛ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ Ⲡϭⲟⲓⲥ.",
+        "ar": "ها روح الرب قد مسحني: و إلى المساكين قد أرسلني: والمنسحقين بلأسر والحزانى: ولأنادى بعام مقبول لخلاص النفوس.\nالليلويا (4) بارك اكليل السنة بصلاحك، يارب.",
+        "ph_en": "Allilowia (d︦) Smou e-pi-eklom ente tirompi: hiten tekmetekristos Epshois.",
+        "ph_ar": "الليلاويا (د︦) سمو إى بي اكلوم إنتى تيرومبى: هيتين تإك ميتاكريستوس إبشويس.",
+        "ph": "Allilowia (d︦) Smou e-pi-eklom ente tirompi: hiten tekmetekristos Epshois.\nالليلاويا (د︦) سمو إى بي اكلوم إنتى تيرومبى: هيتين تإك ميتاكريستوس إبشويس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Nayrouz",
+            "ar": "مرد الإنجيل — النيروز"
+          },
+          "text": {
+            "en": "Behold the Spirit of the Lord anointed Me To the poor, He sent Me And to the broken-hearted and wretched To preach an acceptable year for salvation.",
+            "ar": "ها روح الرب قد مسحني: و إلى المساكين قد أرسلني: والمنسحقين بلأسر والحزانى: ولأنادى بعام مقبول لخلاص النفوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Nayrouz",
+            "ar": "مرد الإنجيل — النيروز"
+          },
+          "text": {
+            "en": "Alleluia (4) Bless the crown of the year with Your goodness, O Lord.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲥⲙⲟⲩ ⲉ̀ⲡⲓⲭ̀ⲗⲟⲙ ⲛ̀ⲧⲉ ϯⲣⲟⲙⲡⲓ: ϩⲓⲧⲉⲛ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ Ⲡϭⲟⲓⲥ.",
+            "ar": "الليلويا (4) بارك اكليل السنة بصلاحك، يارب.",
+            "ph_en": "Allilowia (d︦) Smou e-pi-eklom ente tirompi: hiten tekmetekristos Epshois.",
+            "ph_ar": "الليلاويا (د︦) سمو إى بي اكلوم إنتى تيرومبى: هيتين تإك ميتاكريستوس إبشويس.",
+            "ph": "Allilowia (d︦) Smou e-pi-eklom ente tirompi: hiten tekmetekristos Epshois.\nالليلاويا (د︦) سمو إى بي اكلوم إنتى تيرومبى: هيتين تإك ميتاكريستوس إبشويس."
+          }
+        }
+      ]
+    }
+  ]
+}

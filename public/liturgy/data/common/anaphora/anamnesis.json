@@ -1,0 +1,29 @@
+{
+  "title": {
+    "en": "Anamnesis (Amen, Amen, Amen, Your Death O Lord)",
+    "ar": "آمين آمين آمين بموتك يارب نبشر"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Anamnesis (Amen, Amen, Amen, Your Death O Lord)",
+        "ar": "آمين آمين آمين بموتك يارب نبشر",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Amen. Amen. Amen. Your Death, O Lord, we proclaim; Your Holy Resurrection and Ascension into the Heavens, we confess. We praise You, we bless You, we thank You, O Lord, and we entreat You, O our God.",
+        "cop": "Ⲁⲙⲏⲛ ⲁ̀ⲙⲏⲛ ⲁ̀ⲙⲏⲛ, ⲧⲟⲛ ⲑⲁⲛⲁⲧⲟⲛ ⲥⲟⲩ Ⲕⲩⲣⲓⲉ̀ ⲕⲁⲧⲁⲅⲅⲉⲗⲟⲙⲉⲛ, ⲕⲉ ⲧⲏⲛ ⲁ̀ⲅⲓⲁⲛ ⲥⲟⲩ ⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲛ ⲕⲉ ⲧⲏⲛ ⲁ̀ⲛⲁⲗⲏⲯⲓⲛ ⲥⲟⲩ ⲉⲛ ⲧⲓⲥ ⲟⲩⲣⲁⲛⲓⲥ ⲥⲉ ⲟ̀ⲙⲟⲗⲟⲅⲟⲩⲙⲉⲛ. Ⲥⲉ ⲉ̀ⲛⲟⲩⲙⲉⲛ ⲥⲉ ⲉⲩⲗⲟⲅⲟⲩⲙⲉⲛ ⲥⲓ ⲉⲩⲭⲁⲣⲓⲥⲧⲟⲩⲙⲉⲛ Ⲕⲩⲣⲓⲉ̀, ⲕⲉ ⲇⲉⲟ̀ⲙⲉⲑⲁ ⲥⲟⲩ ⲟ̀ Ⲑⲉⲟⲥ ⲏ̀ⲙⲱⲛ.",
+        "ar": "آمين. آمين. آمين. بموتك يارب نبشر، وبقيامتك المقدسة وصعودك إلي السموات، نعترف. نسبحك، نباركك، نشكرك يارب ونتضرع إليك يا إلهنا.",
+        "ph": "Amen Amen Amen ton thanaton sou Kyrie katangelomen, ke tin agian sou anastasin ke tin analempsin sou en tis ouranis se omologoumen. Se enoumen se evlogoumen si evkharistoumen Kyrie ke zeometha sou o Theos imon.\nامين امين امين طون ثانا طونسو كيريي كطان جي لو مين. كي تين اجيان سو اناستاسين. كي تين انالي مبسين سو. سي اينو مين سي افلوجومين سي افخاريس تومين كي رييي كي ذي او ميتا سو او ثيئوس ايمون",
+        "ph_en": "Amen Amen Amen ton thanaton sou Kyrie katangelomen, ke tin agian sou anastasin ke tin analempsin sou en tis ouranis se omologoumen. Se enoumen se evlogoumen si evkharistoumen Kyrie ke zeometha sou o Theos imon.",
+        "ph_ar": "امين امين امين طون ثانا طونسو كيريي كطان جي لو مين. كي تين اجيان سو اناستاسين. كي تين انالي مبسين سو. سي اينو مين سي افلوجومين سي افخاريس تومين كي رييي كي ذي او ميتا سو او ثيئوس ايمون"
+      }
+    }
+  ]
+}

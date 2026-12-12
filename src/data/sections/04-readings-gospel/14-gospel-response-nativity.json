@@ -1,0 +1,61 @@
+{
+  "title": {
+    "en": "Gospel Response — Nativity",
+    "ar": "مرد الإنجيل — الميلاد"
+  },
+  "season": "nativity",
+  "slot": "gospel-response",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Gospel Response — Nativity",
+        "ar": "مرد الإنجيل — الميلاد",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "The One without flesh became flesh and the Logos became incarnate; the One without beginning was born the One outside of time became subject to time.\nAlleluia (4). Jesus Christ the Son of God, who was born in Bethlehem.",
+        "cop": "Ϫⲉ ⲡⲓⲁⲧⲥⲁⲣⲝ ⲁϥϭⲓⲥⲁⲣⲝ: ⲟⲩⲟϩ ⲡⲓⲗⲟⲅⲟⲥ ⲁϥϧ̀ⲑⲁⲓ: ⲡⲓⲁⲧⲁⲣⲭⲏ ⲁϥⲉⲣϩⲏⲧⲥ: ⲡⲓⲁⲧⲥⲏⲟⲩ ⲁϥϣⲱⲡⲓ ϧⲁ ⲟⲩⲭ̀ⲣⲟⲛⲟⲥ.\nⲀⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲫⲏⲉⲧⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+        "ar": "لأن الغير متجسد تجسد والكلمة تجسم غير المبتدئ ابتدأ وغير الزمني صار تحت الزمان.\nالليلويا(4) يسوع المسيح ابن الله الذي ولد في بيت لحم.",
+        "ph_en": "Je piatsarks afshisarks: owoh pilogos afekhthai: piatarki aferhits: piatsiou afshopi kha ou-ekronos.\nAllilowia (d︦) Iisous Pikhrestos Pshiri emFti: fietavmasf khen Vithleem.",
+        "ph_ar": "جى بياتساركس افشيساركس: أووه بيلوغوس افاخثاى: بياتاركى افيرهيتس: بياتسيو افشوبى خا أواكرونوس.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: فييتافماسف خين فيثلييم.",
+        "ph": "Je piatsarks afshisarks: owoh pilogos afekhthai: piatarki aferhits: piatsiou afshopi kha ou-ekronos.\nAllilowia (d︦) Iisous Pikhrestos Pshiri emFti: fietavmasf khen Vithleem.\nجى بياتساركس افشيساركس: أووه بيلوغوس افاخثاى: بياتاركى افيرهيتس: بياتسيو افشوبى خا أواكرونوس.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: فييتافماسف خين فيثلييم."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Gospel Response — Nativity",
+            "ar": "مرد الإنجيل — الميلاد"
+          },
+          "text": {
+            "en": "The One without flesh became flesh and the Logos became incarnate; the One without beginning was born the One outside of time became subject to time.",
+            "cop": "Ϫⲉ ⲡⲓⲁⲧⲥⲁⲣⲝ ⲁϥϭⲓⲥⲁⲣⲝ: ⲟⲩⲟϩ ⲡⲓⲗⲟⲅⲟⲥ ⲁϥϧ̀ⲑⲁⲓ: ⲡⲓⲁⲧⲁⲣⲭⲏ ⲁϥⲉⲣϩⲏⲧⲥ: ⲡⲓⲁⲧⲥⲏⲟⲩ ⲁϥϣⲱⲡⲓ ϧⲁ ⲟⲩⲭ̀ⲣⲟⲛⲟⲥ.",
+            "ar": "لأن الغير متجسد تجسد والكلمة تجسم غير المبتدئ ابتدأ وغير الزمني صار تحت الزمان.",
+            "ph_en": "Je piatsarks afshisarks: owoh pilogos afekhthai: piatarki aferhits: piatsiou afshopi kha ou-ekronos.",
+            "ph_ar": "جى بياتساركس افشيساركس: أووه بيلوغوس افاخثاى: بياتاركى افيرهيتس: بياتسيو افشوبى خا أواكرونوس.",
+            "ph": "Je piatsarks afshisarks: owoh pilogos afekhthai: piatarki aferhits: piatsiou afshopi kha ou-ekronos.\nجى بياتساركس افشيساركس: أووه بيلوغوس افاخثاى: بياتاركى افيرهيتس: بياتسيو افشوبى خا أواكرونوس."
+          }
+        },
+        {
+          "title": {
+            "en": "Gospel Response — Nativity",
+            "ar": "مرد الإنجيل — الميلاد"
+          },
+          "text": {
+            "en": "Alleluia (4). Jesus Christ the Son of God, who was born in Bethlehem.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ (ⲇ︦) Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲫⲏⲉⲧⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+            "ar": "الليلويا(4) يسوع المسيح ابن الله الذي ولد في بيت لحم.",
+            "ph_en": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: fietavmasf khen Vithleem.",
+            "ph_ar": "الليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: فييتافماسف خين فيثلييم.",
+            "ph": "Allilowia (d︦) Iisous Pikhrestos Pshiri emFti: fietavmasf khen Vithleem.\nالليلاويا (د︦) ييسوس بي اخرستوس بشيرى إم اف تي: فييتافماسف خين فيثلييم."
+          }
+        }
+      ]
+    }
+  ]
+}

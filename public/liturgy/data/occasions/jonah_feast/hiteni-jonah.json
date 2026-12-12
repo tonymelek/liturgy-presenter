@@ -1,0 +1,45 @@
+{
+  "title": {
+    "en": "Hiteni — Jonah the Prophet",
+    "ar": "هيتين — يونان النبي"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Jonah the Prophet",
+        "ar": "هيتين — يونان النبي",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the prayers of the Preacher of the Ninevites, Jonah the Prophet; O Lord, grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲓⲣⲉϥϩⲓⲱⲓϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉⲙⲚⲓⲛⲉⲩⲏ̀ Ⲓⲱⲛⲁⲥ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بصلوات كاروز أهل نينوي يونان النبي ياربُ أنعم علينا بمغفرة خطايانا.",
+        "ph_en": "Hiten nievki ente pirefhioish ente niremNinevi Ionas pi-eprofitis: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.",
+        "ph_ar": "هيتين نييفكى إنتى بيرإف هيويش إنتى نيريمنينيف إى يوناس بي ابروفيتيس: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى.",
+        "ph": "Hiten nievki ente pirefhioish ente niremNinevi Ionas pi-eprofitis: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.\nهيتين نييفكى إنتى بيرإف هيويش إنتى نيريمنينيف إى يوناس بي ابروفيتيس: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Hiteni — Jonah the Prophet",
+            "ar": "هيتين — يونان النبي"
+          },
+          "text": {
+            "en": "Through the prayers of the Preacher of the Ninevites, Jonah the Prophet; O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲓⲣⲉϥϩⲓⲱⲓϣ ⲛ̀ⲧⲉ ⲛⲓⲣⲉⲙⲚⲓⲛⲉⲩⲏ̀ Ⲓⲱⲛⲁⲥ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات كاروز أهل نينوي يونان النبي ياربُ أنعم علينا بمغفرة خطايانا.",
+            "ph_en": "Hiten nievki ente pirefhioish ente niremNinevi Ionas pi-eprofitis: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.",
+            "ph_ar": "هيتين نييفكى إنتى بيرإف هيويش إنتى نيريمنينيف إى يوناس بي ابروفيتيس: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى.",
+            "ph": "Hiten nievki ente pirefhioish ente niremNinevi Ionas pi-eprofitis: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.\nهيتين نييفكى إنتى بيرإف هيويش إنتى نيريمنينيف إى يوناس بي ابروفيتيس: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى."
+          }
+        }
+      ]
+    }
+  ]
+}

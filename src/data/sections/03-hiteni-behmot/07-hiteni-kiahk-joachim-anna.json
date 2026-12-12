@@ -1,0 +1,47 @@
+{
+  "title": {
+    "en": "Hiteni — Kiahk: Joachim & Anna",
+    "ar": "هيتين كيهك — يواقيم وحنة"
+  },
+  "season": "kiahk",
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Kiahk: Joachim & Anna",
+        "ar": "هيتين كيهك — يواقيم وحنة",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the prayers: of the blessed elders: Joachim and Anna: O Lord, grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ: ⲛ̀ⲧⲉ ⲛⲓϧⲉⲗⲗⲟⲓ ⲉⲧ̀ⲥⲙⲁⲣⲱⲟⲩⲧ: Ⲓⲱⲁⲕⲓⲙ ⲛⲉⲙ Ⲁⲛⲛⲁ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بصلوات الشيخين المباركين يواقيم وحنه يارب...",
+        "ph_en": "Hiten nievki: ente nikhelloi e-etsmarow-out: Ioakim nem Anna: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.",
+        "ph_ar": "هيتين نييفكى: إنتى نيخيللوى ياتسماروؤت: يواكيم نيم اننا: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى.",
+        "ph": "Hiten nievki: ente nikhelloi e-etsmarow-out: Ioakim nem Anna: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.\nهيتين نييفكى: إنتى نيخيللوى ياتسماروؤت: يواكيم نيم اننا: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Hiteni — Kiahk: Joachim & Anna",
+            "ar": "هيتين كيهك — يواقيم وحنة"
+          },
+          "text": {
+            "en": "Through the prayers: of the blessed elders: Joachim and Anna: O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ: ⲛ̀ⲧⲉ ⲛⲓϧⲉⲗⲗⲟⲓ ⲉⲧ̀ⲥⲙⲁⲣⲱⲟⲩⲧ: Ⲓⲱⲁⲕⲓⲙ ⲛⲉⲙ Ⲁⲛⲛⲁ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات الشيخين المباركين يواقيم وحنه يارب...",
+            "ph_en": "Hiten nievki: ente nikhelloi e-etsmarow-out: Ioakim nem Anna: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.",
+            "ph_ar": "هيتين نييفكى: إنتى نيخيللوى ياتسماروؤت: يواكيم نيم اننا: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى.",
+            "ph": "Hiten nievki: ente nikhelloi e-etsmarow-out: Ioakim nem Anna: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.\nهيتين نييفكى: إنتى نيخيللوى ياتسماروؤت: يواكيم نيم اننا: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى."
+          }
+        }
+      ]
+    }
+  ],
+  "insertAfter": "hiteni-heavenly-orders"
+}

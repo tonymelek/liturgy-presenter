@@ -1,0 +1,87 @@
+{
+  "title": {
+    "en": "Watos Aspasmos — Kiahk (Gabriel)",
+    "ar": "الاسبسمس الواطس — كيهك (غبريال)"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Watos Aspasmos — Kiahk (Gabriel)",
+        "ar": "الاسبسمس الواطس — كيهك (غبريال)",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Gabriel the angel announced glad tidings to the Virgin, saying, “Hail, O full of grace, the Lord is with you.”\nYou will conceive and give birth to a Son, His name shall be called Jesus,” so the wise (one) answered, “Your will Lord, let it be.”\nAlleluia, Alleluia, Alleluia. Who was born of the Father before all the ages, save us and have mercy upon us.\nHoly, holy, holy, Lord of hosts, heaven and earth are full of Your holy glory.",
+        "cop": "Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁⲅⲅⲉⲗⲟⲥ ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ϫⲉ ⲭⲉⲣⲉ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ: ⲟⲩⲟϩ Ⲡϭⲟⲓⲥ ϣⲟⲡ ⲛⲉⲙⲉ.\nⲦⲉⲣⲁⲉⲣⲃⲟⲕⲓ ⲟⲩⲟϩ ⲛ̀ⲧⲉⲙⲓⲥⲓ ⲛ̀ⲟⲩϣⲏⲣⲓ: ⲉⲩⲉ̀ⲙⲟⲩϯ ⲉ̀ⲡⲉϥⲣⲁⲛ ϫⲉ Ⲓⲏⲥⲟⲩⲥ: ⲁⲥⲉⲣⲟⲩⲱ ⲛ̀ϫⲉ ϯⲥⲁⲃⲉ: ⲡⲉⲧⲉϩⲛⲁⲕ Ⲡϭⲟⲓⲥ ⲙⲁⲣⲉϥϣⲱⲡⲓ\nⲀⲗⲗⲏⲗⲟⲩⲓⲁ Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲫ̀ⲓⲱⲧ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.\nⲀ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ: Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱⲑ: ⲡ̀ⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲉ ⲏ̀ ⲅⲏ ⲧⲏⲥ ⲁ̀ⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ.",
+        "ar": "غُبريــال الملاك بشر العذراء قائلا افرحي يا ممتلئة نعمة الرب معك\nستحبلين وتلدين ابنا ويدعى اسمه يسوع. فأجابت الحكيمة لتكن مشيئتك يارب\nالليلويا الليلويا الليلويا المولود من الآب قبل كل الدهور خلصنا وارحمنا.\nقدوس. قدوس. قدوس. رب الصاباؤوت. السماء والأرض مملوءتان من مجدك الأقدس",
+        "ph_en": "Gavriil piangelos afhishennoufi entiparthenos: je Shere thiethmeh enehmot: owoh Epshois shop neme.\nTeraervoki owoh entemisi enoushiri: eve-mouti e-pefran je Iisous: aserou-o enje tisave: petehnak Epshois marefshopi\nAllilowia Allilowia Allilowia Pimisi e-vol khen efiot khagow-ou ennie-on tirou: soti emmon owoh nai nan.\nA-gios a-gios a-gios: Kyrios savaoth: epliris o ouranos ke i gi tis a-gias sou zoxis.",
+        "ph_ar": "غافرييل بيانجيلوس افهيشيننوفى إنتيبارثينوس: جى شيرى ثييثميه إناهموت: أووه إبشويس شوب نيمى.\nتيرايرفوكى أووه إنتيميسى إنوشيرى: يف إى موتي إى بيف ران جى ييسوس: اسيروو إنجى تيسافى: بيتيهناك إبشويس مارإف شوبى\nالليلاويا الليلاويا الليلاويا بيميسى إى فول خين إفيوت خاجوؤ إنني إى ون تيرو: سوتي إممون أووه ناى نان.\nآ غيوس آ غيوس آ غيوس: كيريوس سافاوث: إبليريس و أورانوس كى إى غى تيس آ غياس سو ذوكسيس.",
+        "ph": "Gavriil piangelos afhishennoufi entiparthenos: je Shere thiethmeh enehmot: owoh Epshois shop neme.\nTeraervoki owoh entemisi enoushiri: eve-mouti e-pefran je Iisous: aserou-o enje tisave: petehnak Epshois marefshopi\nAllilowia Allilowia Allilowia Pimisi e-vol khen efiot khagow-ou ennie-on tirou: soti emmon owoh nai nan.\nA-gios a-gios a-gios: Kyrios savaoth: epliris o ouranos ke i gi tis a-gias sou zoxis.\nغافرييل بيانجيلوس افهيشيننوفى إنتيبارثينوس: جى شيرى ثييثميه إناهموت: أووه إبشويس شوب نيمى.\nتيرايرفوكى أووه إنتيميسى إنوشيرى: يف إى موتي إى بيف ران جى ييسوس: اسيروو إنجى تيسافى: بيتيهناك إبشويس مارإف شوبى\nالليلاويا الليلاويا الليلاويا بيميسى إى فول خين إفيوت خاجوؤ إنني إى ون تيرو: سوتي إممون أووه ناى نان.\nآ غيوس آ غيوس آ غيوس: كيريوس سافاوث: إبليريس و أورانوس كى إى غى تيس آ غياس سو ذوكسيس."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Watos Aspasmos — Kiahk (Gabriel)",
+            "ar": "الاسبسمس الواطس — كيهك (غبريال)"
+          },
+          "text": {
+            "en": "Gabriel the angel announced glad tidings to the Virgin, saying, “Hail, O full of grace, the Lord is with you.”",
+            "cop": "Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓⲁⲅⲅⲉⲗⲟⲥ ⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ϫⲉ ⲭⲉⲣⲉ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ: ⲟⲩⲟϩ Ⲡϭⲟⲓⲥ ϣⲟⲡ ⲛⲉⲙⲉ.",
+            "ar": "غُبريــال الملاك بشر العذراء قائلا افرحي يا ممتلئة نعمة الرب معك",
+            "ph_en": "Gavriil piangelos afhishennoufi entiparthenos: je Shere thiethmeh enehmot: owoh Epshois shop neme.",
+            "ph_ar": "غافرييل بيانجيلوس افهيشيننوفى إنتيبارثينوس: جى شيرى ثييثميه إناهموت: أووه إبشويس شوب نيمى.",
+            "ph": "Gavriil piangelos afhishennoufi entiparthenos: je Shere thiethmeh enehmot: owoh Epshois shop neme.\nغافرييل بيانجيلوس افهيشيننوفى إنتيبارثينوس: جى شيرى ثييثميه إناهموت: أووه إبشويس شوب نيمى."
+          }
+        },
+        {
+          "title": {
+            "en": "Watos Aspasmos — Kiahk (Gabriel)",
+            "ar": "الاسبسمس الواطس — كيهك (غبريال)"
+          },
+          "text": {
+            "en": "You will conceive and give birth to a Son, His name shall be called Jesus,” so the wise (one) answered, “Your will Lord, let it be.”",
+            "cop": "Ⲧⲉⲣⲁⲉⲣⲃⲟⲕⲓ ⲟⲩⲟϩ ⲛ̀ⲧⲉⲙⲓⲥⲓ ⲛ̀ⲟⲩϣⲏⲣⲓ: ⲉⲩⲉ̀ⲙⲟⲩϯ ⲉ̀ⲡⲉϥⲣⲁⲛ ϫⲉ Ⲓⲏⲥⲟⲩⲥ: ⲁⲥⲉⲣⲟⲩⲱ ⲛ̀ϫⲉ ϯⲥⲁⲃⲉ: ⲡⲉⲧⲉϩⲛⲁⲕ Ⲡϭⲟⲓⲥ ⲙⲁⲣⲉϥϣⲱⲡⲓ",
+            "ar": "ستحبلين وتلدين ابنا ويدعى اسمه يسوع. فأجابت الحكيمة لتكن مشيئتك يارب",
+            "ph_en": "Teraervoki owoh entemisi enoushiri: eve-mouti e-pefran je Iisous: aserou-o enje tisave: petehnak Epshois marefshopi",
+            "ph_ar": "تيرايرفوكى أووه إنتيميسى إنوشيرى: يف إى موتي إى بيف ران جى ييسوس: اسيروو إنجى تيسافى: بيتيهناك إبشويس مارإف شوبى",
+            "ph": "Teraervoki owoh entemisi enoushiri: eve-mouti e-pefran je Iisous: aserou-o enje tisave: petehnak Epshois marefshopi\nتيرايرفوكى أووه إنتيميسى إنوشيرى: يف إى موتي إى بيف ران جى ييسوس: اسيروو إنجى تيسافى: بيتيهناك إبشويس مارإف شوبى"
+          }
+        },
+        {
+          "title": {
+            "en": "Watos Aspasmos — Kiahk (Gabriel)",
+            "ar": "الاسبسمس الواطس — كيهك (غبريال)"
+          },
+          "text": {
+            "en": "Alleluia, Alleluia, Alleluia. Who was born of the Father before all the ages, save us and have mercy upon us.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲫ̀ⲓⲱⲧ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.",
+            "ar": "الليلويا الليلويا الليلويا المولود من الآب قبل كل الدهور خلصنا وارحمنا.",
+            "ph_en": "Allilowia Allilowia Allilowia Pimisi e-vol khen efiot khagow-ou ennie-on tirou: soti emmon owoh nai nan.",
+            "ph_ar": "الليلاويا الليلاويا الليلاويا بيميسى إى فول خين إفيوت خاجوؤ إنني إى ون تيرو: سوتي إممون أووه ناى نان.",
+            "ph": "Allilowia Allilowia Allilowia Pimisi e-vol khen efiot khagow-ou ennie-on tirou: soti emmon owoh nai nan.\nالليلاويا الليلاويا الليلاويا بيميسى إى فول خين إفيوت خاجوؤ إنني إى ون تيرو: سوتي إممون أووه ناى نان."
+          }
+        },
+        {
+          "title": {
+            "en": "Watos Aspasmos — Kiahk (Gabriel)",
+            "ar": "الاسبسمس الواطس — كيهك (غبريال)"
+          },
+          "text": {
+            "en": "Holy, holy, holy, Lord of hosts, heaven and earth are full of Your holy glory.",
+            "cop": "Ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ: Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱⲑ: ⲡ̀ⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲉ ⲏ̀ ⲅⲏ ⲧⲏⲥ ⲁ̀ⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ.",
+            "ar": "قدوس. قدوس. قدوس. رب الصاباؤوت. السماء والأرض مملوءتان من مجدك الأقدس",
+            "ph_en": "A-gios a-gios a-gios: Kyrios savaoth: epliris o ouranos ke i gi tis a-gias sou zoxis.",
+            "ph_ar": "آ غيوس آ غيوس آ غيوس: كيريوس سافاوث: إبليريس و أورانوس كى إى غى تيس آ غياس سو ذوكسيس.",
+            "ph": "A-gios a-gios a-gios: Kyrios savaoth: epliris o ouranos ke i gi tis a-gias sou zoxis.\nآ غيوس آ غيوس آ غيوس: كيريوس سافاوث: إبليريس و أورانوس كى إى غى تيس آ غياس سو ذوكسيس."
+          }
+        }
+      ]
+    }
+  ]
+}

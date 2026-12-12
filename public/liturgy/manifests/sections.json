@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "offering-thanksgiving",
+      "number": "01",
+      "title": {
+        "en": "Offering of the Lamb & Prayer of Thanksgiving",
+        "ar": "تقديم الحمل وصلاة الشكر"
+      },
+      "subtitle": {
+        "en": "Kyrie Eleison (41x), Holy Holy Holy, All El-Korban, Alleluia & Thanksgiving Prayer"
+      }
+    },
+    {
+      "id": "absolution-taishori",
+      "number": "02",
+      "title": {
+        "en": "Absolution of the Servants & Tai Shori",
+        "ar": "تحليل الخدام وطاي شوري"
+      },
+      "subtitle": {
+        "en": "Absolution of the Servants, Sothis Amin, and The Censer of Gold (Tai Shori)",
+        "ar": "تحليل الخدام، سوثيس آمين، وطاي شوري"
+      }
+    },
+    {
+      "id": "hiteni-behmot",
+      "number": "03",
+      "title": {
+        "en": "Hiteni (Intercessions) & Behmot Ghar",
+        "ar": "الهيتنيات وبي إهموت غار"
+      },
+      "subtitle": {
+        "en": "Intercessions of St. Mary, Archangel Michael, Apostles, Martyrs, Saints & Behmot Ghar"
+      }
+    },
+    {
+      "id": "readings-gospel",
+      "number": "04",
+      "title": {
+        "en": "Liturgy Readings, Praxis Response, Trisagion & Gospel",
+        "ar": "قراءات القداس ومرد الإبركسيس والثلاث تقديسات والإنجيل"
+      },
+      "subtitle": {
+        "en": "Pauline, Catholic, Praxis, Apou-ekhroo, Agioc o Qeoc, Prayer for Gospel & Psalm Response"
+      }
+    },
+    {
+      "id": "creed-reconciliation",
+      "number": "05",
+      "title": {
+        "en": "Orthodox Creed & Prayer of Reconciliation",
+        "ar": "قانون الإيمان وصلاة الصلح"
+      },
+      "subtitle": {
+        "en": "Nicene Creed, Prayer of Reconciliation, Aspasmos Adam (Rejoice O Mary) & Kiss of Peace"
+      }
+    },
+    {
+      "id": "anaphora",
+      "number": "06",
+      "title": {
+        "en": "The Anaphora of Saint Basil",
+        "ar": "القداس الباسيلي (الأنافورا)"
+      },
+      "subtitle": {
+        "en": "A Mercy of Peace, Sanctus (Agios), Institution Narrative & Epiclesis"
+      }
+    },
+    {
+      "id": "litanies-commemoration",
+      "number": "07",
+      "title": {
+        "en": "The Seven Litanies & Commemoration of the Saints",
+        "ar": "الأواشي السبع ومجمع القديسين والترحيم"
+      },
+      "subtitle": {
+        "en": "Peace, Fathers, Clergy, Place, Season (Waters/Plants/Fruits), Oblations, Saints & Diptych"
+      }
+    },
+    {
+      "id": "fraction-confession",
+      "number": "08",
+      "title": {
+        "en": "Fraction, Lord's Prayer & The Confession",
+        "ar": "القسمة وأبانا الذي في السموات والاعتراف"
+      },
+      "subtitle": {
+        "en": "Introduction to Fraction, Je Penyot, Prayer of Submission, Absolution & Confession"
+      }
+    },
+    {
+      "id": "communion-end",
+      "number": "09",
+      "title": {
+        "en": "Communion (Psalm 150) & End of Service Hymn",
+        "ar": "التوزيع (المزمور ١٥٠) وختام الصلاة"
+      },
+      "subtitle": {
+        "en": "Prayer Before Communion, Psalm 150 (All 15 Verses) & Conclusion of Prayers"
+      }
+    }
+  ]
+}

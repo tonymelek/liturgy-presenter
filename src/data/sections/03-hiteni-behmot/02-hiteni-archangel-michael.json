@@ -1,7 +1,7 @@
 {
   "title": {
-    "en": "Hiteni — Archangel Michael & Seven Archangels",
-    "ar": "بشفاعات رئيس الملائكة ميخائيل والطغمات السمائية"
+    "en": "Hiteni — Archangel Michael",
+    "ar": "بشفاعات رئيس الملائكة ميخائيل"
   },
   "blocks": [
     {
@@ -11,18 +11,18 @@
         "ar": "الشعب"
       },
       "title": {
-        "en": "Hiteni — Archangel Michael & Seven Archangels",
-        "ar": "بشفاعات رئيس الملائكة ميخائيل والطغمات السمائية",
+        "en": "Hiteni — Archangel Michael",
+        "ar": "بشفاعات رئيس الملائكة ميخائيل",
         "cop": "",
         "ph": ""
       },
       "text": {
-        "en": "Through the intercessions of Michael the chief of the heavenly ones, O Lord, grant us the forgiveness of our sins.\nThrough the intercessions of the seven archangels, and the heavenly orders, O Lord grant us the forgiveness of our sins.",
-        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲉⲑ̅ⲩ̅ Ⲙⲓⲭⲁⲏⲗ ⲡ̀ⲁⲣⲭⲱⲛ ⲛ̀ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ̀, Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.\nϨⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ⲡⲓϣⲁϣϥ ⲛ̀ⲁ̀ⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲉ̀ⲡⲟⲩⲣⲁⲛⲓⲟⲛ, Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
-        "ar": "بشفاعات ميخائيل رئيس السمائيين يارب انعم لنا بمغفرة خطايانا.\nبشفاعات رؤساء الملائكة السبعة والطغمات السمائية يا رب أنعم علينا بمغفرة خطايانا.",
-        "ph": "Hiten ni-epresvia ente pi-arshi angelos ethowab Mikhaeel ep-arkhon en-na ni fi owi. Epchois...\nHiten ni-epresveia ente pi-shashf en-arshi angelos nem ni-taghma en-epooranion. Epchois...\nهيتين ني إبريسفيا إنتيه بي ارشي انجيلوس اثوواب : ميخائيل إب آرخون إن نا نيفيوؤى ابتشويس\nهيتين نى إبرسفيا إنتيه بى شاشـف إن أرشى آنجيلوس نيم نى طغما إن إبورانيـون إبـشـويس: آرى إهموت نان امبـيكو ايفـول إنتيه نـيـن نـوفى",
+        "en": "Through the intercessions of Michael the chief of the heavenly ones, O Lord, grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ ⲛ̀ⲧⲉ ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲉⲑ̅ⲩ̅ Ⲙⲓⲭⲁⲏⲗ ⲡ̀ⲁⲣⲭⲱⲛ ⲛ̀ⲛⲁ ⲛⲓⲫⲏⲟⲩⲓ̀, Ⲡϭ̅ⲥ̅ ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بشفاعات ميخائيل رئيس السمائيين يارب انعم لنا بمغفرة خطايانا.",
+        "ph": "Hiten ni-epresvia ente pi-arshi angelos ethowab Mikhaeel ep-arkhon en-na ni fi owi. Epchois...\nهيتين ني إبريسفيا إنتيه بي ارشي انجيلوس اثوواب : ميخائيل إب آرخون إن نا نيفيوؤى ابتشويس",
         "ph_en": "Hiten ni-epresvia ente pi-arshi angelos ethowab Mikhaeel ep-arkhon en-na ni fi owi. Epchois...",
-        "ph_ar": "Hiten ni-epresveia ente pi-shashf en-arshi angelos nem ni-taghma en-epooranion. Epchois... هيتين ني إبريسفيا إنتيه بي ارشي انجيلوس اثوواب : ميخائيل إب آرخون إن نا نيفيوؤى ابتشويس هيتين نى إبرسفيا إنتيه بى شاشـف إن أرشى آنجيلوس نيم نى طغما إن إبورانيـون إبـشـويس: آرى إهموت نان امبـيكو ايفـول إنتيه نـيـن نـوفى"
+        "ph_ar": "هيتين ني إبريسفيا إنتيه بي ارشي انجيلوس اثوواب : ميخائيل إب آرخون إن نا نيفيوؤى ابتشويس"
       }
     }
   ]

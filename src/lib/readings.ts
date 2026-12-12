@@ -1,7 +1,12 @@
 import { CopticReadings } from 'coptic-readings';
 import { getBibleText } from 'bible-citation-text';
-import type { LiturgicalBlock } from '@/data/schema';
-import { DAILY_READINGS_SUBSECTION } from '@/lib/subsections';
+import type { LiturgicalBlock, LiturgicalText } from '@/data/schema';
+import { detectSeasonContext } from '@/lib/season';
+
+/** @deprecated Prefer detectSeasonContext — kept for callers that only need the id. */
+export function detectLiturgySeason(date: Date = new Date()): string {
+  return detectSeasonContext(date).season;
+}
 
 interface ReadingLabel {
   en: string;
@@ -19,8 +24,8 @@ const LABELS = {
   gospel: { en: 'Gospel', ar: 'الإنجيل' },
 } satisfies Record<string, ReadingLabel>;
 
-function prettyFeast(name: string): string {
-  return name.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+function subsectionFor(id: string, title: LiturgicalText) {
+  return { id, title };
 }
 
 async function fetchVerses(citation: string): Promise<{ en: string[]; ar: string[] }> {
@@ -32,16 +37,17 @@ async function fetchVerses(citation: string): Promise<{ en: string[]; ar: string
   }
 }
 
-/**
- * One reading citation becomes one slide per 3 verses. The citation itself is
- * the slide title; the body carries the fetched verse text.
- */
 async function readingSlides(
   label: ReadingLabel,
   citation: string,
-  displayCitation: string = citation
+  displayCitation: string = citation,
+  subsectionId?: string
 ): Promise<LiturgicalBlock[]> {
   const { en, ar } = await fetchVerses(citation);
+  const subsection = subsectionFor(subsectionId ?? label.en.toLowerCase().replace(/\s+/g, '-'), {
+    en: label.en,
+    ar: label.ar,
+  });
 
   if (en.length === 0 && ar.length === 0) {
     return [
@@ -50,12 +56,11 @@ async function readingSlides(
         title: { en: displayCitation },
         text: {},
         reading: { label, citation, display: displayCitation, part: 1, parts: 1 },
-        subsection: DAILY_READINGS_SUBSECTION,
+        subsection,
       },
     ];
   }
 
-  // Chunk by verse position so English and Arabic stay aligned on each slide.
   const totalVerses = Math.max(en.length, ar.length);
   const parts = Math.max(1, Math.ceil(totalVerses / VERSES_PER_SLIDE));
 
@@ -76,72 +81,72 @@ async function readingSlides(
         part: i + 1,
         parts,
       },
-      subsection: DAILY_READINGS_SUBSECTION,
+      subsection,
     };
   });
 }
 
+export interface ReadingGroups {
+  /** Prophecies, Pauline, Catholic — before the praxis response. */
+  beforePraxis: LiturgicalBlock[];
+  /** Acts — after the praxis response. */
+  acts: LiturgicalBlock[];
+  /** Psalm & Gospel — after the prayer for the gospel. */
+  afterGospelPrayer: LiturgicalBlock[];
+}
+
 /**
- * Build slides for the day's liturgy readings from `coptic-readings`, with the
- * verse text resolved through `bible-citation-text`.
+ * Build reading slides for the day. No date/order header slides — the date is
+ * only used to select the katamaros readings.
+ *
+ * Order in the Word section:
+ * Pauline → Catholic → Praxis response → Acts → … → Psalm → Gospel
  */
-export async function buildReadingSlides(date: Date = new Date()): Promise<LiturgicalBlock[]> {
+export async function buildReadingSlides(date: Date = new Date()): Promise<ReadingGroups> {
   const day = new CopticReadings(date);
   const { ref } = day.readingReference;
-
-  const copticLabel = `${day.copticMonth} ${day.copticDay}`;
-  const feast = day.feast?.name ? ` • ${prettyFeast(day.feast.name)}` : '';
-
-  const header: LiturgicalBlock = {
-    type: 'reading',
-    title: { en: 'Liturgy Readings', ar: 'قراءات القداس' },
-    text: {
-      en: `${ref?.title ? `${ref.title}\n` : ''}${day.weekday}, ${copticLabel} (${day.copticDate})${feast}`,
-      ar: copticLabel,
-    },
-    subsection: DAILY_READINGS_SUBSECTION,
-  };
-
   const liturgy = ref?.liturgy;
+
   if (!liturgy) {
-    return [
-      header,
-      {
-        type: 'rubric',
-        text: {
-          en: `No readings found for ${day.weekday}, ${copticLabel}.`,
-          ar: `لا توجد قراءات لهذا اليوم — ${copticLabel}.`,
-        },
-      },
-    ];
+    return { beforePraxis: [], acts: [], afterGospelPrayer: [] };
   }
 
-  const jobs: Array<Promise<LiturgicalBlock[]>> = [];
+  const beforeJobs: Array<Promise<LiturgicalBlock[]>> = [];
+  const actsJobs: Array<Promise<LiturgicalBlock[]>> = [];
+  const afterJobs: Array<Promise<LiturgicalBlock[]>> = [];
 
   liturgy.prophecies?.forEach((citation, index) => {
     const label =
       liturgy.prophecies!.length > 1
         ? { en: `${LABELS.prophecies.en} ${index + 1}`, ar: LABELS.prophecies.ar }
         : LABELS.prophecies;
-    jobs.push(readingSlides(label, citation));
+    beforeJobs.push(readingSlides(label, citation, citation, `prophecy-${index + 1}`));
   });
-  if (liturgy.pauline) jobs.push(readingSlides(LABELS.pauline, liturgy.pauline));
-  if (liturgy.catholic) jobs.push(readingSlides(LABELS.catholic, liturgy.catholic));
-  if (liturgy.acts) jobs.push(readingSlides(LABELS.acts, liturgy.acts));
+  if (liturgy.pauline) {
+    beforeJobs.push(readingSlides(LABELS.pauline, liturgy.pauline, liturgy.pauline, 'pauline'));
+  }
+  if (liturgy.catholic) {
+    beforeJobs.push(readingSlides(LABELS.catholic, liturgy.catholic, liturgy.catholic, 'catholic'));
+  }
+  if (liturgy.acts) {
+    actsJobs.push(readingSlides(LABELS.acts, liturgy.acts, liturgy.acts, 'acts'));
+  }
 
   const psalmCitation = liturgy.psalm ?? liturgy.psalm_coptic_ref;
   if (psalmCitation) {
-    jobs.push(
-      readingSlides(
-        LABELS.psalm,
-        psalmCitation,
-        liturgy.psalm_coptic_ref ?? psalmCitation
-      )
+    afterJobs.push(
+      readingSlides(LABELS.psalm, psalmCitation, liturgy.psalm_coptic_ref ?? psalmCitation, 'psalm')
     );
   }
+  if (liturgy.gospel) {
+    afterJobs.push(readingSlides(LABELS.gospel, liturgy.gospel, liturgy.gospel, 'gospel'));
+  }
 
-  if (liturgy.gospel) jobs.push(readingSlides(LABELS.gospel, liturgy.gospel));
+  const [beforePraxis, acts, afterGospelPrayer] = await Promise.all([
+    Promise.all(beforeJobs).then((g) => g.flat()),
+    Promise.all(actsJobs).then((g) => g.flat()),
+    Promise.all(afterJobs).then((g) => g.flat()),
+  ]);
 
-  const readings = (await Promise.all(jobs)).flat();
-  return [header, ...readings];
+  return { beforePraxis, acts, afterGospelPrayer };
 }

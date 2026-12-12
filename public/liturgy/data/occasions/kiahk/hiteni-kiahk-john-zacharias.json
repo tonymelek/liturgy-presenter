@@ -1,0 +1,45 @@
+{
+  "title": {
+    "en": "Hiteni — Kiahk: John son of Zacharias",
+    "ar": "هيتين كيهك — يوحنا ابن زكريا"
+  },
+  "blocks": [
+    {
+      "type": "speaker",
+      "speaker": {
+        "en": "Congregation",
+        "ar": "الشعب"
+      },
+      "title": {
+        "en": "Hiteni — Kiahk: John son of Zacharias",
+        "ar": "هيتين كيهك — يوحنا ابن زكريا",
+        "cop": "",
+        "ph": ""
+      },
+      "text": {
+        "en": "Through the intercessions of the kinsman of Immanuel, John the son of Zacharias: O Lord, grant us the forgiveness of our sins.",
+        "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+        "ar": "بشفاعات نسيب عمانوئيل يوحنا ابن زكريا ياربُ أنعم علينا بمغفرة خطايانا.",
+        "ph_en": "Hiten ni-epresvia ente pisyngenis enEmmanouil Ioannis epshiri enZakarias: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.",
+        "ph_ar": "هيتين نيابريسفيا إنتى بي سينجينيس إنيممانويل يواننيس إبشيرى إنزاكارياس: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى.",
+        "ph": "Hiten ni-epresvia ente pisyngenis enEmmanouil Ioannis epshiri enZakarias: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.\nهيتين نيابريسفيا إنتى بي سينجينيس إنيممانويل يواننيس إبشيرى إنزاكارياس: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى."
+      },
+      "pages": [
+        {
+          "title": {
+            "en": "Hiteni — Kiahk: John son of Zacharias",
+            "ar": "هيتين كيهك — يوحنا ابن زكريا"
+          },
+          "text": {
+            "en": "Through the intercessions of the kinsman of Immanuel, John the son of Zacharias: O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بشفاعات نسيب عمانوئيل يوحنا ابن زكريا ياربُ أنعم علينا بمغفرة خطايانا.",
+            "ph_en": "Hiten ni-epresvia ente pisyngenis enEmmanouil Ioannis epshiri enZakarias: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.",
+            "ph_ar": "هيتين نيابريسفيا إنتى بي سينجينيس إنيممانويل يواننيس إبشيرى إنزاكارياس: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى.",
+            "ph": "Hiten ni-epresvia ente pisyngenis enEmmanouil Ioannis epshiri enZakarias: Epshois a-ri-ehmot nan empiko e-vol ente nennovi.\nهيتين نيابريسفيا إنتى بي سينجينيس إنيممانويل يواننيس إبشيرى إنزاكارياس: إبشويس آ رياهموت نان إمبي كو إى فول إنتى نيننوفى."
+          }
+        }
+      ]
+    }
+  ]
+}
