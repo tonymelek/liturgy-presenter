@@ -12,6 +12,15 @@ dist
 dist-ssr
 *.local
 
+# Yarn (Berry) — keep node_modules linker; ignore local install state
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

@@ -13,7 +13,10 @@ Slide presenter for the Coptic Orthodox **Liturgy of St. Basil**. Shows English,
 
 ## Quick start
 
+Requires **Node 20+** and **Yarn 4** (via Corepack):
+
 ```bash
+corepack enable
 yarn
 yarn dev
 ```
@@ -24,6 +27,8 @@ Open the URL Vite prints (usually `http://localhost:5173`).
 yarn build      # rebuild liturgy public data, typecheck, Vite production build
 yarn preview    # serve the production build
 ```
+
+The repo pins `packageManager: yarn@4.18.1` so Cloudflare / CI immutable installs match local Yarn Berry (`nodeLinker: node-modules`).
 
 ## Scripts
 
