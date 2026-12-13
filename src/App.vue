@@ -34,12 +34,6 @@ onMounted(() => {
               </svg>
             </button>
 
-            <!-- Coptic Cross Emblem -->
-            <div class="hidden sm:flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500/20 to-red-800/20 border border-amber-500/40 shrink-0">
-              <svg class="w-6 h-6 text-amber-600 dark:text-amber-400" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M10.5 2h3v3.5l1.5-1.5 1.5 1.5-1.5 1.5H18.5v-1.5l1.5 1.5-1.5 1.5H22v3h-3.5l1.5 1.5-1.5 1.5v-1.5H15l1.5 1.5-1.5 1.5-1.5-1.5V22h-3v-3.5L9 20l-1.5-1.5L9 17H5.5v1.5L4 17l1.5-1.5H2v-3h3.5L4 11l1.5-1.5v1.5H9L7.5 9.5 9 8l1.5 1.5V2z" />
-              </svg>
-            </div>
 
             <div class="min-w-0">
               <p class="text-[11px] sm:text-xs text-stone-600 dark:text-stone-400 truncate">
