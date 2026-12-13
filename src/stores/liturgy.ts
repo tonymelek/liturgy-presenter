@@ -165,6 +165,7 @@ export const useLiturgyStore = defineStore('liturgy', () => {
     cop: 'text-[length:var(--slide-fs)]',
     ar: 'text-[length:var(--slide-fs)]',
     title: 'text-[length:calc(var(--slide-fs)*1.15)]',
+    ph: 'text-[length:calc(var(--slide-fs)*0.9)]',
   };
   const FONT_CLASSES = [FIT_TEXT, FIT_TEXT, FIT_TEXT, FIT_TEXT];
   const fontConfig = computed(() => FONT_CLASSES[fontScale.value]);

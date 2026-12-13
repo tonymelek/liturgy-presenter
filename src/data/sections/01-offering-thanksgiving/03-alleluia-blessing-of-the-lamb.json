@@ -55,43 +55,167 @@
         "ar": "رشومات الحمل",
         "cop": ""
       },
-      "text": {
-        "en": "In the name of the Father and the Son and the Holy Spirit, one God. Blessed be God the Father, the Pantocrator. Amen.\n[Congregation: Amen]\nBlessed be His Only-Begotten Son, Jesus Christ our Lord. Amen.\n[Congregation: Amen]\nBlessed be the Holy Spirit, the Paraclete. Amen.\n[Congregation: Amen]",
-        "cop": "Ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲟⲩⲛⲟⲩϯ ⲛ̀ⲟⲩⲱⲧ. Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫϯ Ⲫⲓⲱⲧ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)\nϤⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡⲉϥⲙⲟⲛⲟⲅⲉⲛⲏⲥ ⲛ̀Ϣⲏⲣⲓ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛϭⲟⲓⲥ. ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)\nϤⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
-        "ar": "باسم الآب والابن والروح القدس إله واحد. مبارك الله الآب ضابط الكل. آمين. (آمين)\nمبارك ابنه الوحيد يسوع المسيح ربنا. آمين. (آمين)\nمبارك الروح القدس المعزى. آمين. (آمين)"
-      },
+      "text": {},
       "pages": [
         {
           "title": {
             "en": "Blessing of the Lamb ",
             "ar": "رشومات الحمل "
           },
-          "text": {
-            "en": "In the name of the Father and the Son and the Holy Spirit, one God. Blessed be God the Father, the Pantocrator. Amen.\n[Congregation: Amen]",
-            "cop": "Ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲟⲩⲛⲟⲩϯ ⲛ̀ⲟⲩⲱⲧ. Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫϯ Ⲫⲓⲱⲧ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
-            "ar": "باسم الآب والابن والروح القدس إله واحد. مبارك الله الآب ضابط الكل. آمين. (آمين)"
-          }
+          "text": {},
+          "lines": [
+            {
+              "speaker": {
+                "en": "Priest",
+                "ar": "الكاهن"
+              },
+              "text": {
+                "en": "In the name of the Father and the Son and the Holy Spirit, one God. Blessed be God the Father, the Pantocrator. Amen.",
+                "cop": "Ϧⲉⲛ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲫⲓⲱⲧ ⲛⲉⲙ Ⲡϣⲏⲣⲓ ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲟⲩⲛⲟⲩϯ ⲛ̀ⲟⲩⲱⲧ. Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲫϯ Ⲫⲓⲱⲧ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
+                "ar": "باسم الآب والابن والروح القدس إله واحد. مبارك الله الآب ضابط الكل. آمين. (آمين)"
+              }
+            },
+            {
+              "speaker": {
+                "en": "Congregation",
+                "ar": "الشعب"
+              },
+              "text": {
+                "en": "Amen",
+                "cop": "",
+                "ar": ""
+              }
+            }
+          ]
         },
         {
           "title": {
             "en": "Blessing of the Lamb ",
             "ar": "رشومات الحمل "
           },
-          "text": {
-            "en": "Blessed be His Only-Begotten Son, Jesus Christ our Lord. Amen.\n[Congregation: Amen]",
-            "cop": "Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡⲉϥⲙⲟⲛⲟⲅⲉⲛⲏⲥ ⲛ̀Ϣⲏⲣⲓ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛϭⲟⲓⲥ. ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
-            "ar": "مبارك ابنه الوحيد يسوع المسيح ربنا. آمين. (آمين)"
-          }
+          "text": {},
+          "lines": [
+            {
+              "speaker": {
+                "en": "Priest",
+                "ar": "الكاهن"
+              },
+              "text": {
+                "en": "Blessed be His Only-Begotten Son, Jesus Christ our Lord. Amen.",
+                "cop": "Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ ⲡⲉϥⲙⲟⲛⲟⲅⲉⲛⲏⲥ ⲛ̀Ϣⲏⲣⲓ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛϭⲟⲓⲥ. ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
+                "ar": "مبارك ابنه الوحيد يسوع المسيح ربنا. آمين. (آمين)"
+              }
+            },
+            {
+              "speaker": {
+                "en": "Congregation",
+                "ar": "الشعب"
+              },
+              "text": {
+                "en": "Amen",
+                "cop": "",
+                "ar": ""
+              }
+            }
+          ]
         },
         {
           "title": {
             "en": "Blessing of the Lamb ",
             "ar": "رشومات الحمل "
           },
+          "text": {},
+          "lines": [
+            {
+              "speaker": {
+                "en": "Priest",
+                "ar": "الكاهن"
+              },
+              "text": {
+                "en": "Blessed be the Holy Spirit, the Paraclete. Amen.",
+                "cop": "Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
+                "ar": "مبارك الروح القدس المعزى. آمين. (آمين)"
+              }
+            },
+            {
+              "speaker": {
+                "en": "Congregation",
+                "ar": "الشعب"
+              },
+              "text": {
+                "en": "Amen",
+                "cop": "",
+                "ar": ""
+              }
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "speaker": {
+            "en": "Priest",
+            "ar": "الكاهن"
+          },
           "text": {
-            "en": "Blessed be the Holy Spirit, the Paraclete. Amen.\n[Congregation: Amen]",
-            "cop": "Ϥⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ ⲙ̀ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲛ: ⲁ̀ⲙⲏⲛ. (Ⲁⲙⲏⲛ)",
-            "ar": "مبارك الروح القدس المعزى. آمين. (آمين)"
+            "en": "In the name of the Father and the Son and the Holy Spirit, one God. Blessed be God the Father, the Pantocrator. Amen.",
+            "cop": "",
+            "ar": ""
+          }
+        },
+        {
+          "speaker": {
+            "en": "Congregation",
+            "ar": "الشعب"
+          },
+          "text": {
+            "en": "Amen",
+            "cop": "",
+            "ar": ""
+          }
+        },
+        {
+          "speaker": {
+            "en": "Congregation",
+            "ar": "الشعب"
+          },
+          "text": {
+            "en": "Blessed be His Only-Begotten Son, Jesus Christ our Lord. Amen.",
+            "cop": "",
+            "ar": ""
+          }
+        },
+        {
+          "speaker": {
+            "en": "Congregation",
+            "ar": "الشعب"
+          },
+          "text": {
+            "en": "Amen",
+            "cop": "",
+            "ar": ""
+          }
+        },
+        {
+          "speaker": {
+            "en": "Congregation",
+            "ar": "الشعب"
+          },
+          "text": {
+            "en": "Blessed be the Holy Spirit, the Paraclete. Amen.",
+            "cop": "",
+            "ar": ""
+          }
+        },
+        {
+          "speaker": {
+            "en": "Congregation",
+            "ar": "الشعب"
+          },
+          "text": {
+            "en": "Amen",
+            "cop": "",
+            "ar": ""
           }
         }
       ]

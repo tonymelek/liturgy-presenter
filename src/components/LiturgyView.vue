@@ -250,7 +250,7 @@ onBeforeUnmount(() => {
         <Slide
           v-if="activeSlide"
           ref="slideRef"
-            :key="`${activeSlide.index}-${activeSlide.pageIdx ?? 0}-${currentSlide}`"
+            :key="`${activeSlide.index}-${activeSlide.pageIdx ?? 0}-${activeSlide.lineChunkIdx ?? 0}-${currentSlide}`"
           :block="activeSlide.block"
           :type="activeSlide.type"
           :font-config="store.fontConfig"

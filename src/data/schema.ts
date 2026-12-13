@@ -10,6 +10,15 @@ export interface LiturgicalText {
   ph_ar?: string;
 }
 
+/** Standard speaker roles shown as pills in the slide UI. */
+export const LITURGY_SPEAKER_ROLES = {
+  priest: { en: 'Priest', ar: 'الكاهن' },
+  deacon: { en: 'Deacon', ar: 'الشماس' },
+  congregation: { en: 'Congregation', ar: 'الشعب' },
+} as const;
+
+export type LiturgySpeakerRole = keyof typeof LITURGY_SPEAKER_ROLES;
+
 /** One dialogue turn: speaker pill + multilingual text (same slide) */
 export interface DialogueLine {
   speaker: LiturgicalText;

@@ -1,13 +1,14 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { LiturgicalBlock } from '@/data/schema';
+import { dialogueHasInlinePhonetics, phoneticsForDialogueLines } from '@/lib/phonetics';
 import LanguageColumn from './LanguageColumn.vue';
 import PhoneticBar from './PhoneticBar.vue';
 
 interface Props {
   block: LiturgicalBlock;
   type?: 'default' | 'fullscreen' | 'twoColumn' | 'rubric' | 'minimal' | 'threeColumn' | 'reading';
-  fontConfig: { body: string; cop: string; ar: string; title: string };
+  fontConfig: { body: string; cop: string; ar: string; title: string; ph: string };
   languages: { en: boolean; cop: boolean; ar: boolean; phEn: boolean; phAr: boolean };
   sectionBadge?: string;
   highlight?: string;
@@ -49,6 +50,15 @@ const hasTextContent = computed(() => {
 /** Structured dialogue lines (same slide, one pill per speaker turn) */
 const dialogueLines = computed(() => props.block.lines ?? []);
 const hasDialogueLines = computed(() => dialogueLines.value.length > 0);
+const linePhonetics = computed(() => phoneticsForDialogueLines(dialogueLines.value, props.block.text));
+const useInlineDialoguePhonetics = computed(() =>
+  dialogueHasInlinePhonetics(
+    dialogueLines.value,
+    props.block.text,
+    props.languages.phEn,
+    props.languages.phAr
+  )
+);
 
 // Verse-by-verse alignment for three-column template (when no structured lines)
 const enLines = computed(() => props.block.text?.en ? props.block.text.en.split('\n').filter(l => l.trim()) : []);
@@ -114,7 +124,7 @@ const readingGridClass = computed(() => {
     <LanguageColumn v-if="languages.ar && block.text.ar" lang="ar" label="العربية" :text="block.text" :fontClass="fontConfig.ar" :highlight="props.highlight" />
   </div>
 
-  <PhoneticBar v-if="block.text.ph" :text="block.text" :font-class="fontConfig.body" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" />
+  <PhoneticBar v-if="block.text.ph" :text="block.text" :font-class="fontConfig.ph" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" />
 </article>
 
 <!-- ============ RUBRIC: Centered instructional text ============ -->
@@ -160,7 +170,7 @@ const readingGridClass = computed(() => {
     </div>
   </div>
 
-  <PhoneticBar v-if="block.text.ph" :text="block.text" :font-class="fontConfig.body" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" class="mt-6" />
+  <PhoneticBar v-if="block.text.ph" :text="block.text" :font-class="fontConfig.ph" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" class="mt-6" />
 </article>
 
 <!-- ============ THREE COLUMN: dialogue lines OR verse-aligned languages ============ -->
@@ -222,6 +232,28 @@ const readingGridClass = computed(() => {
           v-html="highlightText(line.text?.ar || '')"
         />
       </div>
+
+      <div
+        v-if="useInlineDialoguePhonetics && ((languages.phEn && linePhonetics[i]?.ph_en) || (languages.phAr && linePhonetics[i]?.ph_ar))"
+        class="grid gap-4 mt-2 pt-2 border-t border-emerald-800/15 dark:border-emerald-500/20"
+        :class="langGridClass"
+      >
+        <div
+          v-if="languages.phEn && linePhonetics[i]?.ph_en"
+          :class="[fontConfig.ph, 'leading-relaxed font-medium text-emerald-800/90 dark:text-emerald-300/90']"
+          style="white-space: pre-wrap"
+          v-html="highlightText(linePhonetics[i].ph_en!)"
+        />
+        <div v-else-if="languages.phEn" />
+        <div v-if="languages.cop" aria-hidden="true" />
+        <div
+          v-if="languages.phAr && linePhonetics[i]?.ph_ar"
+          :class="[fontConfig.ph, 'arabic-text leading-relaxed font-medium text-emerald-800/90 dark:text-emerald-300/90 text-right']"
+          dir="rtl"
+          style="white-space: pre-wrap"
+          v-html="highlightText(linePhonetics[i].ph_ar!)"
+        />
+      </div>
     </div>
   </div>
 
@@ -251,7 +283,15 @@ const readingGridClass = computed(() => {
     </div>
   </div>
 
-  <PhoneticBar v-if="block.text?.ph || block.text?.ph_en || block.text?.ph_ar" :text="block.text" :font-class="fontConfig.body" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" class="mt-2" />
+  <PhoneticBar
+    v-if="!useInlineDialoguePhonetics && (block.text?.ph || block.text?.ph_en || block.text?.ph_ar)"
+    :text="block.text"
+    :font-class="fontConfig.ph"
+    :highlight="props.highlight"
+    :show-en="languages.phEn"
+    :show-ar="languages.phAr"
+    class="mt-2"
+  />
 </article>
 
 <!-- ============ READING: Citation title + verse text ============ -->
@@ -315,6 +355,6 @@ const readingGridClass = computed(() => {
   <div v-if="languages.cop && block.text?.cop" class="coptic-text" :class="[fontConfig.cop, 'text-amber-950 dark:text-amber-200 leading-relaxed mb-4']" v-html="highlightText(block.text.cop)" style="white-space: pre-wrap;" />
   <div v-if="languages.ar && block.text?.ar" class="arabic-text" :class="[fontConfig.ar, 'text-stone-900 dark:text-stone-50 leading-relaxed']" dir="rtl" v-html="highlightText(block.text.ar)" style="white-space: pre-wrap;" />
 
-  <PhoneticBar v-if="block.text.ph" :text="block.text" :font-class="fontConfig.body" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" class="mt-4" />
+  <PhoneticBar v-if="block.text.ph" :text="block.text" :font-class="fontConfig.ph" :highlight="props.highlight" :show-en="languages.phEn" :show-ar="languages.phAr" class="mt-4" />
 </article>
 </template>

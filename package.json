@@ -8,7 +8,8 @@
     "build": "node scripts/build-liturgy-public.mjs && vue-tsc -b && vite build",
     "preview": "vite preview",
     "import:seasons": "node scripts/import-seasons.mjs && node scripts/build-liturgy-public.mjs",
-    "build:liturgy": "node scripts/build-liturgy-public.mjs"
+    "build:liturgy": "node scripts/build-liturgy-public.mjs",
+    "migrate:speakers": "node scripts/migrate-speaker-lines.mjs --write"
   },
   "dependencies": {
     "@vue/devtools-api": "^8.2.1",

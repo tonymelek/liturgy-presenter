@@ -17,9 +17,6 @@
         "ph": ""
       },
       "text": {
-        "en": "Congregation: A mercy of peace, a sacrifice of praise.\nPriest: The Lord be with you all.\nCongregation: And with your spirit.\nPriest: Lift up your hearts.\nCongregation: We have them with the Lord.\nPriest: Let us give thanks to the Lord.\nCongregation: It is meet and right.",
-        "cop": "C: Ⲉⲗⲉⲟⲥ ⲓ̀ⲣⲏⲛⲏⲥ ⲑⲩⲥⲓⲁ̀ ⲉ̀ⲛⲉⲥⲉⲱⲥ.\nP: Ⲟ Ⲕⲩⲣⲓⲟⲥ ⲙⲉⲧⲁ ⲡⲁⲛⲧⲱⲛ ⲩ̀ⲙⲱⲛ.\nC: Ⲕⲉ ⲙⲉⲧⲁ ⲧⲟⲩ ⲡ̀ⲛⲉⲩⲙⲁⲧⲟⲥ ⲥⲟⲩ.\nP: Ⲁⲛⲱ ⲩ̀ⲙⲱⲛ ⲧⲁⲥ ⲕⲁⲣⲇⲓⲁⲥ.\nC: Ⲉⲭⲟⲙⲉⲛ ⲡ̀ⲣⲟⲥ ⲧⲟⲛ Ⲕⲩⲣⲓⲟⲛ.\nP: Ⲉⲩⲭⲁⲣⲓⲥⲧⲏⲥⲱⲙⲉⲛ ⲧⲱ Ⲕⲩⲣⲓⲱ̀.\nC: Ⲁⲝⲓⲟⲛ ⲕⲉ ⲇⲓⲕⲉⲟⲛ.",
-        "ar": "الشعب: رحمة السلام، ذبيحة التسبيح.\nالكاهن: الرب مع جميعكم.\nالشعب: ومع روحك أيضا.\nالكاهن: ارفعوا قلوبكم.\nالشعب: هي عند الرب.\nالكاهن: فلنشكر الرب.\nالشعب: مستحق وعادل.",
         "ph": "Eleos erinis thisia eneseos.\nO Kyrios meta panton imon. — Ke meta to epnevmatos so.\nAno imon tas kardias. — Ekhomen ebros ton kyrion.\nEvkharistisomen to Kyrio. — Axion ke zikeon.\nإى ليئوس إيرينيس ثيسيا اينى سيئوس | كي مي طاطو إبنيقماتو سو | إيخومين إبروس طون كيريون | أكسيون كي ذي كيئون",
         "ph_en": "Eleos erinis thisia eneseos.",
         "ph_ar": "O Kyrios meta panton imon. — Ke meta to epnevmatos so. Ano imon tas kardias. — Ekhomen ebros ton kyrion. Evkharistisomen to Kyrio. — Axion ke zikeon. إى ليئوس إيرينيس ثيسيا اينى سيئوس | كي مي طاطو إبنيقماتو سو | إيخومين إبروس طون كيريون | أكسيون كي ذي كيئون"
@@ -31,13 +28,45 @@
             "ar": "مقدمة الأنافورا "
           },
           "text": {
-            "en": "Congregation: A mercy of peace, a sacrifice of praise.\nPriest: The Lord be with you all.\nCongregation: And with your spirit.",
-            "cop": "C: Ⲉⲗⲉⲟⲥ ⲓ̀ⲣⲏⲛⲏⲥ ⲑⲩⲥⲓⲁ̀ ⲉ̀ⲛⲉⲥⲉⲱⲥ.\nP: Ⲟ Ⲕⲩⲣⲓⲟⲥ ⲙⲉⲧⲁ ⲡⲁⲛⲧⲱⲛ ⲩ̀ⲙⲱⲛ.\nC: Ⲕⲉ ⲙⲉⲧⲁ ⲧⲟⲩ ⲡ̀ⲛⲉⲩⲙⲁⲧⲟⲥ ⲥⲟⲩ.",
-            "ar": "الشعب: رحمة السلام، ذبيحة التسبيح.\nالكاهن: الرب مع جميعكم.\nالشعب: ومع روحك أيضا.",
             "ph": "Eleos erinis thisia eneseos.\nO Kyrios meta panton imon. — Ke meta to epnevmatos so.\nإى ليئوس إيرينيس ثيسيا اينى سيئوس | كي مي طاطو إبنيقماتو سو",
             "ph_en": "Eleos erinis thisia eneseos.\nO Kyrios meta panton imon. — Ke meta to epnevmatos so.",
             "ph_ar": "إى ليئوس إيرينيس ثيسيا اينى سيئوس | كي مي طاطو إبنيقماتو سو"
-          }
+          },
+          "lines": [
+            {
+              "speaker": {
+                "en": "Congregation",
+                "ar": "الشعب"
+              },
+              "text": {
+                "en": "A mercy of peace, a sacrifice of praise.",
+                "cop": "Ⲉⲗⲉⲟⲥ ⲓ̀ⲣⲏⲛⲏⲥ ⲑⲩⲥⲓⲁ̀ ⲉ̀ⲛⲉⲥⲉⲱⲥ.",
+                "ar": "رحمة السلام، ذبيحة التسبيح."
+              }
+            },
+            {
+              "speaker": {
+                "en": "Priest",
+                "ar": "الكاهن"
+              },
+              "text": {
+                "en": "The Lord be with you all.",
+                "cop": "Ⲟ Ⲕⲩⲣⲓⲟⲥ ⲙⲉⲧⲁ ⲡⲁⲛⲧⲱⲛ ⲩ̀ⲙⲱⲛ.",
+                "ar": "الرب مع جميعكم."
+              }
+            },
+            {
+              "speaker": {
+                "en": "Congregation",
+                "ar": "الشعب"
+              },
+              "text": {
+                "en": "And with your spirit.",
+                "cop": "Ⲕⲉ ⲙⲉⲧⲁ ⲧⲟⲩ ⲡ̀ⲛⲉⲩⲙⲁⲧⲟⲥ ⲥⲟⲩ.",
+                "ar": "ومع روحك أيضا."
+              }
+            }
+          ]
         },
         {
           "title": {
@@ -45,12 +74,134 @@
             "ar": "مقدمة الأنافورا "
           },
           "text": {
-            "en": "Priest: Lift up your hearts.\nCongregation: We have them with the Lord.\nPriest: Let us give thanks to the Lord.\nCongregation: It is meet and right.",
-            "cop": "P: Ⲁⲛⲱ ⲩ̀ⲙⲱⲛ ⲧⲁⲥ ⲕⲁⲣⲇⲓⲁⲥ.\nC: Ⲉⲭⲟⲙⲉⲛ ⲡ̀ⲣⲟⲥ ⲧⲟⲛ Ⲕⲩⲣⲓⲟⲛ.\nP: Ⲉⲩⲭⲁⲣⲓⲥⲧⲏⲥⲱⲙⲉⲛ ⲧⲱ Ⲕⲩⲣⲓⲱ̀.\nC: Ⲁⲝⲓⲟⲛ ⲕⲉ ⲇⲓⲕⲉⲟⲛ.",
-            "ar": "الكاهن: ارفعوا قلوبكم.\nالشعب: هي عند الرب.\nالكاهن: فلنشكر الرب.\nالشعب: مستحق وعادل.",
             "ph": "Ano imon tas kardias. — Ekhomen ebros ton kyrion.\nEvkharistisomen to Kyrio. — Axion ke zikeon.\nإيخومين إبروس طون كيريون | أكسيون كي ذي كيئون",
             "ph_en": "Ano imon tas kardias. — Ekhomen ebros ton kyrion.\nEvkharistisomen to Kyrio. — Axion ke zikeon.",
             "ph_ar": "إيخومين إبروس طون كيريون | أكسيون كي ذي كيئون"
+          },
+          "lines": [
+            {
+              "speaker": {
+                "en": "Priest",
+                "ar": "الكاهن"
+              },
+              "text": {
+                "en": "Lift up your hearts.",
+                "cop": "Ⲁⲛⲱ ⲩ̀ⲙⲱⲛ ⲧⲁⲥ ⲕⲁⲣⲇⲓⲁⲥ.",
+                "ar": "ارفعوا قلوبكم."
+              }
+            },
+            {
+              "speaker": {
+                "en": "Congregation",
+                "ar": "الشعب"
+              },
+              "text": {
+                "en": "We have them with the Lord.",
+                "cop": "Ⲉⲭⲟⲙⲉⲛ ⲡ̀ⲣⲟⲥ ⲧⲟⲛ Ⲕⲩⲣⲓⲟⲛ.",
+                "ar": "هي عند الرب."
+              }
+            },
+            {
+              "speaker": {
+                "en": "Priest",
+                "ar": "الكاهن"
+              },
+              "text": {
+                "en": "Let us give thanks to the Lord.",
+                "cop": "Ⲉⲩⲭⲁⲣⲓⲥⲧⲏⲥⲱⲙⲉⲛ ⲧⲱ Ⲕⲩⲣⲓⲱ̀.",
+                "ar": "فلنشكر الرب."
+              }
+            },
+            {
+              "speaker": {
+                "en": "Congregation",
+                "ar": "الشعب"
+              },
+              "text": {
+                "en": "It is meet and right.",
+                "cop": "Ⲁⲝⲓⲟⲛ ⲕⲉ ⲇⲓⲕⲉⲟⲛ.",
+                "ar": "مستحق وعادل."
+              }
+            }
+          ]
+        }
+      ],
+      "lines": [
+        {
+          "speaker": {
+            "en": "Congregation",
+            "ar": "الشعب"
+          },
+          "text": {
+            "en": "A mercy of peace, a sacrifice of praise.",
+            "cop": "Ⲉⲗⲉⲟⲥ ⲓ̀ⲣⲏⲛⲏⲥ ⲑⲩⲥⲓⲁ̀ ⲉ̀ⲛⲉⲥⲉⲱⲥ.",
+            "ar": "رحمة السلام، ذبيحة التسبيح."
+          }
+        },
+        {
+          "speaker": {
+            "en": "Priest",
+            "ar": "الكاهن"
+          },
+          "text": {
+            "en": "The Lord be with you all.",
+            "cop": "Ⲟ Ⲕⲩⲣⲓⲟⲥ ⲙⲉⲧⲁ ⲡⲁⲛⲧⲱⲛ ⲩ̀ⲙⲱⲛ.",
+            "ar": "الرب مع جميعكم."
+          }
+        },
+        {
+          "speaker": {
+            "en": "Congregation",
+            "ar": "الشعب"
+          },
+          "text": {
+            "en": "And with your spirit.",
+            "cop": "Ⲕⲉ ⲙⲉⲧⲁ ⲧⲟⲩ ⲡ̀ⲛⲉⲩⲙⲁⲧⲟⲥ ⲥⲟⲩ.",
+            "ar": "ومع روحك أيضا."
+          }
+        },
+        {
+          "speaker": {
+            "en": "Priest",
+            "ar": "الكاهن"
+          },
+          "text": {
+            "en": "Lift up your hearts.",
+            "cop": "Ⲁⲛⲱ ⲩ̀ⲙⲱⲛ ⲧⲁⲥ ⲕⲁⲣⲇⲓⲁⲥ.",
+            "ar": "ارفعوا قلوبكم."
+          }
+        },
+        {
+          "speaker": {
+            "en": "Congregation",
+            "ar": "الشعب"
+          },
+          "text": {
+            "en": "We have them with the Lord.",
+            "cop": "Ⲉⲭⲟⲙⲉⲛ ⲡ̀ⲣⲟⲥ ⲧⲟⲛ Ⲕⲩⲣⲓⲟⲛ.",
+            "ar": "هي عند الرب."
+          }
+        },
+        {
+          "speaker": {
+            "en": "Priest",
+            "ar": "الكاهن"
+          },
+          "text": {
+            "en": "Let us give thanks to the Lord.",
+            "cop": "Ⲉⲩⲭⲁⲣⲓⲥⲧⲏⲥⲱⲙⲉⲛ ⲧⲱ Ⲕⲩⲣⲓⲱ̀.",
+            "ar": "فلنشكر الرب."
+          }
+        },
+        {
+          "speaker": {
+            "en": "Congregation",
+            "ar": "الشعب"
+          },
+          "text": {
+            "en": "It is meet and right.",
+            "cop": "Ⲁⲝⲓⲟⲛ ⲕⲉ ⲇⲓⲕⲉⲟⲛ.",
+            "ar": "مستحق وعادل."
           }
         }
       ]

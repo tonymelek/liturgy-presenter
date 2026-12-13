@@ -23,6 +23,13 @@ export function useSearch() {
     // store.liturgySections is now a plain array (not a ref)
     store.liturgySections.forEach((section) => {
       section.blocks.forEach((block) => {
+        const lineBits = (block.lines ?? []).flatMap((line) => [
+          line.speaker?.en,
+          line.speaker?.ar,
+          line.text?.en,
+          line.text?.ar,
+          line.text?.cop,
+        ]);
         const haystack = [
           block.title?.en,
           block.title?.ar,
@@ -34,6 +41,7 @@ export function useSearch() {
           block.text?.ph,
           block.speaker?.en,
           block.speaker?.ar,
+          ...lineBits,
         ]
           .filter(Boolean)
           .join(' ')

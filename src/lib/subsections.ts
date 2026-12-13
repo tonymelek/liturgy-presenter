@@ -1,4 +1,5 @@
 import type { LiturgicalText, LiturgySection } from '@/data/schema';
+import { slideCountForBlock } from '@/lib/slides';
 
 /** Fallback marker while readings are loading. */
 export const DAILY_READINGS_SUBSECTION = {
@@ -27,7 +28,7 @@ export function getSubsections(section: LiturgySection | undefined): SubsectionN
   let slide = 0;
 
   for (const block of section.blocks) {
-    const slideCount = block.pages?.length ?? 1;
+    const slideCount = slideCountForBlock(block);
     const marker = block.subsection;
 
     if (marker) {

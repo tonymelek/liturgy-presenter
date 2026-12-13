@@ -9,7 +9,7 @@ const store = useLiturgyStore();
 
 interface Props {
   block: LiturgicalBlock;
-  fontConfig: { body: string; cop: string; ar: string; title: string };
+  fontConfig: { body: string; cop: string; ar: string; title: string; ph?: string };
   sectionBadge?: string;
   highlight?: string;
 }
@@ -75,6 +75,6 @@ function highlightText(text: string): string {
     </div>
 
     <!-- Phonetic Bar -->
-    <PhoneticBar v-if="block.text.ph" :text="block.text" :fontClass="fontConfig.body" :highlight="props.highlight" />
+    <PhoneticBar v-if="block.text.ph" :text="block.text" :fontClass="fontConfig.ph ?? fontConfig.body" :highlight="props.highlight" />
   </article>
 </template>
